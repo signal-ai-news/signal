@@ -117947,5 +117947,123 @@
     "category": "news",
     "discovered": "2026-11-28T14:00:18.040Z",
     "published": "Sat, 28 Nov 2026 13:15:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-11-28T21:38:12.429Z",
+    "published": "Sat, 28 Nov 2026 20:45:00 +0000",
+    "processed": true,
+    "processedAt": "2026-11-28T21:40:57.823Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-11-28T21:38:12.429Z",
+    "published": "Sat, 28 Nov 2026 17:46:47 +0000",
+    "processed": true,
+    "processedAt": "2026-11-28T21:40:57.824Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-11-28T21:38:12.429Z",
+    "published": "Sat, 28 Nov 2026 14:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-11-28T21:40:57.824Z"
+  },
+  {
+    "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+    "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+    "description": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-11-28T21:38:35.711Z",
+    "published": "Sat, 28 Nov 2026 18:46:09 +0000",
+    "processed": true,
+    "processedAt": "2026-11-28T21:40:57.824Z"
+  },
+  {
+    "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+    "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+    "description": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying the models solve problems but can't explain their results. Tao",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-11-28T21:38:35.711Z",
+    "published": "Sat, 28 Nov 2026 14:45:01 +0000",
+    "processed": true,
+    "processedAt": "2026-11-28T21:40:57.824Z"
+  },
+  {
+    "url": "https://www.engadget.com/2326052/how-far-track-samsung-smart-tag/",
+    "title": "How far can you track a Samsung SmartTag?",
+    "description": "Samsung&#39;s SmartTag3 promises a longer tracking range than past models. Here&#39;s what that means when your stuff is nearby and when it&#39;s long gone.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-11-28T21:38:49.579Z",
+    "published": "Sat, 28 Nov 2026 21:30:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2326050/budget-friendly-home-security-cameras-dont-have-monthly-subscription-fee/",
+    "title": "These budget-friendly security cameras don't have a monthly subscription fee",
+    "description": "There are lots of options if you don&#39;t to pay for monthly cloud storage.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-11-28T21:38:49.579Z",
+    "published": "Sat, 28 Nov 2026 21:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2326036/steam-deck-price-comparison-2022-vs-2026/",
+    "title": "The Steam Deck's price in 2022 vs. 2026 has nearly doubled: here's why",
+    "description": "The Steam Deck was a great deal when it launched, but even the entry-level model comes at a steep price now.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-11-28T21:38:49.579Z",
+    "published": "Sat, 28 Nov 2026 20:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2326033/use-phone-scan-barcode-identify-products-surprisingly-easy/",
+    "title": "Using your phone to scan a barcode and identify products is surprisingly easy",
+    "description": "Barcodes are tied to databases, so they offer reliable product details. You can scan barcodes on both Android and iPhone.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-11-28T21:38:49.579Z",
+    "published": "Sat, 28 Nov 2026 20:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2326029/ios-27-features-not-on-older-iphones/",
+    "title": "5 noteworthy iOS 27 features you can't get on older iPhones",
+    "description": "From Siri AI to camera tools, some features are restricted to newer models.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-11-28T21:38:49.579Z",
+    "published": "Sat, 28 Nov 2026 19:45:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2326022/how-to-eject-stuck-disc-from-ps5/",
+    "title": "The safest way to eject a stuck disc from your PS5",
+    "description": "Discs getting stuck in your PS5 is no fun, since you can&#39;t switch to another game. You can reclaim the disc by following a short process carefully.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-11-28T21:38:49.579Z",
+    "published": "Sat, 28 Nov 2026 18:45:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2317549/how-scammers-get-your-email-address/",
+    "title": "How do scammers get your email address in the first place?",
+    "description": "If you&#39;ve gotten phishing emails, you may wonder how your address got out there for scammers to use.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-11-28T21:38:49.579Z",
+    "published": "Sat, 28 Nov 2026 18:15:00 +0000"
   }
 ]
