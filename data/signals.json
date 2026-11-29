@@ -14999,7 +14999,9 @@
     "source": "Hacker News (AI)",
     "category": "community",
     "discovered": "2026-08-04T20:58:20.187Z",
-    "published": "Tue, 04 Aug 2026 20:21:59 +0000"
+    "published": "Tue, 04 Aug 2026 20:21:59 +0000",
+    "processed": true,
+    "processedAt": "2026-11-29T02:58:21.740Z"
   },
   {
     "url": "https://optimustrend.blogspot.com/2026/08/googles-ai-earth-feature-fails-in-day_01827970193.html",
@@ -15008,7 +15010,9 @@
     "source": "Hacker News (AI)",
     "category": "community",
     "discovered": "2026-08-04T20:58:20.187Z",
-    "published": "Tue, 04 Aug 2026 20:19:57 +0000"
+    "published": "Tue, 04 Aug 2026 20:19:57 +0000",
+    "processed": true,
+    "processedAt": "2026-11-29T02:58:21.740Z"
   },
   {
     "url": "https://useknowable.ai/",
@@ -118065,5 +118069,38 @@
     "category": "news",
     "discovered": "2026-11-28T21:38:49.579Z",
     "published": "Sat, 28 Nov 2026 18:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/",
+    "title": "The pros and cons of using mechanical vs. membrane keyboards",
+    "description": "Mechanical keyboards have certain advantages over membrane keyboards, but each has its strengths, and what works best for you depends on what you need.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-11-29T02:56:14.899Z",
+    "published": "Sun, 29 Nov 2026 01:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-11-29T02:58:21.742Z"
+  },
+  {
+    "url": "https://www.engadget.com/2326061/apple-airtag-random-beeping-common-reasons/",
+    "title": "Common reasons your Apple AirTag will randomly beep",
+    "description": "Sometimes, your AirTag could randomly chime even if you're not making it a play a sound through Find My.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-11-29T02:56:14.899Z",
+    "published": "Sat, 28 Nov 2026 23:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-11-29T02:58:21.742Z"
+  },
+  {
+    "url": "https://www.engadget.com/2326053/using-alcohol-wipes-on-laptop-screen-risks/",
+    "title": "The risks of using alcohol wipes on your laptop screen",
+    "description": "Fingerprints on your laptop screen are a pain to clean. Before you reach for an alcohol wipe, see what the top laptop makers recommend and what to avoid.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-11-29T02:56:14.899Z",
+    "published": "Sat, 28 Nov 2026 21:45:00 +0000",
+    "processed": true,
+    "processedAt": "2026-11-29T02:58:21.742Z"
   }
 ]
