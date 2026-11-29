@@ -118102,5 +118102,60 @@
     "published": "Sat, 28 Nov 2026 21:45:00 +0000",
     "processed": true,
     "processedAt": "2026-11-29T02:58:21.742Z"
+  },
+  {
+    "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+    "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+    "description": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time.\nThe article Some shoppers let AI agent",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-11-29T11:44:34.416Z",
+    "published": "Sun, 29 Nov 2026 11:12:57 +0000",
+    "processed": true,
+    "processedAt": "2026-11-29T11:46:54.830Z"
+  },
+  {
+    "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+    "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+    "description": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could resh",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-11-29T11:44:34.416Z",
+    "published": "Sun, 29 Nov 2026 10:14:12 +0000",
+    "processed": true,
+    "processedAt": "2026-11-29T11:46:54.830Z"
+  },
+  {
+    "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+    "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+    "description": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there.\nThe article Amateur astronomers use OpenAI Codex to spot possible new ex",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-11-29T11:44:34.416Z",
+    "published": "Sun, 29 Nov 2026 09:35:23 +0000",
+    "processed": true,
+    "processedAt": "2026-11-29T11:46:54.830Z"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+    "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+    "description": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page.\nThe post LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs appeared fir",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-11-29T11:44:42.260Z",
+    "published": "Sun, 29 Nov 2026 05:22:39 +0000",
+    "processed": true,
+    "processedAt": "2026-11-29T11:46:54.830Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-startups/this-bengaluru-start-up-is-detecting-cancer-early-because-of-dogs",
+    "title": "This Bengaluru Deeptech Startup Pairs Sniffer Dogs With AI to Screen for Cancer",
+    "description": "Dognosis built its own AI model, part of Meta's V-JEPA class of video and world models, that analyses dogs' body language, brain activity, and respiratory",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-11-29T11:44:44.640Z",
+    "published": "Sun, 29 Nov 2026 05:30:00 GMT",
+    "processed": true,
+    "processedAt": "2026-11-29T11:46:54.830Z"
   }
 ]
