@@ -118465,5 +118465,276 @@
     "category": "news",
     "discovered": "2026-11-30T02:08:07.197Z",
     "published": "Sun, 29 Nov 2026 20:45:00 +0000"
+  },
+  {
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "title": "Edge AI in wonderland",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-11-30T12:07:44.963Z",
+    "published": "Mon, 30 Nov 2026 11:16:32 GMT",
+    "processed": true,
+    "processedAt": "2026-11-30T12:10:32.605Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+    "title": "AI learns from us. How can we learn from AI?",
+    "description": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. I",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-11-30T12:07:47.398Z",
+    "published": "Mon, 30 Nov 2026 10:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-11-30T12:10:32.605Z"
+  },
+  {
+    "url": "https://github.com/JustVugg/bunshin",
+    "title": "Show HN: Bunshin – A custom MicroVM engine giving AI agents desktops in ~100ms",
+    "description": "Article URL: https://github.com/JustVugg/bunshin\nComments URL: https://news.ycombinator.com/item?id=50698716\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-11-30T12:08:02.594Z",
+    "published": "Mon, 30 Nov 2026 11:52:48 +0000",
+    "processed": true,
+    "processedAt": "2026-11-30T12:10:32.605Z"
+  },
+  {
+    "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo",
+    "title": "'Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject",
+    "description": "Article URL: https://www.bbc.co.uk/news/articles/cqn8340xvvxlo\nComments URL: https://news.ycombinator.com/item?id=50698656\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-11-30T12:08:02.595Z",
+    "published": "Mon, 30 Nov 2026 11:43:55 +0000",
+    "processed": true,
+    "processedAt": "2026-11-30T12:10:32.605Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=ZzGKnMD-rTs",
+    "title": "The Claude sabotage drama is getting weird [video]",
+    "description": "Article URL: https://www.youtube.com/watch?v=ZzGKnMD-rTs\nComments URL: https://news.ycombinator.com/item?id=50698523\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-11-30T12:08:02.595Z",
+    "published": "Mon, 30 Nov 2026 11:24:07 +0000",
+    "processed": true,
+    "processedAt": "2026-11-30T12:10:32.605Z"
+  },
+  {
+    "url": "https://www.reuters.com/world/openai-asks-indian-court-rule-copyright-law-cannot-cover-overseas-ai-training-2026-11-30/",
+    "title": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training",
+    "description": "Article URL: https://www.reuters.com/world/openai-asks-indian-court-rule-copyright-law-cannot-cover-overseas-ai-training-2026-11-30/\nComments URL: https://news.ycombinator.com/item?id=50698448\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-11-30T12:08:02.595Z",
+    "published": "Mon, 30 Nov 2026 11:15:19 +0000"
+  },
+  {
+    "url": "https://github.com/finogeeks/finsafe",
+    "title": "Show HN: FinShield – Windows AppContainer sandboxing for mainstream AI agents",
+    "description": "Article URL: https://github.com/finogeeks/finsafe\nComments URL: https://news.ycombinator.com/item?id=50698267\nPoints: 1\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-11-30T12:08:02.595Z",
+    "published": "Mon, 30 Nov 2026 10:52:32 +0000"
+  },
+  {
+    "url": "https://belfortlabs.com/blog/bel-0",
+    "title": "Homomorphic Encrypted LLM",
+    "description": "Article URL: https://belfortlabs.com/blog/bel-0\nComments URL: https://news.ycombinator.com/item?id=50698248\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-11-30T12:08:02.595Z",
+    "published": "Mon, 30 Nov 2026 10:49:27 +0000"
+  },
+  {
+    "url": "https://bel.belfortlabs.com/about",
+    "title": "Bel-0 is the first end-to-end encrypted LLM",
+    "description": "Article URL: https://bel.belfortlabs.com/about\nComments URL: https://news.ycombinator.com/item?id=50698190\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-11-30T12:08:02.595Z",
+    "published": "Mon, 30 Nov 2026 10:42:08 +0000"
+  },
+  {
+    "url": "https://github.com/mdrzn/getAnamne",
+    "title": "Open source extension to save AI chats locally or on Obsidian",
+    "description": "Article URL: https://github.com/mdrzn/getAnamne\nComments URL: https://news.ycombinator.com/item?id=50698166\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-11-30T12:08:02.595Z",
+    "published": "Mon, 30 Nov 2026 10:39:33 +0000"
+  },
+  {
+    "url": "https://www.forbes.com/sites/jimosman/2026/11/29/the-fed-has-exposed-a-3-trillion-risk-in-ai-stocks/",
+    "title": "The Fed Has Exposed a $3T Risk in AI Stocks",
+    "description": "Article URL: https://www.forbes.com/sites/jimosman/2026/11/29/the-fed-has-exposed-a-3-trillion-risk-in-ai-stocks/\nComments URL: https://news.ycombinator.com/item?id=50698131\nPoints: 4\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-11-30T12:08:02.595Z",
+    "published": "Mon, 30 Nov 2026 10:34:54 +0000"
+  },
+  {
+    "url": "https://lefttosolve.com/",
+    "title": "Left to Solve: 46,758 open math problems, attacked by AI agents",
+    "description": "Article URL: https://lefttosolve.com/\nComments URL: https://news.ycombinator.com/item?id=50697853\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-11-30T12:08:02.595Z",
+    "published": "Mon, 30 Nov 2026 09:58:07 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50697831",
+    "title": "Ask HN: How do you approach testing AI-powered features in applications?",
+    "description": "Two of our e-commerce clients are adding AI search. One sells supplements, the other sells lingerie and sex toys. Both are established brands.What I need to check:- it understands what the shopper means, not just keywords\n- it only recommends the client's own products\n- it follows the system prompt",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-11-30T12:08:02.595Z",
+    "published": "Mon, 30 Nov 2026 09:54:21 +0000"
+  },
+  {
+    "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/discussions/84",
+    "title": "Ryzen AI Max+ Pro 495 192GB: Qwen Q6,249K Context Benchmark,ROCm and Mem Results",
+    "description": "Article URL: https://huggingface.co/Qwen/Qwen3.8-Flash-Next/discussions/84\nComments URL: https://news.ycombinator.com/item?id=50697662\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-11-30T12:08:02.595Z",
+    "published": "Mon, 30 Nov 2026 09:32:34 +0000"
+  },
+  {
+    "url": "https://www.nlmtools.com/blog/connect-notebooklm-to-claude",
+    "title": "Connecting NotebookLM to Claude with Google's Official MCP Server",
+    "description": "Article URL: https://www.nlmtools.com/blog/connect-notebooklm-to-claude\nComments URL: https://news.ycombinator.com/item?id=50697650\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-11-30T12:08:02.595Z",
+    "published": "Mon, 30 Nov 2026 09:30:52 +0000"
+  },
+  {
+    "url": "https://chromewebstore.google.com/detail/gistbox/jkbbahoipdpcoickbplejfkkebcnpocg",
+    "title": "Show HN: Made my first web extension which exports AI chats as diff files",
+    "description": "Article URL: https://chromewebstore.google.com/detail/gistbox/jkbbahoipdpcoickbplejfkkebcnpocg\nComments URL: https://news.ycombinator.com/item?id=50697549\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-11-30T12:08:02.595Z",
+    "published": "Mon, 30 Nov 2026 09:16:42 +0000"
+  },
+  {
+    "url": "https://github.com/marketplace/actions/kavach-ai-security-inspector",
+    "title": "Kavach AI – Offline, sub-16ms PR security scanner with 1-click patches",
+    "description": "Article URL: https://github.com/marketplace/actions/kavach-ai-security-inspector\nComments URL: https://news.ycombinator.com/item?id=50697182\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-11-30T12:08:02.595Z",
+    "published": "Mon, 30 Nov 2026 08:22:16 +0000"
+  },
+  {
+    "url": "https://deepsweep.ai/blog/ai-model-retirements-november-december-2026",
+    "title": "One Claude model retires 30 Nov; two Gemini IDs silently change models 1 Dec",
+    "description": "Article URL: https://deepsweep.ai/blog/ai-model-retirements-november-december-2026\nComments URL: https://news.ycombinator.com/item?id=50697101\nPoints: 1\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-11-30T12:08:02.595Z",
+    "published": "Mon, 30 Nov 2026 08:10:25 +0000"
+  },
+  {
+    "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+    "title": "'I told it to never call me again': AI bots wreak havoc with restaurant bookings",
+    "description": "Article URL: https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse\nComments URL: https://news.ycombinator.com/item?id=50697044\nPoints: 6\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-11-30T12:08:02.595Z",
+    "published": "Mon, 30 Nov 2026 08:03:21 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50696959",
+    "title": "Claude Code and AI agents read local files directly",
+    "description": "Comments URL: https://news.ycombinator.com/item?id=50696959\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-11-30T12:08:02.595Z",
+    "published": "Mon, 30 Nov 2026 07:52:01 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+    "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+    "description": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-11-30T12:08:16.599Z",
+    "published": "Mon, 30 Nov 2026 08:00:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+    "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
+    "description": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-11-30T12:08:16.599Z",
+    "published": "Mon, 30 Nov 2026 07:00:00 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/at-10-paise-a-minute-bodhan-ai-is-pricing-indias-education-dpi-for-scale",
+    "title": "​​At 10 Paise a Minute, Bodhan AI is Pricing India's Education DPI for Scale",
+    "description": "The IIT Madras-incubated non-profit is developing multilingual AI models, student and teacher assistants, and shared infrastructure to bring personalised",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-11-30T12:08:21.786Z",
+    "published": "Mon, 30 Nov 2026 12:06:23 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/amazon-takes-on-microsoft-office-with-new-ai-powered-workplace-apps",
+    "title": "Amazon Takes On Microsoft Office With New AI-Powered Workplace Apps",
+    "description": "Amazon Web Services’ Quick Docs, Quick Sheets, and Quick Slides will compete with Microsoft Office by bringing AI agents into respective workflows, with",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-11-30T12:08:21.786Z",
+    "published": "Mon, 30 Nov 2026 10:28:32 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/astrobase-raises-75-million-in-series-a-funding-led-by-peak-xv",
+    "title": "Astrobase Raises $75 Million in Series A Funding Led by Peak XV",
+    "description": "The Bengaluru-based space company will use the capital to develop reusable rockets, expand manufacturing and prepare for its first orbital launch in 2029.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-11-30T12:08:21.786Z",
+    "published": "Mon, 30 Nov 2026 06:31:30 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/how-agentic-ai-is-changing-the-way-data-centres-work",
+    "title": "How Agentic AI is Changing the Way Data Centres Work",
+    "description": "Agentic AI is reshaping data centre architecture by increasing demand for CPUs alongside GPUs. Unlike chatbots, agents plan tasks, retrieve enterprise data",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-11-30T12:08:21.786Z",
+    "published": "Mon, 30 Nov 2026 06:24:43 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/rocket-new-to-shut-down-ai-vibe-coding-platform-after-funding-setback",
+    "title": "Rocket New to Shut Down AI Vibe-Coding Platform After Funding Setback",
+    "description": "The startup will close its platform on December 31, after a proposed $40-50 million funding round fell through. It has disputed reported discrepancies in its",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-11-30T12:08:21.786Z",
+    "published": "Mon, 30 Nov 2026 04:37:39 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/elon-musk-weighs-in-on-ai-cryptography-breakthrough-rumours-as-21-cryptographers-form-review-group",
+    "title": "Elon Musk Weighs In on AI Cryptography Breakthrough Rumours as 21 Cryptographers Form Review Group",
+    "description": "A practical breakthrough in breaking widely used cryptographic systems could have far-reaching consequences. Modern financial transactions, government",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-11-30T12:08:21.786Z",
+    "published": "Mon, 30 Nov 2026 04:26:19 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/embargo-mon-9am-more-than-half-of-cios-to-miss-ai-roi-targets-in-2027-forrester",
+    "title": "More Than Half of CIOs to Miss AI ROI Targets in 2027: Forrester",
+    "description": "Indian enterprises will also face pressure to modernise legacy systems and govern autonomous agents as AI moves into business-critical operations.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-11-30T12:08:21.786Z",
+    "published": "Mon, 30 Nov 2026 03:25:00 GMT"
   }
 ]
