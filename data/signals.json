@@ -118736,5 +118736,447 @@
     "category": "ml",
     "discovered": "2026-11-30T12:08:21.786Z",
     "published": "Mon, 30 Nov 2026 03:25:00 GMT"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "description": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-01T02:58:52.655Z",
+    "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-01T03:01:29.036Z"
+  },
+  {
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "title": "People must remain in control of the future",
+    "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-01T02:58:52.655Z",
+    "published": "Mon, 30 Nov 2026 00:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-01T03:01:29.036Z"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "title": "How agents are reshaping software engineering",
+    "description": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+    "source": "Google AI Blog",
+    "category": "llm",
+    "discovered": "2026-12-01T02:58:54.388Z",
+    "published": "Mon, 30 Nov 2026 17:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-01T03:01:29.036Z"
+  },
+  {
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "description": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+    "source": "Google AI Blog",
+    "category": "llm",
+    "discovered": "2026-12-01T02:58:54.388Z",
+    "published": "Mon, 30 Nov 2026 15:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-01T03:01:29.036Z"
+  },
+  {
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-01T02:58:55.048Z",
+    "published": "Mon, 30 Nov 2026 22:15:02 GMT",
+    "processed": true,
+    "processedAt": "2026-12-01T03:01:29.036Z"
+  },
+  {
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-01T02:58:55.048Z",
+    "published": "Mon, 30 Nov 2026 16:17:39 GMT"
+  },
+  {
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-01T02:58:55.048Z",
+    "published": "Mon, 30 Nov 2026 15:10:01 GMT"
+  },
+  {
+    "url": "https://huggingface.co/blog/nvidia/autofa",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-01T02:58:55.048Z",
+    "published": "Mon, 30 Nov 2026 13:56:10 GMT"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+    "description": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:58:56.171Z",
+    "published": "Mon, 30 Nov 2026 21:17:40 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+    "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+    "description": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:58:56.171Z",
+    "published": "Mon, 30 Nov 2026 20:09:28 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+    "description": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:58:56.171Z",
+    "published": "Mon, 30 Nov 2026 17:00:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "title": "Google backtracks on controversial AI training policy",
+    "description": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:58:56.171Z",
+    "published": "Mon, 30 Nov 2026 16:44:41 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+    "description": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:58:56.171Z",
+    "published": "Mon, 30 Nov 2026 16:15:45 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "description": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:58:56.171Z",
+    "published": "Mon, 30 Nov 2026 15:59:45 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+    "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+    "description": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:58:56.171Z",
+    "published": "Mon, 30 Nov 2026 15:45:19 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+    "description": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:58:56.171Z",
+    "published": "Mon, 30 Nov 2026 15:05:53 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+    "title": "This startup uses AI to predict building and bridge collapses from space",
+    "description": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:58:56.171Z",
+    "published": "Mon, 30 Nov 2026 14:23:06 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+    "description": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:58:56.171Z",
+    "published": "Mon, 30 Nov 2026 14:11:43 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+    "description": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:58:56.171Z",
+    "published": "Mon, 30 Nov 2026 13:47:50 +0000"
+  },
+  {
+    "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+    "title": "Amazon takes another shot at productivity software, this time with AI agents",
+    "description": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+    "source": "Ars Technica AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:58:56.744Z",
+    "published": "Mon, 30 Nov 2026 20:13:36 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+    "title": "AI has helped crack the No. 1 problem in math. What now?",
+    "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most pres",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:58:57.338Z",
+    "published": "Mon, 30 Nov 2026 18:19:07 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+    "title": "Here’s what you need to know about AI’s potential threat to encryption",
+    "description": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:58:57.338Z",
+    "published": "Mon, 30 Nov 2026 16:40:30 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+    "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+    "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out Decembe",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:58:57.338Z",
+    "published": "Mon, 30 Nov 2026 13:10:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+    "title": "Greater Zurich: A frontier lab for physical AI",
+    "description": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:58:57.338Z",
+    "published": "Mon, 30 Nov 2026 13:00:00 +0000"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/connect-an-ai-phone-agent",
+    "title": "How to connect an AI phone agent to a phone number: Twilio, SIP trunk, or register call",
+    "description": "Connect an AI phone agent to a phone number with Twilio import, a register call endpoint, or SIP trunking. Compare options, transfers, and testing.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-01T02:58:59.255Z",
+    "published": "Mon, 30 Nov 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://towardsdatascience.com/superposition-vs-clean-neurons-tested-in-a-40-neuron-toy-model/",
+    "title": "Superposition vs. Clean Neurons Tested in a 40-Neuron Toy Model",
+    "description": "Across three synthetic worlds, the same 40-neuron absolute-value network grouped related features below chance, at chance, or at 2.2 times chance.\nThe post Superposition vs. Clean Neurons Tested in a 40-Neuron Toy Model appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-01T02:59:06.679Z",
+    "published": "Mon, 30 Nov 2026 18:30:00 GMT"
+  },
+  {
+    "url": "https://towardsdatascience.com/why-a-weekday-average-beat-sarimax-on-bucketheads-wikipedia-traffic/",
+    "title": "Why a Weekday Average Beat SARIMAX on Buckethead’s Wikipedia Traffic",
+    "description": "After SARIMAX systematically overpredicted traffic and LightGBM corrections offered little improvement, TimesFM 2.5 and Chronos-2 outperformed the weekday baseline.\nThe post Why a Weekday Average Beat SARIMAX on Buckethead’s Wikipedia Traffic appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-01T02:59:06.679Z",
+    "published": "Mon, 30 Nov 2026 17:17:44 GMT"
+  },
+  {
+    "url": "https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/",
+    "title": "GPT-6.2 Sol vs. Gemini 4 Neon for Coding in Codex and Antigravity",
+    "description": "Google's SWE-sweep put Neon at 39% in Antigravity and Sol at 8.3% in Codex, and two hands-on builds show how each harness shapes the model.\nThe post GPT-6.2 Sol vs. Gemini 4 Neon for Coding in Codex and Antigravity appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-01T02:59:06.679Z",
+    "published": "Mon, 30 Nov 2026 13:00:00 GMT"
+  },
+  {
+    "url": "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+    "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+    "description": "SpaceXSI brings Cursor and its existing AI coding tools together under the new Grok Build brand. The desktop app gets a completely rewritten Agents Window, multiplayer projects, and computer use. The company also announces plans to expand computing capacity to more than 10 GW and launch its",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-01T02:59:07.825Z",
+    "published": "Mon, 30 Nov 2026 20:00:35 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+    "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
+    "description": "OpenAI is calling for common standards in developing superintelligence. The company proposes adjustable capability caps and proof of safety before crossing specific thresholds. Sam Altman, Greg Brockman, and OpenAI say they would rather forgo superintelligence \"than build it in a way that s",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-01T02:59:07.825Z",
+    "published": "Mon, 30 Nov 2026 19:38:08 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/",
+    "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+    "description": "Anthropic's Claude discovered a vulnerability in lattice-based post-quantum encryption, according to cryptography researcher Nadim Kobeissi. The flaw affects ML-KEM, Falcon, and ML-DSA. The result only concerns quantum computers for now.\nThe article Anthropic reportedly used Claude to find",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-01T02:59:07.825Z",
+    "published": "Mon, 30 Nov 2026 19:10:31 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+    "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+    "description": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give the government the power to block model releases and impose a",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-01T02:59:07.825Z",
+    "published": "Mon, 30 Nov 2026 14:55:18 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/",
+    "title": "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong",
+    "description": "After The Atlantic published allegations that his work was AI-generated, the Caine Prize committee investigated and cleared author Simbarashe Kundizeza. The committee didn't rely on AI detection tools like Pangram to reach its conclusion. Instead, the panel examined metadata, timestamps fro",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-01T02:59:07.825Z",
+    "published": "Mon, 30 Nov 2026 14:23:14 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+    "title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
+    "description": "AWS is launching its own AI office tools for documents, spreadsheets, and presentations.\nThe article Amazon starts rolling out AI office tools in December, betting AI will take over most document work appeared first on The Decoder.",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-01T02:59:07.825Z",
+    "published": "Mon, 30 Nov 2026 13:57:13 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/",
+    "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
+    "description": "Amazon plans to sell its own AI chips directly to other companies to compete with Nvidia, AMD, and Google.\nThe article Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027 appeared first on The Decoder.",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-01T02:59:07.825Z",
+    "published": "Mon, 30 Nov 2026 13:56:35 +0000"
+  },
+  {
+    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "description": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.\nThe post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+    "source": "GitHub Copilot Blog",
+    "category": "code",
+    "discovered": "2026-12-01T02:59:12.631Z",
+    "published": "Mon, 30 Nov 2026 17:30:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+    "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+    "description": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:59:14.039Z",
+    "published": "Mon, 30 Nov 2026 18:02:03 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-highlights/where-builders-meet-agentic-ai-what-to-expect-at-the-intuit-india-ai-summit-this-december",
+    "title": "Where Builders Meet Agentic AI: What to Expect at the Intuit India AI Summit This December",
+    "description": "Intuit India AI Summit brings AI practitioners from the ecosystem to discuss, debate, and decode the future of intelligence.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-01T02:59:18.235Z",
+    "published": "Mon, 30 Nov 2026 14:15:12 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/prodapt-certified-as-best-firm-for-forward-deployed-engineers",
+    "title": "Prodapt Certified as Best Firm for Forward-Deployed Engineers",
+    "description": "Prodapt has been certified as a Best Firm for Forward-Deployed Engineers by Analytics India Magazine (AIM). The recognition is based on structured feedback from",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-01T02:59:18.235Z",
+    "published": "Mon, 30 Nov 2026 14:02:28 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-highlights/yubi-certified-as-best-firm-for-data-scientists",
+    "title": "Yubi Certified as Best Firm for Data Scientists",
+    "description": "Yubi has been certified as a Best Firm for Data Scientists by Analytics India Magazine (AIM) based on feedback from its data science professionals. The",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-01T02:59:18.235Z",
+    "published": "Mon, 30 Nov 2026 13:51:23 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2328320/add-hours-macbook-battery-life-safari-switch/",
+    "title": "You could add hours to your MacBook's battery life with a browser switch",
+    "description": "Apple has claimed Safari is kinder to your battery than Chrome for years now.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:59:20.512Z",
+    "published": "Tue, 01 Dec 2026 01:30:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2328190/ways-get-your-phone-ready-holiday-road-trip/",
+    "title": "3 ways to get your phone ready for a holiday road trip",
+    "description": "Your smartphone powers navigation, entertainment and emergency resources on the road, so make sure it&#39;s ready to travel.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:59:20.512Z",
+    "published": "Tue, 01 Dec 2026 00:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
+    "title": "Cursor has been officially Grok-ified",
+    "description": "Cursor is now Grok Build, but retains the agent harness that made it popular.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:59:20.512Z",
+    "published": "Mon, 30 Nov 2026 22:01:43 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/",
+    "title": "Apple Calendar users are getting two new features with iOS 27.3",
+    "description": "The update moves Calendar's main buttons and expands what Siri AI can do with it.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:59:20.512Z",
+    "published": "Mon, 30 Nov 2026 21:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/",
+    "title": "Google is adding a new way to opt out of its AI training programs",
+    "description": "Keep your search history without giving Google yet more data.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:59:20.512Z",
+    "published": "Mon, 30 Nov 2026 20:57:05 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2331356/perplexity-hit-with-class-action-lawsuit-over-comet-brower-privacy-lapse/",
+    "title": "Perplexity hit with class action lawsuit over Comet browser's privacy lapse",
+    "description": "The legal action revolves around the effectiveness of Comet's Browsing History Access Setting toggle.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:59:20.512Z",
+    "published": "Mon, 30 Nov 2026 19:33:48 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2331256/fraimic-review-a-compelling-ai-art-frame/",
+    "title": "Fraimic review: A compelling AI art frame that doesn't need a subscription",
+    "description": "Fraimic is an E Ink display that works surprisingly well for artwork, but stick to the masterpieces.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:59:20.512Z",
+    "published": "Mon, 30 Nov 2026 19:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2331213/we-finally-have-a-trailer-for-the-mysterious-star-wars-starfighter/",
+    "title": "We finally have a trailer for the mysterious Star Wars: Starfighter",
+    "description": "Ryan Gosling plays a guy named Kade Auberon, who may or may not be a Jedi.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-01T02:59:20.512Z",
+    "published": "Mon, 30 Nov 2026 18:09:15 +0000"
   }
 ]
