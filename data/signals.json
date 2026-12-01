@@ -119178,5 +119178,645 @@
     "category": "news",
     "discovered": "2026-12-01T02:59:20.512Z",
     "published": "Mon, 30 Nov 2026 18:09:15 +0000"
+  },
+  {
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-01T20:45:23.231Z",
+    "published": "Tue, 01 Dec 2026 16:30:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-01T20:48:02.597Z"
+  },
+  {
+    "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:25.569Z",
+    "published": "Tue, 01 Dec 2026 15:56:55 GMT",
+    "processed": true,
+    "processedAt": "2026-12-01T20:48:02.597Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+    "description": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:26.708Z",
+    "published": "Tue, 01 Dec 2026 20:16:23 +0000",
+    "processed": true,
+    "processedAt": "2026-12-01T20:48:02.597Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+    "title": "Meta’s Muse Charm is officially on sale",
+    "description": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:26.708Z",
+    "published": "Tue, 01 Dec 2026 20:11:18 +0000",
+    "processed": true,
+    "processedAt": "2026-12-01T20:48:02.597Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "description": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:26.708Z",
+    "published": "Tue, 01 Dec 2026 18:59:25 +0000",
+    "processed": true,
+    "processedAt": "2026-12-01T20:48:02.597Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+    "description": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:26.708Z",
+    "published": "Tue, 01 Dec 2026 17:45:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+    "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+    "description": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:26.708Z",
+    "published": "Tue, 01 Dec 2026 17:15:52 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+    "title": "Google expands its tools for publishers as search traffic dries up",
+    "description": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:26.708Z",
+    "published": "Tue, 01 Dec 2026 16:01:24 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+    "title": "Huang defends China chip strategy, denies national security violations",
+    "description": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:26.708Z",
+    "published": "Tue, 01 Dec 2026 15:10:22 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+    "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+    "description": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:26.708Z",
+    "published": "Tue, 01 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+    "description": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:26.708Z",
+    "published": "Tue, 01 Dec 2026 08:30:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+    "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+    "description": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:26.708Z",
+    "published": "Tue, 01 Dec 2026 08:00:00 +0000"
+  },
+  {
+    "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+    "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+    "description": "New algorithm is wildly impractical. Here's why it matters anyway.",
+    "source": "Ars Technica AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:27.325Z",
+    "published": "Tue, 01 Dec 2026 19:17:08 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+    "title": "Building the next cognitive network",
+    "description": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:28.030Z",
+    "published": "Tue, 01 Dec 2026 15:00:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+    "title": "The Download: AI’s impacts on cryptography and medicine",
+    "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptogra",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:28.030Z",
+    "published": "Tue, 01 Dec 2026 13:10:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+    "title": "Securing the enterprise with AI detection and response",
+    "description": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:28.030Z",
+    "published": "Tue, 01 Dec 2026 13:00:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+    "title": "Raising the stakes for enterprise networks with AI modernization",
+    "description": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:28.030Z",
+    "published": "Tue, 01 Dec 2026 12:00:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+    "description": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:28.030Z",
+    "published": "Tue, 01 Dec 2026 10:25:16 +0000"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/nothing-ear-note",
+    "title": "Nothing’s new Ear (note) uses ElevenLabs Scribe v3 to transcribe recordings",
+    "description": "Nothing's first AI hardware product, Ear (note), records conversations and uses ElevenLabs Scribe v3 to turn them into accurate transcripts.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-01T20:45:30.347Z",
+    "published": "Tue, 01 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/cyberagent-legit-elevenmusic",
+    "title": "How CyberAgent Legit made music for the dance floor with ElevenMusic",
+    "description": "Japanese dance team CyberAgent Legit used ElevenMusic to create three original tracks for its solo show at Toyosu PIT in Tokyo.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-01T20:45:30.347Z",
+    "published": "Tue, 01 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://towardsdatascience.com/enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline/",
+    "title": "Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline",
+    "description": "A 24-day calendar for AI engineers covering parsing, retrieval, validated generation, and controlled agents, starting with the case for keyword search.\nThe post Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:39.022Z",
+    "published": "Tue, 01 Dec 2026 18:54:46 GMT"
+  },
+  {
+    "url": "https://towardsdatascience.com/ab-testing-explained-three-methods-one-082-point-retention-drop/",
+    "title": "A/B Testing Explained: Three Methods, One 0.82-Point Retention Drop",
+    "description": "A step-by-step Python case study on synthetic Cookie Cats data, from an SRM check and outlier removal to bootstrap intervals and power analysis.\nThe post A/B Testing Explained: Three Methods, One 0.82-Point Retention Drop appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:39.022Z",
+    "published": "Tue, 01 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+    "title": "Google is finally showing website owners how much traffic AI-powered search actually sends them",
+    "description": "Google is adding four new features to Search Console, and for the first time, publishers and brands can track in detail how their content performs in AI Overviews and AI Mode. AI query groups show impression share, clicks, and CTR for generative AI features. New AI reports cover YouTube, In",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:40.258Z",
+    "published": "Tue, 01 Dec 2026 20:36:00 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+    "title": "Amazon pitches open-weight model Ergo against China's top AI, but restricts resellers above $20 million",
+    "description": "Amazon is pitching its new open-weight model, Ergo, as a US answer to China's leading open models, such as Kimi K3.1 Pro. According to Amazon, Ergo leads US open-weight models on coding benchmarks such as DeepSWE (74.2 percent) and FrontierSWE v2 (31.5 percent), but trails the top Chinese m",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:40.258Z",
+    "published": "Tue, 01 Dec 2026 20:34:41 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
+    "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
+    "description": "The UK AI Security Institute warns that AI is increasingly being used to build new AI systems. At OpenAI, spending on research agents already exceeds staff costs. Prime Minister Burnham is calling for an international \"line in the sand\" and wants to use the UK's G20 presidency to push for a",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:40.258Z",
+    "published": "Tue, 01 Dec 2026 19:57:20 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+    "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
+    "description": "Google wants to turn Search into a personal AI agent starting in 2027, according to an internal strategy paper. Beyond research, the agent would send emails, shop, and call businesses. That would require tightly linking services such as Search, Gemini, Chrome, and Workspace and would leave",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:40.258Z",
+    "published": "Tue, 01 Dec 2026 18:19:21 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/nvidia-teams-up-with-ai-labs-and-cybersecurity-firms-to-build-its-next-generation-of-open-ai-models/",
+    "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+    "description": "Nvidia announced the Nemotron 4 model family at GTC, designed for long-running code and knowledge agents. The multimodal models are supposed to deliver up to five times higher throughput while staying fast even as context windows grow. Nemotron 4 Super, the first variant, is set to ship in",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:40.258Z",
+    "published": "Tue, 01 Dec 2026 17:08:05 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/",
+    "title": "GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap",
+    "description": "GITEX GLOBAL runs December 7 through 11 in Dubai, bringing together more than 6,000 exhibitors and around 200,000 industry visitors. US giants like Microsoft and Nvidia will share floor space with China's Huawei and Chinese robotics manufacturers, a geopolitical coexistence that's become ra",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:40.258Z",
+    "published": "Tue, 01 Dec 2026 16:01:18 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+    "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+    "description": "OpenAI is reportedly struggling to close its $20 billion funding round as investors hesitate after Anthropic's record $100 billion IPO. Its target valuation dropped from $1.4 trillion to $1.25 trillion, and the deadline was extended. Meanwhile, OpenAI reportedly spends $13.5 billion a quart",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:40.258Z",
+    "published": "Tue, 01 Dec 2026 13:29:36 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
+    "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
+    "description": "Nvidia has unveiled Kyber Galaxy, a space-ready AI system built on its Vera Rubin architecture that is slated to launch into orbit with SpaceX next year. The chipmaker says the hardware matches the compute density of an Earth-based rack while taking up a third of the space. But lenders are",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:40.258Z",
+    "published": "Tue, 01 Dec 2026 12:31:34 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+    "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
+    "description": "OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud.\nThe article Codex gains browser and desktop control, letting it build and test web apps autonomously appeared first on The Decoder.",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:40.258Z",
+    "published": "Tue, 01 Dec 2026 12:28:12 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/",
+    "title": "OpenAI warns an AI encryption breakthrough could melt the internet as Anthropic's models find a theoretical weakness",
+    "description": "Unreleased Claude models from Anthropic have attacked a 14-year-old math problem underlying lattice cryptography, the technique expected to protect against future quantum computers. The attack isn't practical today, but OpenAI research chief Mark Chen told staff to stop using AI on cryptogr",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:40.258Z",
+    "published": "Tue, 01 Dec 2026 10:37:11 +0000"
+  },
+  {
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "description": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.\nThe post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+    "source": "GitHub Copilot Blog",
+    "category": "code",
+    "discovered": "2026-12-01T20:45:45.148Z",
+    "published": "Mon, 30 Nov 2026 17:30:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+    "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+    "description": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:46.453Z",
+    "published": "Tue, 01 Dec 2026 20:42:45 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+    "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+    "description": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:46.453Z",
+    "published": "Tue, 01 Dec 2026 17:35:16 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+    "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+    "description": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:46.453Z",
+    "published": "Tue, 01 Dec 2026 16:08:37 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+    "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+    "description": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:46.453Z",
+    "published": "Tue, 01 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+    "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+    "description": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:46.453Z",
+    "published": "Tue, 01 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
+    "title": "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder",
+    "description": "Mistral AI released Mistral Multimodal Embed (Clipstral), a 1.24B open-weight model that maps images, videos and multilingual text into one 1,024-dimension space. It leads open models up to 4B on image and video retrieval.\nThe post Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder a",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:48.753Z",
+    "published": "Tue, 01 Dec 2026 16:09:13 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/",
+    "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
+    "description": "DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway. In production, it matched native search accuracy while cutting search cost from $7.90 to $0.110 per 1,000 queries.\nThe post DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:48.753Z",
+    "published": "Tue, 01 Dec 2026 07:23:55 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/11/30/elementalsoul-claude-bughunter-bug-bounty-skills-claude-code/",
+    "title": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
+    "description": "Claude-BugHunter is an open-source skill bundle that gives Claude Code 85 bug bounty and external red-team skills, 16 slash commands, a scope-enforcing engine and a 7-Question validation gate built from disclosed HackerOne reports.\nThe post Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bund",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:48.753Z",
+    "published": "Tue, 01 Dec 2026 06:15:49 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-highlights/logic-pursuits-certified-as-best-firm-for-women-in-tech",
+    "title": "Logic Pursuits Certified as Best Firm for Women in Tech",
+    "description": "Logic Pursuits has been recognized as a top firm for women in tech by AIM, highlighting its commitment to inclusive workplace culture and empowerment.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:51.217Z",
+    "published": "Tue, 01 Dec 2026 13:45:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/anthropic-tie-up-ai-cops-and-ai-ministers-inside-indias-govtech-push-in-2026",
+    "title": "Anthropic Tie-Up, AI Cops, and AI Ministers: Inside India's GovTech Push in 2026",
+    "description": "From Maharashtra's Sarvam rollout to Uttar Pradesh's AI stack, nine government AI partnerships moved the needle in 2026. But not enough.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:51.217Z",
+    "published": "Tue, 01 Dec 2026 13:40:46 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/google-expands-ai-manufacturing-logistics-and-energy-investments-in-andhra-pradesh",
+    "title": "Google Expands AI Manufacturing, Logistics, Energy Investments in Andhra Pradesh",
+    "description": "The initiatives include a rack-scale AI system integration facility in Visakhapatnam, a three-year energy programme and Gemini-powered solutions for healthcare",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:51.217Z",
+    "published": "Tue, 01 Dec 2026 13:38:40 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/nvidia-partners-with-spacex-to-take-ai-data-centres-into-orbit",
+    "title": "NVIDIA's AI Chips Will Now Power SpaceX's 1 Million Data Centre Satellites",
+    "description": "NVIDIA's Kyber Galaxy AI will use SpaceX's solar-powered satellites and Vera Rubin systems for Earth observation data and geospatial AI applications.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:51.217Z",
+    "published": "Tue, 01 Dec 2026 12:31:34 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/neuralgarage-raises-3-million-in-series-a-to-scale-ai-models-for-film-production",
+    "title": "NeuralGarage Raises $3 Million in Series A to Scale AI Models for Film Production",
+    "description": "Its flagship product, VisualDub, uses AI to synchronise actors' lip movements and facial expressions with dubbed dialogue in another language while preserving",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:51.217Z",
+    "published": "Tue, 01 Dec 2026 11:21:49 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/cerebras-nvidia-partner-to-accelerate-agentic-ai-inference",
+    "title": "Cerebras, NVIDIA Partner to Accelerate Agentic AI Inference",
+    "description": "The combination is intended to address the growing computing requirements of reasoning models and AI agents, which process larger amounts of context and",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:51.217Z",
+    "published": "Tue, 01 Dec 2026 11:18:29 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/nites-seeks-national-rules-for-ai-linked-job-cuts-in-indian-it",
+    "title": "Tired of 'Voluntary Retirement' Spin, India's IT Union Wants Hard Rules on AI Layoffs",
+    "description": "India's IT employee body NITES wants companies to disclose positions affected by automation and show whether workers were retrained or moved into other roles.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:51.217Z",
+    "published": "Tue, 01 Dec 2026 11:13:58 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-trends/gemini-neon-wins-over-developers-as-claude-comes-under-fire",
+    "title": "Gemini Neon Wins over Developers as Claude Comes Under Fire",
+    "description": "AI gateway platform OpenRouter shared that on November 29, users spent more on models from Google than from Anthropic for the first time in 2026.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:51.217Z",
+    "published": "Tue, 01 Dec 2026 10:55:53 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/canada-warns-of-cyber-threats-as-ai-linked-breach-hits-government-network",
+    "title": "Now Canada Sounds Alarm on AI Cyberwar as Hackers Breach Govt Network",
+    "description": "Canada temporarily took its New Export Controls Online service offline after detecting unauthorised activity, while warning that other public websites may also",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:51.217Z",
+    "published": "Tue, 01 Dec 2026 10:31:39 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/bengalurus-ixana-raises-19-mn-brings-its-wi-r-chips-to-production",
+    "title": "Bengaluru's Ixana Hits $19 Mn War Chest as It Takes Wireless Chips to Production",
+    "description": "The Purdue-backed semiconductor startup is targeting AI wearables with a low-energy wireless network that connects glasses, earbuds, and sensors to smartphones.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:51.217Z",
+    "published": "Tue, 01 Dec 2026 09:58:01 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/birlasoft-ptc-expand-partnership-with-focus-on-ai-in-engineering-manufacturing",
+    "title": "Birlasoft, PTC Expand Partnership With Focus on AI in Engineering, Manufacturing",
+    "description": "The companies will examine AI applications in engineering knowledge, product data quality, regulatory compliance and manufacturing intelligence.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:51.217Z",
+    "published": "Tue, 01 Dec 2026 09:16:09 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/soket-ai-raises-6-million-in-equity-reaches-27-million-in-total-backing-as-it-unveils-eka-1",
+    "title": "After Year-Long Push, Soket AI Closes $27 Mn Seed Funding Round",
+    "description": "Alongside the funding update, Soket has introduced EKA-1, a 26.3-billion-parameter foundation model developed and trained in India.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:51.217Z",
+    "published": "Tue, 01 Dec 2026 09:13:42 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/openai-is-struggling-to-close-a-20-billion-funding-round-report",
+    "title": "OpenAI is Struggling to Close a $20 Billion Funding Round: Report",
+    "description": "Revenue projections have not entirely reassured investors, given the scale of infrastructure expenditure required to sustain the business.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:51.217Z",
+    "published": "Tue, 01 Dec 2026 09:03:13 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/apple-alleges-481-trade-secrets-stolen-names-openai-hardware-chief-in-filing",
+    "title": "Apple Alleges 481 Trade Secrets Stolen, Names OpenAI Hardware Chief In Filing",
+    "description": "The iPhone maker's latest court filing names Tang Tan and alleges that confidential files were transferred from Apple devices as hundreds of employees moved to",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:51.217Z",
+    "published": "Tue, 01 Dec 2026 06:08:15 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/anthropic-claude-finds-mathematical-weakness-in-two-post-quantum-encryption-standards",
+    "title": "Anthropic Claude Finds Mathematical Weakness in 2 Post-Quantum Encryption Standards",
+    "description": "The findings, developed with the help of unreleased Claude models, do not pose an immediate threat to existing encryption systems.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:51.217Z",
+    "published": "Tue, 01 Dec 2026 05:54:08 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/goodbye-cursor-spacex-rebrands-ai-coding-tool-as-grok-build",
+    "title": "Goodbye, Cursor: SpaceX Rebrands it as Grok Build",
+    "description": "\"We also rewrote it from scratch. It’s 3-10x faster and uses less memory,\" said SpaceXSI. Soon, users tagging @Cursor in Slack, GitHub, Linear, Jira and other",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:51.217Z",
+    "published": "Tue, 01 Dec 2026 05:50:23 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-highlights/webinar-alert-inside-production-inference-the-engineering-and-economics-of-serving-ai-at-scale",
+    "title": "[Webinar Alert] Inside Production Inference: The Engineering and Economics of Serving AI at Scale",
+    "description": "Whether running voice agents, agentic coding, document parsing, transcription or AI chat support, the challenge is to keep applications fast, efficient and",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-01T20:45:51.217Z",
+    "published": "Tue, 01 Dec 2026 05:40:33 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/",
+    "title": "Hackers breached a Canadian government permit system",
+    "description": "The Global Affairs Canada platform handles permissions for military goods and tech.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:53.655Z",
+    "published": "Tue, 01 Dec 2026 19:53:51 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2332720/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles/",
+    "title": "Meta's AI glasses will soon integrate directly with some Mercedes-Benz vehicles",
+    "description": "This sounds both potentially useful and dangerous.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:53.655Z",
+    "published": "Tue, 01 Dec 2026 19:37:44 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2332661/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices/",
+    "title": "December's Android Drop brings Tap to Share and ASL transcription to more devices",
+    "description": "The latest Android 17 updates include lock-screen and Gemini controls for hearing aids.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:53.655Z",
+    "published": "Tue, 01 Dec 2026 19:08:38 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2332605/metas-muse-charm-is-on-sale-now-for-dollar299-but-you-have-to-ask-your-agent-to-buy-one/",
+    "title": "Meta's Muse Charm is on sale now for $299, but you have to ask your agent to buy one",
+    "description": "The Tamagotchi-like AI device comes with a year of free cellular service.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:53.655Z",
+    "published": "Tue, 01 Dec 2026 18:45:25 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2332495/heres-the-first-trailer-for-the-live-action-voltron-movie-coming-to-prime-video-may-5/",
+    "title": "Here's the first trailer for the live-action Voltron movie, coming to Prime Video May 5",
+    "description": "This is an adaptation of the iconic anime that goes all the way back to the early 1980s.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:53.655Z",
+    "published": "Tue, 01 Dec 2026 18:02:24 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2329286/why-outlook-email-recall-unreliable/",
+    "title": "Why you shouldn't rely on Outlook's ability to recall emails",
+    "description": "There are some limitations that mean it won&#39;t work in all scenarios.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:53.655Z",
+    "published": "Tue, 01 Dec 2026 17:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2332178/breville-spiral-luxe-review/",
+    "title": "Breville Spiral Luxe review: A pricey pour-over machine that needs fine-tuning",
+    "description": "The Spiral Luxe automates the pour-over process, but we expect more attention to detail from a $600 device.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:53.655Z",
+    "published": "Tue, 01 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2332328/family-link-is-the-latest-app-google-has-bolted-a-chatbot-to/",
+    "title": "Family Link is the latest app Google has bolted a chatbot to",
+    "description": "Ask Family Link is billed as a more conversational way to adjust parental controls on the fly.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:53.655Z",
+    "published": "Tue, 01 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2329284/safari-extension-fix-iphone-duo-spacing-issues/",
+    "title": "This Safari extension fixes the wasted space issue with the iPhone Duo",
+    "description": "Browsing the web on the iPhone Duo&#39;s outer display is far from optimal, but this extension means that you don&#39;t have to wait for Apple to fix it.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:53.655Z",
+    "published": "Tue, 01 Dec 2026 16:45:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2328807/all-black-playstation-5-release-cant-buy/",
+    "title": "An all-black $350 PlayStation 5 is available, but you probably can't buy one",
+    "description": "New PS5 colors are hard to come by, but Japanese gamers got a chance to buy one at a bargain price.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:53.655Z",
+    "published": "Tue, 01 Dec 2026 16:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2332198/ikea-kulturell-bluetooth-speaker-looks-like-a-question-mark-without-the-dot/",
+    "title": "IKEA's latest Bluetooth speaker looks like a question mark without the dot",
+    "description": "IKEA&#39;s 20W Kulturell has a dimmable light and will fit inside Kallax and Billy storage.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:53.655Z",
+    "published": "Tue, 01 Dec 2026 15:53:15 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2328556/ios-setting-exclude-apps-siri-search/",
+    "title": "The underrated iOS setting that lets you exclude apps from Siri and Search",
+    "description": "Whether you&#39;re dealing with confidential work emails or simply trying to hide holiday gift plans from Siri, here&#39;s the setting you need to know about.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-01T20:45:53.655Z",
+    "published": "Tue, 01 Dec 2026 15:45:00 +0000"
   }
 ]
