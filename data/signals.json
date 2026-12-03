@@ -120494,5 +120494,663 @@
     "category": "news",
     "discovered": "2026-12-02T16:40:18.357Z",
     "published": "Tue, 01 Dec 2026 21:25:31 +0000"
+  },
+  {
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "title": "How we measure alignment",
+    "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-03T18:41:17.215Z",
+    "published": "Thu, 03 Dec 2026 12:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-03T18:43:56.507Z"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-03T18:41:17.215Z",
+    "published": "Thu, 03 Dec 2026 14:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-03T18:43:56.507Z"
+  },
+  {
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "title": "The demand for frontier intelligence",
+    "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-03T18:41:17.215Z",
+    "published": "Wed, 02 Dec 2026 20:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-03T18:43:56.507Z"
+  },
+  {
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-03T18:41:17.215Z",
+    "published": "Wed, 02 Dec 2026 01:05:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-03T18:43:56.507Z"
+  },
+  {
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-03T18:41:17.215Z",
+    "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-03T18:43:56.507Z"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/godaddy",
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "description": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-03T18:41:17.215Z",
+    "published": "Wed, 02 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/momentic",
+    "title": "Momentic builds software tests that adapt as products change",
+    "description": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-03T18:41:17.215Z",
+    "published": "Wed, 02 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "description": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+    "source": "Google AI Blog",
+    "category": "llm",
+    "discovered": "2026-12-03T18:41:18.742Z",
+    "published": "Thu, 03 Dec 2026 18:00:00 +0000"
+  },
+  {
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:19.416Z",
+    "published": "Thu, 03 Dec 2026 15:55:32 GMT"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+    "description": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:20.602Z",
+    "published": "Thu, 03 Dec 2026 17:36:34 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "description": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:20.602Z",
+    "published": "Thu, 03 Dec 2026 16:40:08 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+    "description": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:20.602Z",
+    "published": "Thu, 03 Dec 2026 16:27:49 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+    "title": "Dew’s new web browser is an Arc alternative with AI agents",
+    "description": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:20.602Z",
+    "published": "Thu, 03 Dec 2026 15:17:42 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+    "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+    "description": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:20.602Z",
+    "published": "Thu, 03 Dec 2026 14:20:33 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+    "description": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:20.602Z",
+    "published": "Thu, 03 Dec 2026 02:10:36 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+    "description": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:20.602Z",
+    "published": "Wed, 02 Dec 2026 20:46:53 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "description": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:20.602Z",
+    "published": "Wed, 02 Dec 2026 19:29:16 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+    "description": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:20.602Z",
+    "published": "Wed, 02 Dec 2026 17:02:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+    "title": "Rethinking governance for AI at scale",
+    "description": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:21.907Z",
+    "published": "Thu, 03 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+    "title": "Building for two complementary modes of AI work",
+    "description": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:21.907Z",
+    "published": "Thu, 03 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+    "title": "The Download: A renewables power couple and encryption alarm bells",
+    "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths co",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:21.907Z",
+    "published": "Thu, 03 Dec 2026 13:10:00 +0000"
+  },
+  {
+    "url": "https://towardsdatascience.com/the-quantum-computing-stack-explained/",
+    "title": "The Quantum Computing Stack, Explained",
+    "description": "A layer-by-layer map from competing qubit hardware to algorithmic primitives and transpilation, with the skills and players each layer needs.\nThe post The Quantum Computing Stack, Explained appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:32.228Z",
+    "published": "Thu, 03 Dec 2026 14:00:00 GMT"
+  },
+  {
+    "url": "https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/",
+    "title": "AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API",
+    "description": "Part 1: How AI agents keep track of a conversation and what to do when it gets too long, with hands-on Python code\nThe post AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:32.228Z",
+    "published": "Thu, 03 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+    "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
+    "description": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has moved its migration timeline up by two years, and CEO",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:33.419Z",
+    "published": "Thu, 03 Dec 2026 14:21:39 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+    "title": "Leading AI models are becoming increasingly difficult to monitor",
+    "description": "Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI's GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic's Claude Mythos 5.2 suspects it's being tested 96 percent of the time. The safety net AI monitors provide is",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:33.419Z",
+    "published": "Thu, 03 Dec 2026 14:15:24 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+    "title": "Mistral AI applies language model architecture to vehicle crash physics",
+    "description": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weights are set",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:33.419Z",
+    "published": "Thu, 03 Dec 2026 14:00:08 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+    "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
+    "description": "The NSA, CISA, and ONCD warn that AI models pose new risks to current encryption, with US companies reporting their latest systems can solve the complex math underpinning cryptography. The agencies see no immediate threat but are pushing for a rapid shift to post-quantum cryptography, notin",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:33.419Z",
+    "published": "Thu, 03 Dec 2026 10:02:11 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
+    "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
+    "description": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\"\nThe article Famed",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:33.419Z",
+    "published": "Wed, 02 Dec 2026 20:37:49 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+    "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+    "description": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up unprompted when the camera view changes. It ranks fourth on th",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:33.419Z",
+    "published": "Wed, 02 Dec 2026 19:43:05 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+    "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+    "description": "The Clay Mathematics Institute is reviewing whether the Riemann hypothesis solution even qualifies for the $1 million prize, with Anthropic's Claude heavily involved in the proof. Mathematician Levent Alpöge provided the ideas while the AI handled the execution. The pre-AI prize rules don't",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:33.419Z",
+    "published": "Wed, 02 Dec 2026 18:09:49 +0000"
+  },
+  {
+    "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+    "title": "How do you build securely when AI is writing more of the code?",
+    "description": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.\nThe post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog.",
+    "source": "GitHub Copilot Blog",
+    "category": "code",
+    "discovered": "2026-12-03T18:41:38.758Z",
+    "published": "Wed, 02 Dec 2026 18:30:34 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+    "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+    "description": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:40.071Z",
+    "published": "Thu, 03 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+    "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+    "description": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:40.071Z",
+    "published": "Thu, 03 Dec 2026 00:00:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+    "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+    "description": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:40.071Z",
+    "published": "Wed, 02 Dec 2026 19:38:13 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+    "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+    "description": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:40.071Z",
+    "published": "Wed, 02 Dec 2026 16:53:30 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
+    "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
+    "description": "NVIDIA released CodonFM 5B and 5B-CDWT, two open 4.85B-parameter codon-level RNA models for mRNA design and variant scoring.\nThe post NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model appeared first on MarkTechPost.",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:42.822Z",
+    "published": "Thu, 03 Dec 2026 16:11:33 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
+    "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
+    "description": "NVIDIA Kumo Engine is an Apache 2.0 Python and Rust engine that turns relational tables into an on-disk graph, samples time-correct neighborhoods from NVMe, and trains GNNs on billion-row enterprise data.\nThe post NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases appeared first o",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:42.822Z",
+    "published": "Thu, 03 Dec 2026 08:52:35 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
+    "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
+    "description": "Ai2 released MolmoWeb 2, an open visual web agent family in 4B, 9B and 27B sizes built on Qwen3.5. The 27B model scores 94.2% on WebVoyager and 75.3% on Online-Mind2Web in Ai2's tests.\nThe post Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL appeared first on M",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:42.822Z",
+    "published": "Thu, 03 Dec 2026 06:50:44 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/02/generative-ai-recommender-report-2026/",
+    "title": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving",
+    "description": "The Generative Recommender Report 2026 maps 24 systems from 12 companies. Kuaishou, Tencent and Pinterest fold cascade stages into 1 model in production, and Yandex SONA lifted Active Users +4.53% in A/B.\nThe post The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:42.822Z",
+    "published": "Wed, 02 Dec 2026 20:27:53 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/deep-tech/indias-physical-ai-data-boom-has-a-dirty-secret",
+    "title": "India’s Physical AI Data Boom Has a Dirty Secret",
+    "description": "Indian physical AI startups are collecting real-world data to train robots. But the industry is still working out how, what, and with whose consent to do it.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 14:00:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/tech-mahindra-to-deploy-gemini-enterprise-across-50000-employees",
+    "title": "Tech Mahindra Rolls Out Gemini Enterprise to 50,000 Staff in ‘Client Zero’ Agentic AI Push",
+    "description": "Tech Mahindra's internal skilling programme with Google Cloud has generated more than 12,500 skill badges, according to the company.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 12:35:15 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/airbus-taps-mumbais-paras-defence-to-bring-five-unmanned-aircraft-systems-to-india",
+    "title": "Airbus Taps Mumbai's Paras Defence to Bring 5 Unmanned Aircraft Systems to India",
+    "description": "The partnership will target the requirements of the Indian armed forces and paramilitary forces, with aims to achieve up to 60% indigenisation by integrating",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 12:32:36 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/deep-tech/anthropic-calls-quantum-a-distant-threatbut-india-isnt-waiting-around-to-find-out",
+    "title": "Anthropic Calls Quantum a Distant Threat—But India Isn’t Waiting Around",
+    "description": "Indian researchers and security firms say the findings do not break current systems, but underline the need for adaptable encryption and safer migration.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 12:14:32 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/anthropic-to-bring-indias-engineers-government-and-non-profits-together-to-solve-local-problems",
+    "title": "Anthropic Now Wants to Solve India's Local Problems",
+    "description": "Anthropic is setting up a 'small frontier AI lab' in India to solve problems in the public interest. It builds on the company’s expanding presence in India.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 12:11:10 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/isomorph-raises-35-million-in-seed-funding-to-secure-what-modern-age-vibecoders-are-building-in-enterprises",
+    "title": "Bengaluru’s Isomorph AI Grabs $3.5 Mn to Keep Vibe Coding From Breaking Production",
+    "description": "Saketh BS, the CEO of Isomorph AI, sees a significant market opportunity as the number of vibe coders within enterprises grows.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 11:55:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/maharashtras-inspecity-secures-taiwan-deal-for-17-satellite-propulsion-systems",
+    "title": "Maharashtra's InspeCity Secures Taiwan Deal for 17 Satellite Propulsion Systems",
+    "description": "The agreement is InspeCity's first overseas order and covers joint manufacturing in India and Taiwan, with deliveries planned over the next two years, subject",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 11:43:34 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/gnani-ai-launches-evon-35-language-model-supporting-30-indian-languages",
+    "title": "Gnani AI Launches Evon v3.5 Language Model Supporting 30 Indian Languages",
+    "description": "The model returned its first token in 148 milliseconds and scored 88.4% on the IndicSafe benchmark, according to the company's own tests.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 11:35:23 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/tsmc-races-ahead-with-14nm-as-samsung-bets-big-on-2nm-in-ai-chip-war",
+    "title": "TSMC Races Ahead With 1.4nm as Samsung Bets Big on 2nm in AI Chip War",
+    "description": "Samsung is banking on its Texas fab and 2nm technology to challenge TSMC, as both chipmakers target growing demand for AI processors.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 11:27:12 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/celonis-can-now-map-indian-enterprises-at-a-scale-it-couldnt-5-years-ago-says-kerry-brown",
+    "title": "Celonis Can Now Map Indian Enterprises at a Scale It Couldn’t 5 Years Ago, Says Kerry Brown",
+    "description": "Indian enterprises are looking at AI as a way to reduce costs and eliminate jobs. But Brown, Vice President of Enterprise Transformation at Celonis, argues that",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 10:30:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/foxconn-hit-by-cyberattack-as-hackers-threaten-to-leak-55gb-of-stolen-data",
+    "title": "Foxconn Hit by Cyberattack as Hackers Threaten to Leak 55GB of Stolen Data",
+    "description": "The Taiwanese electronics manufacturer says it has secured affected servers, while the hackers threaten to publish allegedly stolen information.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 09:27:38 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/xbox-lowers-barriers-for-game-developers",
+    "title": "Xbox Cuts 14-Day Approvals Red Tape to Woo Indie Game Developers",
+    "description": "The company is also introducing an Xbox command-line interface (CLI), now available in public preview on GitHub. It lets developers automate routine Partner",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 09:16:22 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/celonis-builds-teams-in-mumbai-and-delhi-looks-to-hire-applied-ai-engineers-in-india",
+    "title": "Celonis Builds Teams in Mumbai and Delhi, Looks to Hire Applied AI Engineers in India",
+    "description": "The enterprise software company is consolidating its Bengaluru office, which remains its main engineering base, while expanding its go-to-market presence in",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 07:18:31 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/deepinder-goyal-opens-ether-enterprise-ai-platform-built-by-rogue-zomato-engineers",
+    "title": "Deepinder Goyal Opens Ether, Enterprise AI Platform Built by ‘Rogue’ Zomato Engineers",
+    "description": "The platform allows employees to build and deploy AI applications, workflows and agents using natural language, without depending on engineering teams.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 06:28:43 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/vertage-opens-hyderabad-gcc-to-expand-specialist-talent-and-ai-services",
+    "title": "Vertage Opens Hyderabad GCC to Blend Specialist Talent and AI Work Orchestration",
+    "description": "The GCC will support enterprise customers in India and Vertage’s global programmes, with teams focused on engineering, technology, data, analytics, and science.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 06:16:49 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/azim-premjis-investment-firm-announces-15-bn-fund-to-back-ai-semiconductors-and-robotics-startups",
+    "title": "Azim Premji's Investment Firm Goes Big on Hardware, AI With New $1.5 Bn Fund V",
+    "description": "The firm’s portfolio includes companies such as Databricks, Moderna, Anaplan, Robinhood, Coupa, Cohesity, Baseten, Poolside, and BigHat Biosciences.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 06:03:46 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/big-tech-product-retreats-in-2026-1",
+    "title": "Big Tech's AI Reset: The Products It Retired in 2026",
+    "description": "In 2026, Big Tech companies retired several high-profile AI products. While some features found a place in newer platforms, others disappeared altogether. The",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 05:59:35 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/us-urges-tech-industry-to-accelerate-post-quantum-cryptography-transition",
+    "title": "After Anthropic’s Quantum Warning, US Urges Tech Firms to Speed Up Encryption Shift",
+    "description": "Anthropic, Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have backed the government guidance, and \"are working to support organisations and",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 05:52:15 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/openai-brings-its-dots-personal-ai-agents-to-chatgpt-plus-users-worldwide",
+    "title": "OpenAI Brings Its Dots Personal AI Agents to ChatGPT Plus Users Worldwide",
+    "description": "The company is developing an email address for each Dot, which would allow users to forward emails and include their agents in scheduling conversations.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 05:28:51 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/salesforces-agentforce-push-runs-into-questions-over-ai-revenue-growth",
+    "title": "Salesforce’s Agentforce Push Runs into Questions over AI Revenue Growth",
+    "description": "The company reported a 180% rise in AI product bookings, but its fourth-quarter revenue forecast fell short of analyst estimates.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 05:16:54 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/jeff-deans-discovery-loop-raises-12-bn-to-accelerate-scientific-research",
+    "title": "Jeff Dean’s Discovery Loop Raises $1.2 Bn to Accelerate Scientific Research",
+    "description": "The company plans to use the funding to expand its team, secure computing resources and develop systems that can help researchers and engineers tackle complex",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 05:08:04 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/a-rare-truce-between-openai-and-elon-musk-as-it-brings-its-models-to-grok-build",
+    "title": "A Rare Truce Between OpenAI and Elon Musk as It Brings Its Models to Grok Build",
+    "description": "This development reverses a contentious decision announced in August, when OpenAI said it would terminate its agreement with Cursor after SpaceX acquired the AI",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 05:04:22 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/gcc/2026-the-year-indias-gccs-evolved-into-aiccs-and-shed-the-back-office-label-forever",
+    "title": "2026: The Year India’s GCCs Evolved Into AICCs—and Shed ‘Back-Office’ Label Forever",
+    "description": "From AI-led teams and new partnerships to R&D offshoots, global companies are asking Indian centres to do more than just execute.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-03T18:41:45.402Z",
+    "published": "Thu, 03 Dec 2026 03:30:00 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
+    "title": "Meta won't rule out a phone-like device for Muse AI",
+    "description": "The company increasingly sees Muse as the center of a constellation of devices.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:47.850Z",
+    "published": "Thu, 03 Dec 2026 18:40:11 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2334980/gaia-telescope-maps-thousands-of-possible-exoplanets-and-23-new-dormant-black-holes-in-the-milky-way/",
+    "title": "Gaia telescope maps thousands of possible exoplanets and 23 new dormant black holes in the Milky Way",
+    "description": "The trove of data includes more than 400TB of new information about our galaxy and its surroundings.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:47.850Z",
+    "published": "Thu, 03 Dec 2026 16:49:16 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2334218/snap-specs-review/",
+    "title": "Snap Specs review: Standalone AR glasses are neat, all the bugs are not",
+    "description": "Hand tracking fails are incredibly frustrating on a product that costs over $2,000.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:47.850Z",
+    "published": "Thu, 03 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2331559/plaud-one-review/",
+    "title": "Plaud One review: AI earbuds (almost) done right",
+    "description": "Finally, an AI wearable that makes sense.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:47.850Z",
+    "published": "Thu, 03 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
+    "title": "Character.AI reaches a deal to sell what's left of its brand and business",
+    "description": "After going into bankruptcy, Character.AI has sold itself off to a mystery company called Smirks and Pangs Acquisition LLC.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:47.850Z",
+    "published": "Thu, 03 Dec 2026 12:31:32 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+    "title": "Tech giants advise shift to new encryption methods over impending AI threat",
+    "description": "Tech companies and US security agencies are sounding a warning about vulnerabilities in current encryption standards.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:47.850Z",
+    "published": "Thu, 03 Dec 2026 08:32:47 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2334163/new-york-wins-court-order-blocking-kalshi-for-users-under-21/",
+    "title": "New York wins court order blocking Kalshi for users under 21",
+    "description": "The state's attorney general is pursuing a permanent injunction against the prediction market with a lawsuit filed in July.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:47.850Z",
+    "published": "Wed, 02 Dec 2026 20:38:48 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
+    "title": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
+    "description": "AISI expected its test to hold \"for a lot longer.\"",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:47.850Z",
+    "published": "Wed, 02 Dec 2026 17:28:50 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2333658/we-just-crossed-an-ominous-global-warming-threshold/",
+    "title": "We just crossed an ominous global warming threshold",
+    "description": "The average world temperature was 2 degrees Celsius above the preindustrial era this past month.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:47.850Z",
+    "published": "Wed, 02 Dec 2026 16:54:28 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2333080/meta-will-start-penalizing-accounts-that-dont-label-realistic-ai-content/",
+    "title": "Meta will start penalizing accounts that don't label 'realistic' AI content",
+    "description": "Creators who don't disclose AI use will have their reach reduced on Facebook and Instagram.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-03T18:41:47.850Z",
+    "published": "Wed, 02 Dec 2026 16:00:00 +0000"
   }
 ]
