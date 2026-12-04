@@ -121549,5 +121549,420 @@
     "category": "news",
     "discovered": "2026-12-04T09:53:39.994Z",
     "published": "Fri, 04 Dec 2026 09:20:18 +0000"
+  },
+  {
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "title": "Expanding AI access for California’s public servants",
+    "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-04T18:52:48.914Z",
+    "published": "Fri, 04 Dec 2026 16:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-04T18:55:31.567Z"
+  },
+  {
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-04T18:52:51.225Z",
+    "published": "Fri, 04 Dec 2026 15:30:06 GMT",
+    "processed": true,
+    "processedAt": "2026-12-04T18:55:31.567Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-04T18:52:52.451Z",
+    "published": "Fri, 04 Dec 2026 13:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-04T18:55:31.567Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+    "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+    "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of spac",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-04T18:52:53.678Z",
+    "published": "Fri, 04 Dec 2026 13:10:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-04T18:55:31.567Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+    "title": "Here’s how AI is hijacking the drug industry from the inside",
+    "description": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-04T18:52:53.678Z",
+    "published": "Fri, 04 Dec 2026 10:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-04T18:55:31.567Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+    "description": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wi",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-04T18:52:53.678Z",
+    "published": "Fri, 04 Dec 2026 10:00:00 +0000"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/elevenlabs-ens-high-certification-spain",
+    "title": "ElevenLabs earns Spain’s highest government security certification to support the Spanish public sector",
+    "description": "ElevenLabs is certified at ENS High, Spain's top security level, so Spanish public bodies can now consider ElevenAgents",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-04T18:52:55.943Z",
+    "published": "Fri, 04 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/agentic-contact-center-report",
+    "title": "The agentic contact center",
+    "description": "ElevenLabs’ new report, The Agentic Contact Center, shows what changes when AI agents work alongside contact center staff.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-04T18:52:55.943Z",
+    "published": "Fri, 04 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/image-video-api",
+    "title": "Get more from the image and video API by running full content pipelines",
+    "description": "Chain image, video, voice, music, sound effects, and lip sync in one API call. Build pipelines in ElevenCreative Flows and run them from your app.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-04T18:52:55.943Z",
+    "published": "Fri, 04 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
+    "title": "Sans AI reads fine to AI. It doesn't read at all to me",
+    "description": "Article URL: https://xogium.me/sans-ai-reads-fine-to-ai\nComments URL: https://news.ycombinator.com/item?id=50765065\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T18:53:01.426Z",
+    "published": "Fri, 04 Dec 2026 18:47:39 +0000"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+    "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+    "description": "Article URL: https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html\nComments URL: https://news.ycombinator.com/item?id=50765013\nPoints: 4\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T18:53:01.426Z",
+    "published": "Fri, 04 Dec 2026 18:44:07 +0000"
+  },
+  {
+    "url": "https://bfl.ai/research/flung",
+    "title": "Black Forest Labs releases new foundational LLM",
+    "description": "Article URL: https://bfl.ai/research/flung\nComments URL: https://news.ycombinator.com/item?id=50765011\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T18:53:01.426Z",
+    "published": "Fri, 04 Dec 2026 18:44:02 +0000"
+  },
+  {
+    "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/",
+    "title": "If Character.AI is sold, who protects the private chats of its global users?",
+    "description": "Article URL: https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/\nComments URL: https://news.ycombinator.com/item?id=50765009\nPoints: 3\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T18:53:01.426Z",
+    "published": "Fri, 04 Dec 2026 18:43:55 +0000"
+  },
+  {
+    "url": "https://www.lesswrong.com/posts/YJNf7d3iAWsZHnktY/ai-crypto-and-quantum-computing",
+    "title": "AI, Crypto, and Quantum Computing",
+    "description": "Article URL: https://www.lesswrong.com/posts/YJNf7d3iAWsZHnktY/ai-crypto-and-quantum-computing\nComments URL: https://news.ycombinator.com/item?id=50764485\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T18:53:01.426Z",
+    "published": "Fri, 04 Dec 2026 18:04:17 +0000"
+  },
+  {
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+    "title": "Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes",
+    "description": "Article URL: https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes\nComments URL: https://news.ycombinator.com/item?id=50764484\nPoints: 5\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T18:53:01.426Z",
+    "published": "Fri, 04 Dec 2026 18:04:14 +0000"
+  },
+  {
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "title": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+    "description": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security\nComments URL: https://news.ycombinator.com/item?id=50764475\nPoints: 65\n# Comments: 22",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T18:53:01.426Z",
+    "published": "Fri, 04 Dec 2026 18:03:19 +0000"
+  },
+  {
+    "url": "https://github.com/dolton-hq/dolton",
+    "title": "Dolton – Open-source workspace for the agents of an AI-native team",
+    "description": "Article URL: https://github.com/dolton-hq/dolton\nComments URL: https://news.ycombinator.com/item?id=50764436\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T18:53:01.426Z",
+    "published": "Fri, 04 Dec 2026 18:00:16 +0000"
+  },
+  {
+    "url": "https://github.com/Miyamoto-Renya/aeon-crypto",
+    "title": "Show HN: 17-year-old's post-quantum crypto that resists Claude's lattice attacks",
+    "description": "Article URL: https://github.com/Miyamoto-Renya/aeon-crypto\nComments URL: https://news.ycombinator.com/item?id=50764231\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T18:53:01.426Z",
+    "published": "Fri, 04 Dec 2026 17:48:43 +0000"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.02638",
+    "title": "AI Agents Enable Mass Profiling [pdf]",
+    "description": "Article URL: https://arxiv.org/abs/2612.02638\nComments URL: https://news.ycombinator.com/item?id=50764146\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T18:53:01.426Z",
+    "published": "Fri, 04 Dec 2026 17:43:01 +0000"
+  },
+  {
+    "url": "https://ai.bl0ggers.com",
+    "title": "Show HN: AI News Daily – What shipped in AI today. Every morning, 6am Pacific",
+    "description": "Article URL: https://ai.bl0ggers.com\nComments URL: https://news.ycombinator.com/item?id=50764102\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T18:53:01.426Z",
+    "published": "Fri, 04 Dec 2026 17:39:52 +0000"
+  },
+  {
+    "url": "https://orchestrahq.app/wrapped",
+    "title": "AI Wrapped: Your Year with Claude Code, Codex, Cursor and ChatGPT",
+    "description": "Article URL: https://orchestrahq.app/wrapped\nComments URL: https://news.ycombinator.com/item?id=50764085\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T18:53:01.426Z",
+    "published": "Fri, 04 Dec 2026 17:38:58 +0000"
+  },
+  {
+    "url": "https://twitter.com/kesvelt/status/2100238200207716488",
+    "title": "We should be talking more about biosecurity and AI",
+    "description": "Article URL: https://twitter.com/kesvelt/status/2100238200207716488\nComments URL: https://news.ycombinator.com/item?id=50764058\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T18:53:01.426Z",
+    "published": "Fri, 04 Dec 2026 17:37:12 +0000"
+  },
+  {
+    "url": "https://qedcodex.org/",
+    "title": "Show HN: QED Codex – index of human and AI informalizations of Lean proofs",
+    "description": "The idea is that we're going to be overwhelmed with AI generated Lean proofs that are difficult if not impossible for humans to understand. AI is good at formalizing, perhaps it's good at informalizing and we crowd source informalizaitons to help humans understand what the AI is generating.If you h",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T18:53:01.426Z",
+    "published": "Fri, 04 Dec 2026 17:36:27 +0000"
+  },
+  {
+    "url": "https://decrypt.co/347196/arxiv-blocks-ai-generated-survey-papers-flood-trashy-submissions",
+    "title": "ArXiv Blocks AI Survey Papers After 'Flood' of Trashy Submissions (2025)",
+    "description": "Article URL: https://decrypt.co/347196/arxiv-blocks-ai-generated-survey-papers-flood-trashy-submissions\nComments URL: https://news.ycombinator.com/item?id=50763989\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T18:53:01.426Z",
+    "published": "Fri, 04 Dec 2026 17:32:59 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50763837",
+    "title": "Ask HN: Will we need gyms for our brains in the age of AI?",
+    "description": "When steam machine and electricity took over manual and physical work, it led to the industrial revolution. With reduced need for physical work, we had to find other ways to exercise our bodies and stay physically fit (gym, calisthenics etc.)I have two young children and have been wondering about t",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T18:53:01.426Z",
+    "published": "Fri, 04 Dec 2026 17:22:09 +0000"
+  },
+  {
+    "url": "https://github.com/taylorancapital/nothing-threw",
+    "title": "Nothing threw: 126 AI agent failures in a live business, 15 caught automatically",
+    "description": "Article URL: https://github.com/taylorancapital/nothing-threw\nComments URL: https://news.ycombinator.com/item?id=50763825\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T18:53:01.426Z",
+    "published": "Fri, 04 Dec 2026 17:21:32 +0000"
+  },
+  {
+    "url": "https://www.techpolicy.press/eu-privacy-overhaul-could-let-meta-use-smart-glasses-footage-to-train-ai/",
+    "title": "EU Privacy Overhaul Could Let Meta Use Smart Glasses Footage to Train AI",
+    "description": "Article URL: https://www.techpolicy.press/eu-privacy-overhaul-could-let-meta-use-smart-glasses-footage-to-train-ai/\nComments URL: https://news.ycombinator.com/item?id=50763746\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T18:53:01.426Z",
+    "published": "Fri, 04 Dec 2026 17:16:39 +0000"
+  },
+  {
+    "url": "https://otari.ai/",
+    "title": "Otari by Mozilla AI: open-source AI gateway for any model",
+    "description": "Article URL: https://otari.ai/\nComments URL: https://news.ycombinator.com/item?id=50763697\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T18:53:01.426Z",
+    "published": "Fri, 04 Dec 2026 17:13:07 +0000"
+  },
+  {
+    "url": "https://www.reuters.com/world/uk/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-2026-12-04/",
+    "title": "King Charles and tech giants set out principles for human-centred AI",
+    "description": "Article URL: https://www.reuters.com/world/uk/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-2026-12-04/\nComments URL: https://news.ycombinator.com/item?id=50763591\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T18:53:01.426Z",
+    "published": "Fri, 04 Dec 2026 17:05:33 +0000"
+  },
+  {
+    "url": "https://towardsdatascience.com/build-a-pdf-chatbot-for-your-website-with-gradio-and-hugging-face-zerogpu/",
+    "title": "Build a PDF Chatbot for Your Website with Gradio and Hugging Face ZeroGPU",
+    "description": "Retrieval-augmented generation with MiniLM embeddings and no vector database answers visitor questions about hours and services from a business PDF.\nThe post Build a PDF Chatbot for Your Website with Gradio and Hugging Face ZeroGPU appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-04T18:53:08.072Z",
+    "published": "Fri, 04 Dec 2026 14:00:00 GMT"
+  },
+  {
+    "url": "https://towardsdatascience.com/qlora-fine-tuning-on-one-rtx-4090-doubled-qwens-working-blender-scripts/",
+    "title": "QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts",
+    "description": "How QLoRA, gradient checkpointing, and loss chunking fit a 27B fine-tune into 24 GiB, trained overnight on 2,000 Sonnet-written diorama scripts.\nThe post QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-04T18:53:08.072Z",
+    "published": "Fri, 04 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+    "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+    "description": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and roboti",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-04T18:53:09.175Z",
+    "published": "Fri, 04 Dec 2026 17:12:56 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+    "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+    "description": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but participants project up to €150 b",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-04T18:53:09.175Z",
+    "published": "Fri, 04 Dec 2026 17:01:32 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+    "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+    "description": "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says. But until then, humanity has a problem.\nThe article Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code s",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-04T18:53:09.175Z",
+    "published": "Fri, 04 Dec 2026 15:18:53 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+    "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+    "description": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning. Google says the change will speed up the shift to post-quantum cryptography. The NSA, CISA, and",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-04T18:53:09.175Z",
+    "published": "Fri, 04 Dec 2026 12:21:26 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+    "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+    "description": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat offenders will have their entire profile removed from recommendations. Meta acknowledges, however, that its own detection technolog",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-04T18:53:09.175Z",
+    "published": "Fri, 04 Dec 2026 11:38:39 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+    "title": "Confidential Anthropic and  OpenAI research prompted the call to move to post-quantum cryptography",
+    "description": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-2048 hasn't been affected so far, the paper says, but the NSA a",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-04T18:53:09.175Z",
+    "published": "Fri, 04 Dec 2026 11:27:36 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+    "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+    "description": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO.\nThe article OpenAI falls nearly 20 percent short of its own revenue for",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-04T18:53:09.175Z",
+    "published": "Fri, 04 Dec 2026 11:23:35 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+    "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+    "description": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0.55 per tas",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-04T18:53:09.175Z",
+    "published": "Fri, 04 Dec 2026 10:17:36 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+    "title": "AI Kids Toys Are Close to Extinction This Christmas",
+    "description": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-04T18:53:15.745Z",
+    "published": "Fri, 04 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+    "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+    "description": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-04T18:53:15.745Z",
+    "published": "Fri, 04 Dec 2026 10:30:00 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+    "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+    "description": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January.\nThe post Mistral AI Re",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-04T18:53:18.361Z",
+    "published": "Fri, 04 Dec 2026 16:37:31 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+    "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+    "description": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks.\nThe post Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context appeared fi",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-04T18:53:18.361Z",
+    "published": "Fri, 04 Dec 2026 10:50:28 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/ai-deflation-to-weigh-on-indian-it-growth-until-fy29-hsbc",
+    "title": "AI Deflation to Weigh on Indian IT Growth Until FY29: HSBC",
+    "description": "AI could affect up to 75% of Indian IT services business by FY27-end, with sector growth expected to resume in FY29, the report estimates.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-04T18:53:20.976Z",
+    "published": "Fri, 04 Dec 2026 10:36:35 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2336160/nyc-bans-the-fastest-class-of-e-bikes/",
+    "title": "NYC bans the fastest class of e-bikes",
+    "description": "The law will take effect in December 2029 and there will be a trade-in program for food delivery workers who use those models.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-04T18:53:23.266Z",
+    "published": "Fri, 04 Dec 2026 16:41:51 +0000"
   }
 ]
