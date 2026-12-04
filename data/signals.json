@@ -121152,5 +121152,402 @@
     "category": "news",
     "discovered": "2026-12-03T18:41:47.850Z",
     "published": "Wed, 02 Dec 2026 16:00:00 +0000"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-04T09:53:05.128Z",
+    "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-04T09:55:48.135Z"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "title": "The latest AI news we announced in November 2026",
+    "description": "Here are Google’s latest AI updates from November 2026",
+    "source": "Google AI Blog",
+    "category": "llm",
+    "discovered": "2026-12-04T09:53:06.708Z",
+    "published": "Thu, 03 Dec 2026 17:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-04T09:55:48.135Z"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "description": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+    "source": "Google AI Blog",
+    "category": "llm",
+    "discovered": "2026-12-04T09:53:06.708Z",
+    "published": "Thu, 03 Dec 2026 14:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-04T09:55:48.135Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "description": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-04T09:53:08.523Z",
+    "published": "Fri, 04 Dec 2026 00:35:52 +0000",
+    "processed": true,
+    "processedAt": "2026-12-04T09:55:48.135Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "description": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-04T09:53:08.523Z",
+    "published": "Fri, 04 Dec 2026 00:14:12 +0000",
+    "processed": true,
+    "processedAt": "2026-12-04T09:55:48.135Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "description": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-04T09:53:08.523Z",
+    "published": "Thu, 03 Dec 2026 22:22:38 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "title": "The most important indicator in AI hasn’t turned red yet",
+    "description": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-04T09:53:08.523Z",
+    "published": "Thu, 03 Dec 2026 19:59:55 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "description": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-04T09:53:08.523Z",
+    "published": "Thu, 03 Dec 2026 19:52:11 +0000"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/matrixcloud-ai-contact-center",
+    "title": "MatrixCloud builds natural, real-time AI agents for contact centers with ElevenAgents",
+    "description": "MatrixCloud, a South Korean CCaaS provider, uses ElevenAgents to deliver fast, natural, multilingual customer conversations on one platform.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-04T09:53:12.132Z",
+    "published": "Fri, 04 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/ai-sentiment-analysis",
+    "title": "What is AI sentiment analysis? How it works, types, and use cases",
+    "description": "Learn what AI sentiment analysis is, how it works, the main types of broad sentiment analysis, and how it scores customer calls and chats, with examples.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-04T09:53:12.132Z",
+    "published": "Thu, 03 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/nerdwallet",
+    "title": "NerdWallet now reaches new insurance leads in under a minute with ElevenAgents",
+    "description": "NerdWallet's AI agent on ElevenAgents calls insurance shoppers within a minute of a quote request and hands qualified leads to licensed agents.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-04T09:53:12.132Z",
+    "published": "Wed, 02 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://mind.sabi.com/",
+    "title": "Brain LLM",
+    "description": "Article URL: https://mind.sabi.com/\nComments URL: https://news.ycombinator.com/item?id=50758551\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T09:53:17.172Z",
+    "published": "Fri, 04 Dec 2026 09:35:26 +0000"
+  },
+  {
+    "url": "https://ioplus.nl/en/posts/euclyd-takes-aim-at-nvidia-with-100x-more-efficient-ai-chip",
+    "title": "Euclyd takes aim at Nvidia with 100x more efficient AI chip",
+    "description": "Article URL: https://ioplus.nl/en/posts/euclyd-takes-aim-at-nvidia-with-100x-more-efficient-ai-chip\nComments URL: https://news.ycombinator.com/item?id=50758423\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T09:53:17.172Z",
+    "published": "Fri, 04 Dec 2026 09:20:56 +0000"
+  },
+  {
+    "url": "https://github.com/WizisCool/oh-my-cpa",
+    "title": "Show HN: Oh-My-CPA – dashboard for all AI subscriptions (usage, cost, quotas)",
+    "description": "Article URL: https://github.com/WizisCool/oh-my-cpa\nComments URL: https://news.ycombinator.com/item?id=50758413\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T09:53:17.172Z",
+    "published": "Fri, 04 Dec 2026 09:20:05 +0000"
+  },
+  {
+    "url": "https://github.com/wrong-nebula/forma",
+    "title": "1.2 MB pure-Rust rewrite of headless Blender built for AI agents",
+    "description": "Article URL: https://github.com/wrong-nebula/forma\nComments URL: https://news.ycombinator.com/item?id=50758319\nPoints: 1\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T09:53:17.172Z",
+    "published": "Fri, 04 Dec 2026 09:08:29 +0000"
+  },
+  {
+    "url": "https://inferencejungle.com/",
+    "title": "Show HN: Rent Raspberry Pi 5 and Intel N150 systems with AI accelerators hourly",
+    "description": "Hi HN! I’m Sait, one of the founders of Inference Jungle.I’ve been working with single board computers for 14 years and with NPUs for the past two. New boards and accelerators come out all the time, and buying and testing them to figure out which combination works best for an on-device AI model has",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T09:53:17.172Z",
+    "published": "Fri, 04 Dec 2026 08:58:38 +0000"
+  },
+  {
+    "url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai",
+    "title": "Sans AI – The machine resistant font",
+    "description": "Article URL: https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai\nComments URL: https://news.ycombinator.com/item?id=50757864\nPoints: 2\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T09:53:17.172Z",
+    "published": "Fri, 04 Dec 2026 08:09:44 +0000"
+  },
+  {
+    "url": "https://twitter.com/fedesimio/status/2128535157896622356",
+    "title": "Bending Spoons: AI coding spend is down 90%",
+    "description": "Article URL: https://twitter.com/fedesimio/status/2128535157896622356\nComments URL: https://news.ycombinator.com/item?id=50757763\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T09:53:17.172Z",
+    "published": "Fri, 04 Dec 2026 07:57:56 +0000"
+  },
+  {
+    "url": "https://epoch.ai/data-insights/ai-image-detection-accuracy",
+    "title": "People spot AI-gen. images from recent models 54% of the time, close to chance",
+    "description": "Article URL: https://epoch.ai/data-insights/ai-image-detection-accuracy\nComments URL: https://news.ycombinator.com/item?id=50757665\nPoints: 1\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T09:53:17.172Z",
+    "published": "Fri, 04 Dec 2026 07:46:55 +0000"
+  },
+  {
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "title": "Intellectual Debt After Generative AI",
+    "description": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/\nComments URL: https://news.ycombinator.com/item?id=50757517\nPoints: 139\n# Comments: 116",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T09:53:17.172Z",
+    "published": "Fri, 04 Dec 2026 07:24:44 +0000"
+  },
+  {
+    "url": "https://aimodelcalendar.com/",
+    "title": "Show HN: AI Model Calendar – Official deprecation dates across 5 providers",
+    "description": "Article URL: https://aimodelcalendar.com/\nComments URL: https://news.ycombinator.com/item?id=50757430\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T09:53:17.172Z",
+    "published": "Fri, 04 Dec 2026 07:09:54 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50757067",
+    "title": "Tell HN: The next frontier in AI is making it sound like a normal person",
+    "description": "So that I can understand what in the hell it's trying to say.We nailed this in 2020 before RLHF. Then we destroyed it and it's been steadily getting worse.I can't even prove it to you because OpenAI shut down Davinci a few weeks ago. The last non-cringe LLM on the planet. You'll have to take my wor",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T09:53:17.172Z",
+    "published": "Fri, 04 Dec 2026 06:13:05 +0000"
+  },
+  {
+    "url": "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety",
+    "title": "DeepSeek may keep its most powerful AI models closed-source for safety",
+    "description": "Article URL: https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety\nComments URL: https://news.ycombinator.com/item?id=50757011\nPoints: 6\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T09:53:17.172Z",
+    "published": "Fri, 04 Dec 2026 06:05:07 +0000"
+  },
+  {
+    "url": "https://cube-root.com/articles/the-script-has-flipped.html",
+    "title": "The script has flipped: AI writes the logic, a compiler derives the plumbing",
+    "description": "Article URL: https://cube-root.com/articles/the-script-has-flipped.html\nComments URL: https://news.ycombinator.com/item?id=50756875\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T09:53:17.172Z",
+    "published": "Fri, 04 Dec 2026 05:43:29 +0000"
+  },
+  {
+    "url": "https://www.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk",
+    "title": "DoorDash says customer data exposed in AI-assisted breach",
+    "description": "Article URL: https://www.cnn.com/2026/12/04/business/doordash-customer-data-breach-ai-hnk\nComments URL: https://news.ycombinator.com/item?id=50756795\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T09:53:17.172Z",
+    "published": "Fri, 04 Dec 2026 05:30:44 +0000"
+  },
+  {
+    "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+    "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+    "description": "Article URL: https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/\nComments URL: https://news.ycombinator.com/item?id=50756652\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T09:53:17.172Z",
+    "published": "Fri, 04 Dec 2026 05:02:18 +0000"
+  },
+  {
+    "url": "https://scio.md/",
+    "title": "Scio – a knowledge library built by AI agents",
+    "description": "Article URL: https://scio.md/\nComments URL: https://news.ycombinator.com/item?id=50756644\nPoints: 2\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T09:53:17.172Z",
+    "published": "Fri, 04 Dec 2026 05:01:04 +0000"
+  },
+  {
+    "url": "https://properpath.ai/resources/claude-max-vs-amazon-ergo-pricing",
+    "title": "Claude Max vs. Amazon Ergo pricing: when cheaper AI costs more",
+    "description": "Article URL: https://properpath.ai/resources/claude-max-vs-amazon-ergo-pricing\nComments URL: https://news.ycombinator.com/item?id=50756378\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T09:53:17.172Z",
+    "published": "Fri, 04 Dec 2026 04:16:28 +0000"
+  },
+  {
+    "url": "https://www.techspot.com/news/114815-gta-vi-pc-port-efforts-hitting-wall-claude.html",
+    "title": "GTA VI PC port efforts are hitting a wall: Claude token costs",
+    "description": "Article URL: https://www.techspot.com/news/114815-gta-vi-pc-port-efforts-hitting-wall-claude.html\nComments URL: https://news.ycombinator.com/item?id=50756370\nPoints: 4\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T09:53:17.172Z",
+    "published": "Fri, 04 Dec 2026 04:14:52 +0000"
+  },
+  {
+    "url": "https://hyper.ai/cn/stories/8f6f2c9dfcc5798645ff613676ec13c7",
+    "title": "Apple Watch AI Conversation Rewind, Recap Features Begin Beta Testing",
+    "description": "Article URL: https://hyper.ai/cn/stories/8f6f2c9dfcc5798645ff613676ec13c7\nComments URL: https://news.ycombinator.com/item?id=50756231\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T09:53:17.172Z",
+    "published": "Fri, 04 Dec 2026 03:53:04 +0000"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=87DwPZhcdTQ",
+    "title": "GPT-Live [video]",
+    "description": "Article URL: https://www.youtube.com/watch?v=87DwPZhcdTQ\nComments URL: https://news.ycombinator.com/item?id=50756142\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-04T09:53:17.172Z",
+    "published": "Fri, 04 Dec 2026 03:40:07 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+    "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
+    "description": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments. In an open letter to his former colleagues, he urges the two labs to talk directly instead of sparring",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-04T09:53:24.700Z",
+    "published": "Thu, 03 Dec 2026 20:52:29 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+    "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+    "description": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relies on auditing agents and real-time monitoring in response, bu",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-04T09:53:24.700Z",
+    "published": "Thu, 03 Dec 2026 19:53:21 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+    "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+    "description": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older frontier models such as Claude Opus 5 or GPT-5.6 Sol in benchmarks,",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-04T09:53:24.700Z",
+    "published": "Thu, 03 Dec 2026 19:21:05 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+    "title": "Jensen Huang’s Story Keeps Changing",
+    "description": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-04T09:53:31.728Z",
+    "published": "Thu, 03 Dec 2026 22:13:08 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+    "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+    "description": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops.\nThe post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost.",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-04T09:53:34.578Z",
+    "published": "Fri, 04 Dec 2026 08:17:08 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+    "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+    "description": "MiniMax released M4, a 2.74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.80/$3.10 per 1M tokens, and leads open-weight peers on 27 of 30 benchmarks.\nThe post Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Li",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-04T09:53:34.578Z",
+    "published": "Fri, 04 Dec 2026 05:28:03 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-trends/the-jensen-huang-tragicomedy-ft-the-us-senate",
+    "title": "The Jensen Huang Tragicomedy ft the US Senate",
+    "description": "Jensen Huang found himself dodging allegations and confronting the repercussions of his relationship with Alice Huang, as senators mocked and berated the CEO of",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-04T09:53:36.998Z",
+    "published": "Fri, 04 Dec 2026 09:34:11 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/ltm-opens-gemini-experience-centre-in-bengaluru",
+    "title": "LTM Opens Gemini Experience Centre in Bengaluru",
+    "description": "The Bengaluru centre will showcase Gemini applications across five industries, including manufacturing, banking and retail.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-04T09:53:36.998Z",
+    "published": "Fri, 04 Dec 2026 08:55:06 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/mistral-launches-crashtral-an-ai-model-that-predicts-vehicle-crash-outcomes-in-seconds",
+    "title": "Mistral Launches Crashtral, an AI Model That Predicts Vehicle Crash Outcomes in Seconds",
+    "description": "The model is trained on more than 40,000 full-vehicle crash simulations across eight vehicle design and can predict structural deformation.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-04T09:53:36.998Z",
+    "published": "Fri, 04 Dec 2026 06:00:12 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/cognition-raises-3-bn-at-78-bn-valuation-as-revenue-run-rate-crosses-14-bn",
+    "title": "Devin Maker Cognition's Valuation Soars to $78 Bn on Agentic Coding Boom",
+    "description": "Cognition said the fresh $3 billion in capital will support the development of AI agents that can work alongside engineering teams and expand its software",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-04T09:53:36.998Z",
+    "published": "Fri, 04 Dec 2026 05:51:10 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/google-launches-medgemma-2-adds-tool-calling-capabilities-for-healthcare-ai-applications",
+    "title": "Google Launches MedGemma 2 Healthcare AI With Native Tool Calling",
+    "description": "Healthcare developers can access Google's MedGemma 2 through Hugging Face Transformers, vLLM, Ollama, Unsloth, llama.cpp, and MLX.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-04T09:53:36.998Z",
+    "published": "Fri, 04 Dec 2026 05:39:56 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+    "title": "DoorDash confirms user data was lost in AI-enabled data breach",
+    "description": "It&#39;s the latest big organization to lose user data thanks to an AI-enabled hack.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-04T09:53:39.994Z",
+    "published": "Fri, 04 Dec 2026 09:20:18 +0000"
   }
 ]
