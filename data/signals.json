@@ -121964,5 +121964,258 @@
     "category": "news",
     "discovered": "2026-12-04T18:53:23.266Z",
     "published": "Fri, 04 Dec 2026 16:41:51 +0000"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-05T01:39:38.330Z",
+    "published": "Fri, 04 Dec 2026 00:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-05T01:42:17.696Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-05T01:39:41.693Z",
+    "published": "Sat, 05 Dec 2026 01:29:08 +0000",
+    "processed": true,
+    "processedAt": "2026-12-05T01:42:17.696Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-05T01:39:41.693Z",
+    "published": "Sat, 05 Dec 2026 00:14:47 +0000",
+    "processed": true,
+    "processedAt": "2026-12-05T01:42:17.696Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-05T01:39:41.693Z",
+    "published": "Fri, 04 Dec 2026 21:02:42 +0000",
+    "processed": true,
+    "processedAt": "2026-12-05T01:42:17.696Z"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/ai-in-fintech",
+    "title": "AI in fintech: How voice agents handle calls across the customer lifecycle",
+    "description": "Learn how AI in fintech works across onboarding, servicing, growth, and repayment, and how voice agents handle compliance on every call.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-05T01:39:44.732Z",
+    "published": "Fri, 04 Dec 2026 12:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-05T01:42:17.696Z"
+  },
+  {
+    "url": "https://internals.laxmena.com/p/should-you-trust-your-llm-judge-not",
+    "title": "Measuring LLM judge errors with edited RAG answers",
+    "description": "Article URL: https://internals.laxmena.com/p/should-you-trust-your-llm-judge-not\nComments URL: https://news.ycombinator.com/item?id=50769195\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-05T01:39:48.228Z",
+    "published": "Sat, 05 Dec 2026 01:29:25 +0000"
+  },
+  {
+    "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+    "title": "Nvidia's chips trained a Chinese satellite's AI. Iran used it to attack the US",
+    "description": "Article URL: https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html\nComments URL: https://news.ycombinator.com/item?id=50769177\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-05T01:39:48.228Z",
+    "published": "Sat, 05 Dec 2026 01:25:16 +0000"
+  },
+  {
+    "url": "https://www.nytimes.com/2026/12/03/style/ai-writing-text-typos.html",
+    "title": "People Are Adding Typos to Their Writing to Seem Less Like AI",
+    "description": "Article URL: https://www.nytimes.com/2026/12/03/style/ai-writing-text-typos.html\nComments URL: https://news.ycombinator.com/item?id=50768978\nPoints: 1\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-05T01:39:48.228Z",
+    "published": "Sat, 05 Dec 2026 00:50:59 +0000"
+  },
+  {
+    "url": "https://adrianfr.substack.com/p/ai-math-owes-us-trust-but-not-understanding",
+    "title": "AI math owes us trust, it does not owe us understanding",
+    "description": "Article URL: https://adrianfr.substack.com/p/ai-math-owes-us-trust-but-not-understanding\nComments URL: https://news.ycombinator.com/item?id=50768500\nPoints: 3\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-05T01:39:48.228Z",
+    "published": "Fri, 04 Dec 2026 23:49:26 +0000"
+  },
+  {
+    "url": "https://iai.tv/articles/ais-riemann-proof-is-an-empty-triumph-auid-3749",
+    "title": "AI's Riemann \"proof\" is a proof in name only",
+    "description": "Article URL: https://iai.tv/articles/ais-riemann-proof-is-an-empty-triumph-auid-3749\nComments URL: https://news.ycombinator.com/item?id=50768467\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-05T01:39:48.228Z",
+    "published": "Fri, 04 Dec 2026 23:45:21 +0000"
+  },
+  {
+    "url": "https://github.com/ShreshthRajan/syncsan/blob/main/docs/findings/ai-kernels.md",
+    "title": "AI-written GPU kernels: 14 of 31 that pass their tests race under the PTX model",
+    "description": "Article URL: https://github.com/ShreshthRajan/syncsan/blob/main/docs/findings/ai-kernels.md\nComments URL: https://news.ycombinator.com/item?id=50768396\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-05T01:39:48.228Z",
+    "published": "Fri, 04 Dec 2026 23:36:46 +0000"
+  },
+  {
+    "url": "https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress",
+    "title": "An open letter to Congress: A bipartisan AI agenda for the first 100 days",
+    "description": "Article URL: https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/an-open-letter-to-congress\nComments URL: https://news.ycombinator.com/item?id=50768138\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-05T01:39:48.228Z",
+    "published": "Fri, 04 Dec 2026 23:07:20 +0000"
+  },
+  {
+    "url": "https://www.quotelinks.com/screener.html",
+    "title": "Show HN: Free AI Stock Screener",
+    "description": "Article URL: https://www.quotelinks.com/screener.html\nComments URL: https://news.ycombinator.com/item?id=50768099\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-05T01:39:48.228Z",
+    "published": "Fri, 04 Dec 2026 23:00:51 +0000"
+  },
+  {
+    "url": "https://economicsofai.substack.com/p/ai-is-changing-jobs-our-data-need",
+    "title": "AI Is Changing Jobs. Our Data Need to Catch Up",
+    "description": "Article URL: https://economicsofai.substack.com/p/ai-is-changing-jobs-our-data-need\nComments URL: https://news.ycombinator.com/item?id=50768093\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-05T01:39:48.228Z",
+    "published": "Fri, 04 Dec 2026 22:59:54 +0000"
+  },
+  {
+    "url": "https://github.com/arsentev-ai/arsguard",
+    "title": "Show HN: ArsGuard – open-source prompt-injection detector for AI agents",
+    "description": "Article URL: https://github.com/arsentev-ai/arsguard\nComments URL: https://news.ycombinator.com/item?id=50767881\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-05T01:39:48.228Z",
+    "published": "Fri, 04 Dec 2026 22:37:37 +0000"
+  },
+  {
+    "url": "https://oceanir.ai/blog/announcements/manta-1-1",
+    "title": "How close is AI to solving geolocation?",
+    "description": "Article URL: https://oceanir.ai/blog/announcements/manta-1-1\nComments URL: https://news.ycombinator.com/item?id=50767819\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-05T01:39:48.228Z",
+    "published": "Fri, 04 Dec 2026 22:31:24 +0000"
+  },
+  {
+    "url": "https://github.com/erkamyaman/rust-anything",
+    "title": "Port your codebase to Rust with AI coding agents",
+    "description": "Article URL: https://github.com/erkamyaman/rust-anything\nComments URL: https://news.ycombinator.com/item?id=50767806\nPoints: 10\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-05T01:39:48.228Z",
+    "published": "Fri, 04 Dec 2026 22:30:07 +0000"
+  },
+  {
+    "url": "https://www.attentionagi.com/text",
+    "title": "An ESP32 board that lets an AI agent drive your own iPhone (BLE HID and AirPlay)",
+    "description": "Article URL: https://www.attentionagi.com/text\nComments URL: https://news.ycombinator.com/item?id=50767767\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-05T01:39:48.228Z",
+    "published": "Fri, 04 Dec 2026 22:25:58 +0000"
+  },
+  {
+    "url": "https://pallakatos.github.io/neurogit-gfn/demo/",
+    "title": "Show HN: NeuroGit-GFN – Edit LLM knowledge and behavior, tracked like Git",
+    "description": "Article URL: https://pallakatos.github.io/neurogit-gfn/demo/\nComments URL: https://news.ycombinator.com/item?id=50767736\nPoints: 1\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-05T01:39:48.228Z",
+    "published": "Fri, 04 Dec 2026 22:21:58 +0000"
+  },
+  {
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-super-intelligence-rebrand-drives-boom-in-domain-names",
+    "title": "Trump's AI Rebrand Has Created a New Domain-Name Gold Rush",
+    "description": "Article URL: https://www.bloomberg.com/news/articles/2026-12-03/trump-s-super-intelligence-rebrand-drives-boom-in-domain-names\nComments URL: https://news.ycombinator.com/item?id=50767516\nPoints: 2\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-05T01:39:48.228Z",
+    "published": "Fri, 04 Dec 2026 22:01:21 +0000"
+  },
+  {
+    "url": "https://github.com/rcortez056-spec/airlock",
+    "title": "Airlock – Egress firewall for AI agents with hash-chained immutable ledger",
+    "description": "Article URL: https://github.com/rcortez056-spec/airlock\nComments URL: https://news.ycombinator.com/item?id=50767452\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-05T01:39:48.228Z",
+    "published": "Fri, 04 Dec 2026 21:55:02 +0000"
+  },
+  {
+    "url": "https://twitter.com/bigvalleyblue/status/2128927323600679187",
+    "title": "Liva AI (YC S25): First Leaderboard for EQ in Voice AI",
+    "description": "Article URL: https://twitter.com/bigvalleyblue/status/2128927323600679187\nComments URL: https://news.ycombinator.com/item?id=50767405\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-05T01:39:48.228Z",
+    "published": "Fri, 04 Dec 2026 21:51:26 +0000"
+  },
+  {
+    "url": "https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f",
+    "title": "Amazon's New AI Recipe: Open-Weight Models and Chips Made to Run Them",
+    "description": "Article URL: https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f\nComments URL: https://news.ycombinator.com/item?id=50767199\nPoints: 1\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-05T01:39:48.229Z",
+    "published": "Fri, 04 Dec 2026 21:33:04 +0000"
+  },
+  {
+    "url": "https://attic-pi.vercel.app/",
+    "title": "Show HN: Attic – Dynamic model routing to reduce AI API costs by 45%",
+    "description": "Article URL: https://attic-pi.vercel.app/\nComments URL: https://news.ycombinator.com/item?id=50767171\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-05T01:39:48.229Z",
+    "published": "Fri, 04 Dec 2026 21:31:24 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+    "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+    "description": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionaires overall",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-05T01:39:54.772Z",
+    "published": "Fri, 04 Dec 2026 19:11:44 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+    "title": "YouTube is cutting off AI music from subscription revenue",
+    "description": "YouTube isn&#39;t banning AI music, but it is taking a step down that path.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-05T01:40:08.618Z",
+    "published": "Fri, 04 Dec 2026 23:38:51 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/",
+    "title": "Paramount sued for allegedly failing to protect employees from a data breach",
+    "description": "A new class-action lawsuit claims a group called Inception stole 5.9 terabytes of the company's employee data.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-05T01:40:08.618Z",
+    "published": "Fri, 04 Dec 2026 22:16:37 +0000"
   }
 ]
