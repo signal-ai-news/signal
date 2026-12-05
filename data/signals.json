@@ -122245,5 +122245,177 @@
     "published": "Sat, 05 Dec 2026 03:30:00 GMT",
     "processed": true,
     "processedAt": "2026-12-05T10:30:21.741Z"
+  },
+  {
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-05T18:52:46.905Z",
+    "published": "Sat, 05 Dec 2026 09:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-05T18:55:28.378Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "description": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-05T18:52:50.127Z",
+    "published": "Sat, 05 Dec 2026 18:51:03 +0000",
+    "processed": true,
+    "processedAt": "2026-12-05T18:55:28.378Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "title": "Jensen Huang does not recall",
+    "description": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-05T18:52:50.127Z",
+    "published": "Sat, 05 Dec 2026 16:45:11 +0000",
+    "processed": true,
+    "processedAt": "2026-12-05T18:55:28.378Z"
+  },
+  {
+    "url": "https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/",
+    "title": "Why Softmax Classifiers Never Say \"None\" Until You Train on No-Answer Cases",
+    "description": "An ablation on 7,537 cases shows a plain softmax with a threshold falls to 61% right decisions, while models trained on no-answer cases reach about 69%.\nThe post Why Softmax Classifiers Never Say &quot;None&quot; Until You Train on No-Answer Cases appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-05T18:53:05.413Z",
+    "published": "Sat, 05 Dec 2026 15:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-05T18:55:28.378Z"
+  },
+  {
+    "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+    "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+    "description": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports.\nThe article Chinese AI developers target Google&#039;s Gemini 4 for distil",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-05T18:53:06.742Z",
+    "published": "Sat, 05 Dec 2026 16:07:52 +0000",
+    "processed": true,
+    "processedAt": "2026-12-05T18:55:28.378Z"
+  },
+  {
+    "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+    "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+    "description": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and delivery addresses were exposed, but payment data was not compromised, the company says. DoorDash plans to expand its own AI-driven v",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-05T18:53:06.742Z",
+    "published": "Sat, 05 Dec 2026 15:36:48 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+    "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+    "description": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices. Universal Music executive Michael Nash welcomes the move, saying fans buy subscriptio",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-05T18:53:06.742Z",
+    "published": "Sat, 05 Dec 2026 14:01:59 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+    "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+    "description": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve. It cautions that the metric alone can’t capture overall progress.\nThe article Rival AI labs Anthropic and OpenAI are working toge",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-05T18:53:06.742Z",
+    "published": "Sat, 05 Dec 2026 13:32:45 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+    "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+    "description": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips.\nThe article Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-05T18:53:06.742Z",
+    "published": "Sat, 05 Dec 2026 13:10:04 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+    "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+    "description": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure o",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-05T18:53:06.742Z",
+    "published": "Sat, 05 Dec 2026 10:50:03 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+    "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+    "description": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-05T18:53:06.742Z",
+    "published": "Sat, 05 Dec 2026 10:29:04 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+    "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+    "description": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-05T18:53:13.663Z",
+    "published": "Sat, 05 Dec 2026 13:00:00 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+    "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+    "description": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs.\nThe post Sakana AI Introduces HilbNets, a Unified Geometric Deep",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-05T18:53:16.002Z",
+    "published": "Sat, 05 Dec 2026 15:18:20 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/deep-tech/ai-can-build-almost-anything-but-can-it-make-it-good",
+    "title": "AI Can Build Almost Anything. But Can It Make It Good?",
+    "description": "As AI lowers the barriers to building software, Figma argues that design judgement, product thinking and human creativity will become more valuable.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-05T18:53:18.341Z",
+    "published": "Sat, 05 Dec 2026 11:30:00 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2334441/how-to-get-apple-music-replay-2026/",
+    "title": "How to get your Apple Music Replay 2026",
+    "description": "It&#39;s that time of year again. Apple Music Replay 2026 is now available with a fresh look and some new features. Here&#39;s how to join in the fun.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-05T18:53:20.509Z",
+    "published": "Sat, 05 Dec 2026 17:30:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2331659/used-refurbished-xbox-series-x-buying-factors/",
+    "title": "5 factors to consider before buying a used or refurbished Xbox Series X",
+    "description": "Buying used or refurbished only saves you money if the console doesn&#39;t need repairs. Here are some things to look out for.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-05T18:53:20.509Z",
+    "published": "Sat, 05 Dec 2026 16:30:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2331643/how-get-better-answers-perplexity/",
+    "title": "How to get better answers from Perplexity",
+    "description": "Perplexity sources every claim, but that doesn&#39;t make it right. Here&#39;s how to prompt it better and why you should still check the links yourself.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-05T18:53:20.509Z",
+    "published": "Sat, 05 Dec 2026 15:30:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2331635/what-is-power-surge-on-usb-port/",
+    "title": "What is a 'power surge' on a USB port and how does it affect your PC?",
+    "description": "From faulty cables to failing peripherals, several issues can trigger power surge warnings and cause your PC to temporarily disable a USB port.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-05T18:53:20.509Z",
+    "published": "Sat, 05 Dec 2026 14:45:00 +0000"
   }
 ]
