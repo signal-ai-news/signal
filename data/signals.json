@@ -15021,7 +15021,9 @@
     "source": "Hacker News (AI)",
     "category": "community",
     "discovered": "2026-08-04T20:58:20.187Z",
-    "published": "Tue, 04 Aug 2026 20:19:52 +0000"
+    "published": "Tue, 04 Aug 2026 20:19:52 +0000",
+    "processed": true,
+    "processedAt": "2026-12-05T10:30:21.739Z"
   },
   {
     "url": "https://www.sylvainkalache.com/blog/ai-writes-the-code-but-humans-cant-review-it-all",
@@ -15030,7 +15032,9 @@
     "source": "Hacker News (AI)",
     "category": "community",
     "discovered": "2026-08-04T20:58:20.187Z",
-    "published": "Tue, 04 Aug 2026 20:17:37 +0000"
+    "published": "Tue, 04 Aug 2026 20:17:37 +0000",
+    "processed": true,
+    "processedAt": "2026-12-05T10:30:21.739Z"
   },
   {
     "url": "https://heronsperch.blogspot.com/2026/08/open-source-is-hobbling-itself-over.html",
@@ -15039,7 +15043,9 @@
     "source": "Hacker News (AI)",
     "category": "community",
     "discovered": "2026-08-04T20:58:20.187Z",
-    "published": "Tue, 04 Aug 2026 20:13:02 +0000"
+    "published": "Tue, 04 Aug 2026 20:13:02 +0000",
+    "processed": true,
+    "processedAt": "2026-12-05T10:30:21.739Z"
   },
   {
     "url": "https://necktochoke.com/",
@@ -122217,5 +122223,27 @@
     "category": "news",
     "discovered": "2026-12-05T01:40:08.618Z",
     "published": "Fri, 04 Dec 2026 22:16:37 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+    "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+    "description": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-05T10:28:00.551Z",
+    "published": "Sat, 05 Dec 2026 10:12:38 +0000",
+    "processed": true,
+    "processedAt": "2026-12-05T10:30:21.741Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/deep-tech/satellite-internet-wants-a-seat-on-indias-telecom-tower-not-every-rooftop",
+    "title": "Satellite Internet Wants a Seat on India’s Telecom Tower, Not Every Rooftop",
+    "description": "TRAI’s proposed wholesale model and direct-to-device rules could shift satcom from household dishes to mobile networks. Its recommendations offer a clearer",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-05T10:28:11.045Z",
+    "published": "Sat, 05 Dec 2026 03:30:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-05T10:30:21.741Z"
   }
 ]
