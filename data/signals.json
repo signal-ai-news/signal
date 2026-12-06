@@ -122417,5 +122417,96 @@
     "category": "news",
     "discovered": "2026-12-05T18:53:20.509Z",
     "published": "Sat, 05 Dec 2026 14:45:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "description": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-06T00:51:09.204Z",
+    "published": "Sat, 05 Dec 2026 20:22:40 +0000",
+    "processed": true,
+    "processedAt": "2026-12-06T00:53:45.899Z"
+  },
+  {
+    "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+    "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+    "description": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-06T00:51:23.812Z",
+    "published": "Sat, 05 Dec 2026 20:04:56 +0000",
+    "processed": true,
+    "processedAt": "2026-12-06T00:53:45.899Z"
+  },
+  {
+    "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+    "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+    "description": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with fixed instru",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-06T00:51:23.812Z",
+    "published": "Sat, 05 Dec 2026 20:00:14 +0000",
+    "processed": true,
+    "processedAt": "2026-12-06T00:53:45.899Z"
+  },
+  {
+    "url": "https://www.engadget.com/2332531/clear-cache-vs-clear-storage-android/",
+    "title": "Clear cache vs. clear storage on Android: What's the difference?",
+    "description": "You can clear data for Android apps in two different ways, but be sure you understand what you&#39;re erasing before you do.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-06T00:51:38.462Z",
+    "published": "Sat, 05 Dec 2026 23:30:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-06T00:53:45.899Z"
+  },
+  {
+    "url": "https://www.engadget.com/2332452/samsung-one-ui-still-room-to-improve/",
+    "title": "Here's where Samsung's One UI still has room to improve",
+    "description": "There&#39;s a lot to like about One UI, including its sleek interface and exclusive features, but there are still some pain points Samsung should address.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-06T00:51:38.462Z",
+    "published": "Sat, 05 Dec 2026 22:30:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-06T00:53:45.899Z"
+  },
+  {
+    "url": "https://www.engadget.com/2332330/why-not-put-laptop-in-airplane-seat-pocket/",
+    "title": "Why you probably shouldn't put your laptop in airplane seat pockets",
+    "description": "There are better places to store your laptop on a plane than the seatback pocket. A bit more effort will keep it clean and safe.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-06T00:51:38.462Z",
+    "published": "Sat, 05 Dec 2026 21:30:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/",
+    "title": "Why the Raspberry Pi 5 now costs three times its launch price",
+    "description": "Why the 16GB Raspberry Pi 5 costs over 3x its launch price after a year of rises driven by AI-fueled memory shortages that haven&#39;t eased.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-06T00:51:38.462Z",
+    "published": "Sat, 05 Dec 2026 20:45:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2332017/easy-ways-reduce-daily-screen-time/",
+    "title": "4 easy ways to reduce your daily screen time",
+    "description": "Your devices have a lot of ways to waste your time, but there are settings and practical changes you can use to get this under control.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-06T00:51:38.462Z",
+    "published": "Sat, 05 Dec 2026 19:45:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+    "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
+    "description": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-06T00:51:38.462Z",
+    "published": "Sat, 05 Dec 2026 19:44:38 +0000"
   }
 ]
