@@ -122536,5 +122536,141 @@
     "published": "Sun, 06 Dec 2026 07:02:26 GMT",
     "processed": true,
     "processedAt": "2026-12-06T08:43:30.464Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+    "description": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-06T17:45:09.784Z",
+    "published": "Sun, 06 Dec 2026 16:32:36 +0000",
+    "processed": true,
+    "processedAt": "2026-12-06T17:47:53.865Z"
+  },
+  {
+    "url": "https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/",
+    "title": "Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS",
+    "description": "Memory caps and client priorities let Qwen3.8-27B run beside a ViT training job on four L40S GPUs: 1.8× slower first tokens, 12.9% less training throughput.\nThe post Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-06T17:45:32.393Z",
+    "published": "Sun, 06 Dec 2026 15:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-06T17:47:53.865Z"
+  },
+  {
+    "url": "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/",
+    "title": "A Practitioner's Guide to 6 Enterprise AI Architecture Patterns",
+    "description": "Built for platform teams moving past POCs: how LiteLLM failover, MCP tool catalogs, and OPA Rego rules keep agents portable and auditable.\nThe post A Practitioner's Guide to 6 Enterprise AI Architecture Patterns appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-06T17:45:32.393Z",
+    "published": "Sun, 06 Dec 2026 13:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-06T17:47:53.865Z"
+  },
+  {
+    "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+    "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+    "description": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients. His offhand remark went around the world. It's a good example of why you shouldn't take every prediction from",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-06T17:45:33.494Z",
+    "published": "Sun, 06 Dec 2026 17:34:57 +0000",
+    "processed": true,
+    "processedAt": "2026-12-06T17:47:53.865Z"
+  },
+  {
+    "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+    "title": "Less news coverage pushed Claude users to seek more voting guidance",
+    "description": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often people asked Claude for help deciding how to vote.\nThe article Less news",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-06T17:45:33.494Z",
+    "published": "Sun, 06 Dec 2026 14:01:43 +0000",
+    "processed": true,
+    "processedAt": "2026-12-06T17:47:53.865Z"
+  },
+  {
+    "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+    "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+    "description": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also understand and accept the proof. It describes the review proc",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-06T17:45:33.494Z",
+    "published": "Sun, 06 Dec 2026 13:00:23 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+    "title": "Pangram's own CEO says people trust the AI detector more than they should",
+    "description": "Even Pangram CEO Max Spero says the detector isn't perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65 percent of the time in the company's own tests. That's a problem, because mixed writing is likely how most people use AI.\nThe arti",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-06T17:45:33.494Z",
+    "published": "Sun, 06 Dec 2026 11:44:43 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+    "title": "AI models may be building Plato's vision of one shared factual world",
+    "description": "Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another's lookup keys and even regain access to facts it had stored. The findings support the hypothesis that all",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-06T17:45:33.494Z",
+    "published": "Sun, 06 Dec 2026 11:10:17 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+    "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+    "description": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results.\nThe article An OpenAI model co",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-06T17:45:33.494Z",
+    "published": "Sun, 06 Dec 2026 09:57:43 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+    "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+    "description": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 tests and finished just behind Qwen3.5-397B, a model 100 times its size.",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-06T17:45:33.494Z",
+    "published": "Sun, 06 Dec 2026 09:47:05 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+    "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+    "description": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-06T17:45:39.746Z",
+    "published": "Sun, 06 Dec 2026 12:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2333741/smart-home-gadget-upgrades-setup-in-one-day/",
+    "title": "3 easy smart home gadget upgrades you can set up in one day",
+    "description": "These quick and relatively painless house upgrades can make a big difference when it comes to convenience and safety.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-06T17:45:46.417Z",
+    "published": "Sun, 06 Dec 2026 16:30:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2333625/check-old-kindle-for-updates/",
+    "title": "Is your old Kindle still getting updates? Here's how to check",
+    "description": "Amazon sets a security update end date for every Kindle model. Find your generation, compare it with Amazon&#39;s dates and learn how to update over Wi-Fi or USB.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-06T17:45:46.417Z",
+    "published": "Sun, 06 Dec 2026 14:45:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2333604/how-to-clean-keyboard/",
+    "title": "How to properly clean a keyboard",
+    "description": "Regular cleaning helps any keyboard last longer. Find the right tools and steps for laptop, membrane and mechanical models, from quick wipes to keycap soaks.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-06T17:45:46.417Z",
+    "published": "Sun, 06 Dec 2026 14:30:00 +0000"
   }
 ]
