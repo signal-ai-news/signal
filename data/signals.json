@@ -15098,7 +15098,9 @@
     "source": "Hacker News (AI)",
     "category": "community",
     "discovered": "2026-08-04T20:58:20.187Z",
-    "published": "Tue, 04 Aug 2026 19:51:27 +0000"
+    "published": "Tue, 04 Aug 2026 19:51:27 +0000",
+    "processed": true,
+    "processedAt": "2026-12-07T07:50:42.660Z"
   },
   {
     "url": "https://www.reuters.com/world/german-court-rules-ai-music-firm-suno-broke-copyright-rules-2026-07-31/",
@@ -15107,7 +15109,9 @@
     "source": "Hacker News (AI)",
     "category": "community",
     "discovered": "2026-08-04T20:58:20.187Z",
-    "published": "Tue, 04 Aug 2026 19:35:19 +0000"
+    "published": "Tue, 04 Aug 2026 19:35:19 +0000",
+    "processed": true,
+    "processedAt": "2026-12-07T07:50:42.660Z"
   },
   {
     "url": "https://the-decoder.com/this-years-pulitzer-prizes-saw-a-record-number-of-winners-disclose-ai-use/",
@@ -122781,5 +122785,38 @@
     "category": "news",
     "discovered": "2026-12-07T00:02:30.333Z",
     "published": "Sun, 06 Dec 2026 18:30:00 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/ai-skills-gcc-job-ads-asked-for-in-2026",
+    "title": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026",
+    "description": "Agents, RAG, MCP and AI governance led 2026's GCC job ads while deep learning, NLP and computer vision slipped. Data from 1.54 lakh ads.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-07T07:48:32.882Z",
+    "published": "Mon, 07 Dec 2026 04:30:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-07T07:50:42.663Z"
+  },
+  {
+    "url": "https://www.engadget.com/2335099/why-its-important-to-change-pc-thermal-paste/",
+    "title": "Why it's important to change your PC's thermal paste (and how to know it's time)",
+    "description": "One of your PC&#39;s most overlooked maintenance tasks can have a bigger impact than you might think, leading to costly repairs and a lot of headache if ignored.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-07T07:48:35.178Z",
+    "published": "Mon, 07 Dec 2026 01:30:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-07T07:50:42.663Z"
+  },
+  {
+    "url": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
+    "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
+    "description": "NVIDIA&#39;s DLSS is generally the gold standard for AI-powered upscaling and frame generation, but this new open-source rival is gunning for its crown.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-07T07:48:35.178Z",
+    "published": "Mon, 07 Dec 2026 00:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-07T07:50:42.663Z"
   }
 ]
