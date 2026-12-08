@@ -123143,5 +123143,96 @@
     "category": "news",
     "discovered": "2026-12-07T21:39:50.731Z",
     "published": "Mon, 07 Dec 2026 14:45:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "description": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-08T07:30:05.141Z",
+    "published": "Mon, 07 Dec 2026 23:21:34 +0000",
+    "processed": true,
+    "processedAt": "2026-12-08T07:32:49.173Z"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/ai-in-payments",
+    "title": "AI in payments: How voice agents support the merchant lifecycle",
+    "description": "Learn how AI in payments works, from voice agents that take card payments and handle disputes to outbound calls that win back quiet merchants.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-08T07:30:08.390Z",
+    "published": "Mon, 07 Dec 2026 12:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-08T07:32:49.173Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/emergent-launches-ai-agents-to-help-smbs-create-videos-and-manage-social-media",
+    "title": "Emergent Launches AI Agents to Help SMBs Create Videos and Manage Social Media",
+    "description": "Video Agent is available through Emergent’s platform under the Video tab. Social Media Manager is available to users who have deployed an app on Emergent.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-08T07:30:38.670Z",
+    "published": "Tue, 08 Dec 2026 07:30:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-08T07:32:49.173Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/openai-microsoft-nvidia-back-initiative-to-make-ai-agents-work-together",
+    "title": "OpenAI, Microsoft, NVIDIA Back Initiative to Make AI Agents Work Together",
+    "description": "The initiative, called Interoperable Context, aims to develop common formats and protocols that let different AI agents access shared information.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-08T07:30:38.670Z",
+    "published": "Tue, 08 Dec 2026 05:23:41 GMT",
+    "processed": true,
+    "processedAt": "2026-12-08T07:32:49.173Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/apple-says-tsmc-arizona-fab-will-make-100-mn-chips-for-its-products",
+    "title": "Apple Says TSMC Arizona Fab Will Make 100 Mn Chips for Its Products",
+    "description": "Apple says TSMC's Arizona operations will produce over 100 million chips for its products in 2026, as the Taiwanese foundry expands US manufacturing.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-08T07:30:38.670Z",
+    "published": "Tue, 08 Dec 2026 03:23:33 GMT",
+    "processed": true,
+    "processedAt": "2026-12-08T07:32:49.173Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/simaai-says-it-can-cut-physical-ai-development-from-months-to-a-day",
+    "title": "SiMa.ai Expands India Hiring to Slash Physical AI Development From Months to a Day",
+    "description": "The company is expanding the role of its Bengaluru team in global product development as it prepares a higher-compute chip platform for 2028.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-08T07:30:38.670Z",
+    "published": "Tue, 08 Dec 2026 03:22:21 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2338864/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/",
+    "title": "The first images from the Nancy Grace Roman Space Telescope are incredible",
+    "description": "NASA originally said that there likely wouldn&#39;t be images to share until 2027, so today&#39;s release is a welcome surprise.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-08T07:30:41.921Z",
+    "published": "Tue, 08 Dec 2026 00:01:40 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
+    "title": "California bill would place third-party safety auditors in major AI companies",
+    "description": "The Assure Act would also expand the state's AI regulations to cover more companies and model development.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-08T07:30:41.921Z",
+    "published": "Mon, 07 Dec 2026 23:53:28 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2338835/nvidias-agreement-with-a-chinese-regulator-ran-deeper-than-huangs-testimony-let-on/",
+    "title": "NVIDIA's agreement with a Chinese regulator reportedly ran deeper than Huang's testimony let on",
+    "description": "Huang repeatedly told Congress the US should have \"first and most\" access to NVIDIA's AI chips.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-08T07:30:41.921Z",
+    "published": "Mon, 07 Dec 2026 23:08:48 +0000"
   }
 ]
