@@ -123234,5 +123234,384 @@
     "category": "news",
     "discovered": "2026-12-08T07:30:41.921Z",
     "published": "Mon, 07 Dec 2026 23:08:48 +0000"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-08T19:42:05.465Z",
+    "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-08T19:44:42.165Z"
+  },
+  {
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-08T19:42:05.465Z",
+    "published": "Tue, 08 Dec 2026 05:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-08T19:44:42.165Z"
+  },
+  {
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "description": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+    "source": "Google AI Blog",
+    "category": "llm",
+    "discovered": "2026-12-08T19:42:06.944Z",
+    "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-08T19:44:42.165Z"
+  },
+  {
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "description": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+    "source": "Google AI Blog",
+    "category": "llm",
+    "discovered": "2026-12-08T19:42:06.944Z",
+    "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-08T19:44:42.165Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "description": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:08.676Z",
+    "published": "Tue, 08 Dec 2026 18:04:02 +0000",
+    "processed": true,
+    "processedAt": "2026-12-08T19:44:42.165Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "description": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:08.676Z",
+    "published": "Tue, 08 Dec 2026 18:00:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+    "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+    "description": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:08.676Z",
+    "published": "Tue, 08 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+    "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+    "description": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:08.676Z",
+    "published": "Tue, 08 Dec 2026 16:00:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+    "title": "Nori launches an AI agent to help families manage their everyday lives",
+    "description": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:08.676Z",
+    "published": "Tue, 08 Dec 2026 16:00:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+    "title": "Roblox brings its AI game creation tool Build to the US",
+    "description": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:08.676Z",
+    "published": "Tue, 08 Dec 2026 15:41:08 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "description": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:08.676Z",
+    "published": "Tue, 08 Dec 2026 15:01:22 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+    "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+    "description": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:08.676Z",
+    "published": "Tue, 08 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "description": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:08.676Z",
+    "published": "Tue, 08 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+    "description": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:09.768Z",
+    "published": "Tue, 08 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+    "title": "The Download: The retro tech revival and AI’s communication problem",
+    "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, b",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:09.768Z",
+    "published": "Tue, 08 Dec 2026 13:10:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+    "title": "Why nostalgia and retro tech went mainstream this year",
+    "description": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s s",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:09.768Z",
+    "published": "Tue, 08 Dec 2026 09:40:15 +0000"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/ryanair",
+    "title": "Ryanair goes from script to voiceover in 10 minutes with ElevenCreative",
+    "description": "Ryanair’s creative team voices ad campaigns in five European markets and 200+ help center videos with Text to Speech in ElevenCreative.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-08T19:42:11.684Z",
+    "published": "Tue, 08 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/memory-and-routines",
+    "title": "Introducing Memory and Routines in ElevenAgents",
+    "description": "Memory carries context between interactions. Routines run the operations before and after conversations. Now in beta in ElevenAgents.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-08T19:42:11.684Z",
+    "published": "Tue, 08 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://towardsdatascience.com/federated-learning-for-generative-ai-explained/",
+    "title": "Federated Learning for Generative AI, Explained",
+    "description": "How LoRA adapters, secure aggregation, and differential privacy let hospitals and banks fine-tune GenAI on data that never leaves their servers.\nThe post Federated Learning for Generative AI, Explained appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-08T19:42:19.467Z",
+    "published": "Tue, 08 Dec 2026 14:00:00 GMT"
+  },
+  {
+    "url": "https://towardsdatascience.com/build-a-7-grade-shadow-rating-model-with-ordinal-logistic-regression/",
+    "title": "Build a 7-Grade Shadow Rating Model With Ordinal Logistic Regression",
+    "description": "When large corporates rarely default, model the S&amp;P grade: Python code for out-of-time splits, LASSO, and Somers' D, with R equivalents.\nThe post Build a 7-Grade Shadow Rating Model With Ordinal Logistic Regression appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-08T19:42:19.467Z",
+    "published": "Tue, 08 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+    "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+    "description": "Google is releasing Nano Banana 3, an image model that splits finished images into as many as six layers and exports editable SVG files. It supports native transparency and resolutions up to 8K. The model is rolling out worldwide across all Google services, as well as in Adobe Firefly, Figm",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:20.694Z",
+    "published": "Tue, 08 Dec 2026 19:18:26 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+    "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+    "description": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, and approvals. The company recommends a five-phase process and says teams",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:20.694Z",
+    "published": "Tue, 08 Dec 2026 13:11:17 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
+    "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
+    "description": "Harvard geneticist David Sinclair says longevity research is having its \"ChatGPT moment.\" Using AI, his lab screened 65 billion virtual molecules for rejuvenation compounds in just a few weeks instead of 160 years. But Sinclair is a controversial figure among his peers and has deep financia",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:20.694Z",
+    "published": "Tue, 08 Dec 2026 12:59:58 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
+    "title": "AI systems raise more money and collect more signatures than seasoned pros",
+    "description": "The UK's AI Security Institute reviewed two years of research on AI influence involving more than 80,000 participants. Language models outperformed world champion debaters and professional fundraisers, and a 10-minute AI conversation doubled the share of people who signed a petition. In som",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:20.694Z",
+    "published": "Tue, 08 Dec 2026 12:07:50 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/",
+    "title": "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat",
+    "description": "Chinese analyst Victor Gao sees open-source AI as the key weapon against American technology dominance. Countries that hand control of their AI to foreign players risk losing both sovereignty and cultural identity. Gao also took sharp aim at Germany's energy policy and warned that the US AI",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:20.694Z",
+    "published": "Tue, 08 Dec 2026 12:00:06 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
+    "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
+    "description": "Suno is rolling out new transparency features over the coming weeks.\nThe article Suno wants to label AI music by human effort but won&#039;t explain how it measures creativity appeared first on The Decoder.",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:20.694Z",
+    "published": "Tue, 08 Dec 2026 08:52:05 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+    "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+    "description": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:26.955Z",
+    "published": "Tue, 08 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+    "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+    "description": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:26.955Z",
+    "published": "Tue, 08 Dec 2026 08:53:06 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/infosys-partners-with-titan-group-on-ai-led-digital-transformation",
+    "title": "Infosys Partners With Belgium's TITAN Group on AI Transformation",
+    "description": "Infosys' deal includes a global digital capability hub and AI deployments, as TITAN targets €100 million in efficiencies.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-08T19:42:31.593Z",
+    "published": "Tue, 08 Dec 2026 12:32:47 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/enterprises-got-serious-about-putting-ai-to-work-in-2026-14-deployments-that-prove-it",
+    "title": "Enterprises Got Serious About Putting AI to Work in 2026: 14 Deployments That Prove It",
+    "description": "From banks and manufacturing floors to software engineering and agentic commerce, these deployments show how enterprises put AI into production in 2026.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-08T19:42:31.593Z",
+    "published": "Tue, 08 Dec 2026 12:30:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-highlights/dell-technologies-opens-registrations-for-agentic-ai-buildathon",
+    "title": "Dell Technologies Opens Registrations for Agentic AI Buildathon",
+    "description": "Buildathon offers an opportunity to move beyond conceptualising AI applications and build functioning agents, with access to the hardware, technical expertise",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-08T19:42:31.593Z",
+    "published": "Tue, 08 Dec 2026 10:35:36 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark",
+    "title": "AIM Research Publishes the Indic Token Tax, a Benchmark of What Indian Languages Cost on AI Models",
+    "description": "AIM Research benchmark: 19 AI tokenizer families on 12 Indian languages. Chariot Indic Shift 1.17x English, Param-1 7B 1.18x, GPT 1.84x, Claude 2.82x.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-08T19:42:31.593Z",
+    "published": "Tue, 08 Dec 2026 09:34:58 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/tcs-becomes-first-systems-integrator-to-build-solutions-with-mistrals-crash-ai",
+    "title": "TCS Becomes First Systems Integrator to Build Solutions With Mistral's Crash AI",
+    "description": "The collaboration will test whether physics AI can accelerate automotive engineering simulations, starting with vehicle crash performance and safety.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-08T19:42:31.593Z",
+    "published": "Tue, 08 Dec 2026 08:59:56 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/from-radar-eyes-to-orbital-ai-indian-space-startups-that-reached-orbit-in-2026",
+    "title": "From Radar Eyes to Orbital AI, Indian Space Startups That Reached Orbit in 2026",
+    "description": "Falcon 9 rideshares and Skyroot’s Vikram-1 carried Indian satellites and experiments demonstrating technologies in Earth imaging, thermal sensing, orbital",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-08T19:42:31.593Z",
+    "published": "Tue, 08 Dec 2026 08:09:14 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2335587/what-do-fitbit-wont-sync/",
+    "title": "Here's what you can do when your Fitbit won't sync",
+    "description": "Having trouble syncing your workout data from your Fitbit? Learn the most common causes of syncing issues and the steps that can get your tracker working again.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:33.774Z",
+    "published": "Tue, 08 Dec 2026 18:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement/",
+    "title": "NYT sues SpaceX over copyright infringement",
+    "description": "The suit claims that Grok \"recites Times content verbatim.\"",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:33.774Z",
+    "published": "Tue, 08 Dec 2026 17:53:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2339490/google-nano-banana-3-can-generate-transparent-images/",
+    "title": "Google's Nano Banana 3 can generate transparent images",
+    "description": "Google&#39;s AI-powered image generator now supports layers as well as transparent images.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:33.774Z",
+    "published": "Tue, 08 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2339293/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/",
+    "title": "Dex is making its AI language learning camera even more useful for kids",
+    "description": "The new Dex Pro camera is lighter and comes with a slew of new AI features.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:33.774Z",
+    "published": "Tue, 08 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2335573/why-airpods-charge-unevenly/",
+    "title": "Why your AirPods sometimes charge unevenly",
+    "description": "If your left and right AirPods never seem to show the same battery level, here&#39;s what usually causes the uneven charge and what you can do about it.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:33.774Z",
+    "published": "Tue, 08 Dec 2026 16:45:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2335561/claude-duet-vs-chatgpt-dots-personal-ai-agents-comparison/",
+    "title": "Claude Duet vs. ChatGPT Dots: How these personal AI agents compare",
+    "description": "While one personal AI agent is cuter, they're both capable in their own ways.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:33.774Z",
+    "published": "Tue, 08 Dec 2026 15:45:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2335545/how-to-get-better-chatgpt-results/",
+    "title": "How to get better results from ChatGPT",
+    "description": "One set of menu changes can make a major difference with ChatGPT.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-08T19:42:33.774Z",
+    "published": "Tue, 08 Dec 2026 13:15:00 +0000"
   }
 ]
