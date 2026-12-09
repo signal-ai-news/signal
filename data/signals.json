@@ -123938,5 +123938,366 @@
     "category": "news",
     "discovered": "2026-12-09T04:38:58.642Z",
     "published": "Tue, 08 Dec 2026 21:26:13 +0000"
+  },
+  {
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-09T18:45:46.521Z",
+    "published": "Wed, 09 Dec 2026 16:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-09T18:48:24.945Z"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+    "title": "We’re co-designing an AI research assistant for policymakers.",
+    "description": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+    "source": "Google AI Blog",
+    "category": "llm",
+    "discovered": "2026-12-09T18:45:48.020Z",
+    "published": "Wed, 09 Dec 2026 17:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-09T18:48:24.945Z"
+  },
+  {
+    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-09T18:45:48.690Z",
+    "published": "Wed, 09 Dec 2026 17:04:49 GMT",
+    "processed": true,
+    "processedAt": "2026-12-09T18:48:24.945Z"
+  },
+  {
+    "url": "https://huggingface.co/blog/recall-eval",
+    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-09T18:45:48.690Z",
+    "published": "Wed, 09 Dec 2026 00:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-09T18:48:24.945Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+    "description": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-09T18:45:49.897Z",
+    "published": "Wed, 09 Dec 2026 17:50:19 +0000",
+    "processed": true,
+    "processedAt": "2026-12-09T18:48:24.945Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+    "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+    "description": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-09T18:45:49.897Z",
+    "published": "Wed, 09 Dec 2026 17:47:47 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+    "description": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-09T18:45:49.897Z",
+    "published": "Wed, 09 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+    "description": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-09T18:45:49.897Z",
+    "published": "Wed, 09 Dec 2026 16:30:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+    "description": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-09T18:45:49.897Z",
+    "published": "Wed, 09 Dec 2026 15:25:26 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+    "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+    "description": "Google has launched its own breed of cute little AI helpers.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-09T18:45:49.897Z",
+    "published": "Wed, 09 Dec 2026 14:30:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+    "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+    "description": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-09T18:45:49.897Z",
+    "published": "Wed, 09 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+    "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+    "description": "It&#8217;s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. &#8220;We",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-09T18:45:49.897Z",
+    "published": "Wed, 09 Dec 2026 12:00:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+    "description": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-09T18:45:51.052Z",
+    "published": "Wed, 09 Dec 2026 14:54:05 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+    "title": "The Download: AI maps the world, and reverse game theory",
+    "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unveiled Vega, an AI model that can turn photos and se",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-09T18:45:51.052Z",
+    "published": "Wed, 09 Dec 2026 13:10:00 +0000"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/great-learning",
+    "title": "Great Learning builds an AI-assisted salesforce with ElevenAgents",
+    "description": "How Great Learning used ElevenAgents to hold 15,000+ voice conversations across four markets, with live handover to human program advisors.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-09T18:45:53.212Z",
+    "published": "Wed, 09 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/elevenai",
+    "title": "Introducing ElevenAI: Building for the hybrid workforce",
+    "description": "Why we built ElevenAI, a desktop app for accurate meeting notes and dictation that connects what teams decide to their AI tools and agents.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-09T18:45:53.212Z",
+    "published": "Wed, 09 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
+    "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
+    "description": "Google is rolling out its Gemini agent to businesses worldwide, allowing it to use Anthropic's Claude and OpenAI models alongside its own. New \"Minis\" are designed to act as AI teammates with their own company email addresses.\nThe article Google brings rival AI models into its Gemini busine",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-09T18:46:02.324Z",
+    "published": "Wed, 09 Dec 2026 17:59:47 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
+    "title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
+    "description": "According to Epoch AI, AI models are improving substantially through practice for the first time: Gemini 4 Carbon completes 7.2 additional objectives after eight practice rounds of the board game Earthborne Rangers, matching 80 percent of the human learning gain. However, the test measures",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-09T18:46:02.324Z",
+    "published": "Wed, 09 Dec 2026 17:17:03 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
+    "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
+    "description": "Autonomous AI agents have turned vulnerability discovery into a commodity, but companies are still weeks behind on fixes. An analysis by Software Analyst Cyber Research (SACR) traces the gap to unclear ownership, security checks that give companies a false sense of protection, and a fragmen",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-09T18:46:02.324Z",
+    "published": "Wed, 09 Dec 2026 09:49:28 +0000"
+  },
+  {
+    "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+    "title": "Creative coding from algoraves to quantum computing",
+    "description": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.\nThe post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog.",
+    "source": "GitHub Copilot Blog",
+    "category": "code",
+    "discovered": "2026-12-09T18:46:07.705Z",
+    "published": "Wed, 09 Dec 2026 18:29:37 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+    "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+    "description": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-09T18:46:09.102Z",
+    "published": "Wed, 09 Dec 2026 13:00:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+    "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
+    "description": "The deliberately rude chatbot is meant to stop you from contacting a former flame. Could it help me move on?",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-09T18:46:09.102Z",
+    "published": "Wed, 09 Dec 2026 11:45:00 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
+    "title": "Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks",
+    "description": "Meta has released Muse Ember 1.1, the smallest model in its Muse family. It scores 41 on the Artificial Analysis Intelligence Index, costs $0.07 per million input tokens and drops the long-prompt surcharge.\nThe post Meta AI Releases Muse Ember 1.1: 30% Cheaper Small Model Built for Agent Subtasks ap",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-09T18:46:12.011Z",
+    "published": "Wed, 09 Dec 2026 12:11:22 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
+    "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
+    "description": "Google DeepMind released Gemini 4 Live, a real-time voice model with 0.39s time to first audio, and Gemini 4 Live Translate for 70+ languages. Both run on the Gemini Live API at unchanged prices.\nThe post Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency appeared first on Mar",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-09T18:46:12.011Z",
+    "published": "Wed, 09 Dec 2026 11:34:21 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/how-vc-funds-changed-their-investment-strategies-in-2026-1",
+    "title": "What India’s VCs Really Wanted From AI Startups in 2026",
+    "description": "In the first nine months of 2026, Indian AI companies raised $1.6 billion, almost double the $822 million raised during the same period last year. Yet, the",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-09T18:46:14.417Z",
+    "published": "Wed, 09 Dec 2026 11:35:02 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/japans-sumitomo-weighs-india-chip-plant-as-japanese-firms-line-up-behind-dholera-fab",
+    "title": "Japan's Sumitomo Weighs India Chip Plant as Japanese Firms Line up Behind Dholera Fab",
+    "description": "Ashwini Vaishnaw's Tokyo meetings covered equipment production, local sourcing and engineer training to support Tata Electronics' upcoming Dholera fab.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-09T18:46:14.417Z",
+    "published": "Wed, 09 Dec 2026 11:17:33 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/bhashini-signs-mou-with-lic-to-bring-indic-language-ai-to-insurance",
+    "title": "BHASHINI Partners With LIC to Bring Indic Language AI to Insurance",
+    "description": "The Digital India BHASHINI Division will explore speech and translation technologies across LIC's platforms to reduce language barriers in insurance.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-09T18:46:14.417Z",
+    "published": "Wed, 09 Dec 2026 10:19:35 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/tcs-selected-to-build-ai-powered-digital-platform-for-bis",
+    "title": "TCS Selected to Build BIS' AI-Powered Digital Portal",
+    "description": "The project will consolidate certification, hallmarking, and laboratory services onto a common system expected to serve nearly 7.5 lakh users.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-09T18:46:14.417Z",
+    "published": "Wed, 09 Dec 2026 10:01:52 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/microsoft-chief-raises-alarm-over-ai-agents-communicating-in-neuralese",
+    "title": "Microsoft Chief Raises Alarm Over AI Agents Communicating in 'Neuralese'",
+    "description": "Neuralese is a mathematical language that enables AI models to reason and exchange information using numerical representations rather than conventional text.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-09T18:46:14.417Z",
+    "published": "Wed, 09 Dec 2026 08:31:58 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/kimberly-clark-weighs-sale-of-india-gcc-with-genpact-among-potential-buyers",
+    "title": "Kimberly-Clark Weighs Sale of India GCC, With Genpact Among Potential Buyers",
+    "description": "The Bengaluru centre develops AI and supply chain platforms, while a separate Pune operation handles finance, automation and shared services.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-09T18:46:14.417Z",
+    "published": "Wed, 09 Dec 2026 08:13:33 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/anthropics-claude-discovers-new-dwarf-planet-in-public-telescope-data",
+    "title": "Claude Looks to the Stars and Finds a New Dwarf Planet",
+    "description": "The researcher gave the model a minimum target of finding a dwarf planet candidate with an absolute magnitude brighter than 4.5.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-09T18:46:14.417Z",
+    "published": "Wed, 09 Dec 2026 07:05:20 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/googles-nano-banana-3-brings-layer-based-editing-to-ai-images",
+    "title": "Google Pushes Into Canva’s Turf With Layer-Based AI Image Editing in Nano Banana 3",
+    "description": "Nano Banana 3 allows users to isolate objects in an image through a tap, doodle or text prompt and edit them without changing the rest of the composition.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-09T18:46:14.417Z",
+    "published": "Wed, 09 Dec 2026 05:51:24 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/meta-releases-muse-ember-11-with-30-lower-api-pricing",
+    "title": "Meta Releases Muse Ember 1.1 With 30% Lower API Pricing",
+    "description": "The company said it has reduced prices for new input and output tokens by 30%, while cached input reads are now 50% cheaper.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-09T18:46:14.417Z",
+    "published": "Wed, 09 Dec 2026 05:50:56 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/samsung-to-acquire-modexus-for-145-billion-in-ai-data-centre-cooling-push",
+    "title": "Samsung's Biggest Acquisition is a $14.5 Bn Bet on AI Data Centre Cooling",
+    "description": "Modexus, a leader in thermal management technology and commercial HVAC solutions, has 29 manufacturing facilities across 10 countries in North America, Europe",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-09T18:46:14.417Z",
+    "published": "Wed, 09 Dec 2026 05:35:52 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/anthropic-restricts-claude-from-developing-methods-to-break-cryptography",
+    "title": "After Identifying Cryptographic Weakness, Anthropic Tightens Guardrails Around Claude",
+    "description": "The move follows recent research by Anthropic and OpenAI that identified mathematical weaknesses in cryptographic systems, prompting both companies to",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-09T18:46:14.417Z",
+    "published": "Wed, 09 Dec 2026 05:15:29 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2340941/the-first-sonic-the-hedgehog-4-trailer-is-filled-with-time-travel-shenanigans/",
+    "title": "The first Sonic the Hedgehog 4 trailer is filled with time travel shenanigans",
+    "description": "Interestingly, there are barely any humans in the footage.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-09T18:46:16.673Z",
+    "published": "Wed, 09 Dec 2026 16:25:58 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2340845/spotify-lays-off-400-workers-as-it-reduces-its-headcount-by-5-percent/",
+    "title": "Spotify lays off 400 workers as it reduces its headcount by 5 percent",
+    "description": "The company said up to another 250 jobs are at risk.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-09T18:46:16.673Z",
+    "published": "Wed, 09 Dec 2026 15:43:38 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2340613/bee-eclipse-review-ai-note-taker-with-room-to-improve/",
+    "title": "Bee Eclipse review: A $100 AI note-taker with lots of room for improvement",
+    "description": "Setting aside privacy and social contract concerns, for the generated summaries and suggested actions to be useful, the transcriptions must first be good.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-09T18:46:16.673Z",
+    "published": "Wed, 09 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2340213/rivian-ai-autonomous-driving-live-blog-point-to-point-news/",
+    "title": "Rivian AI and Autonomy Day 2026: Live updates on the Uber D2 robotaxi, new interface and Point to Point",
+    "description": "Expect updates on the company&#39;s Point to Point system.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-09T18:46:16.673Z",
+    "published": "Wed, 09 Dec 2026 14:00:00 +0000"
   }
 ]
