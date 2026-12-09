@@ -123613,5 +123613,330 @@
     "category": "news",
     "discovered": "2026-12-08T19:42:33.774Z",
     "published": "Tue, 08 Dec 2026 13:15:00 +0000"
+  },
+  {
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-09T04:38:24.100Z",
+    "published": "Tue, 08 Dec 2026 18:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-09T04:41:05.717Z"
+  },
+  {
+    "url": "https://huggingface.co/blog/allenai/specter3",
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-09T04:38:26.114Z",
+    "published": "Tue, 08 Dec 2026 20:06:21 GMT",
+    "processed": true,
+    "processedAt": "2026-12-09T04:41:05.717Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+    "description": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-09T04:38:27.316Z",
+    "published": "Tue, 08 Dec 2026 23:06:51 +0000",
+    "processed": true,
+    "processedAt": "2026-12-09T04:41:05.717Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "description": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-09T04:38:27.316Z",
+    "published": "Tue, 08 Dec 2026 20:32:13 +0000",
+    "processed": true,
+    "processedAt": "2026-12-09T04:41:05.717Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "description": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-09T04:38:27.316Z",
+    "published": "Tue, 08 Dec 2026 19:45:07 +0000",
+    "processed": true,
+    "processedAt": "2026-12-09T04:41:05.717Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+    "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+    "description": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-09T04:38:27.316Z",
+    "published": "Tue, 08 Dec 2026 16:00:00 +0000"
+  },
+  {
+    "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+    "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+    "description": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+    "source": "Ars Technica AI",
+    "category": "news",
+    "discovered": "2026-12-09T04:38:27.913Z",
+    "published": "Tue, 08 Dec 2026 19:44:47 +0000"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/what-is-an-sdk",
+    "title": "What is an SDK? A practical guide to faster development",
+    "description": "Learn what an SDK is, how it works, and how it differs from an API. See SDK examples for voice AI in Python, JavaScript, and Swift. What is an SDK guide",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-09T04:38:30.582Z",
+    "published": "Tue, 08 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers",
+    "title": "Knowmad Institut brings audio to open science research",
+    "description": "Knowmad Institut uses ElevenLabs Text to Speech to turn open-access research papers into audio editions in English, Spanish, and German.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-09T04:38:30.582Z",
+    "published": "Tue, 08 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://twitter.com/KimChiSpicey/status/2130234169938891014",
+    "title": "Did Anthropic Stage a False Flag \"Chinese AI Cyberattack\"?",
+    "description": "Article URL: https://twitter.com/KimChiSpicey/status/2130234169938891014\nComments URL: https://news.ycombinator.com/item?id=50818332\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-09T04:38:39.981Z",
+    "published": "Wed, 09 Dec 2026 04:18:17 +0000"
+  },
+  {
+    "url": "https://kotaku.com/rain-world-dev-addresses-complaints-about-ai-use-in-official-merch-2001006227",
+    "title": "Rain World faces AI-art accusations over official merch",
+    "description": "Article URL: https://kotaku.com/rain-world-dev-addresses-complaints-about-ai-use-in-official-merch-2001006227\nComments URL: https://news.ycombinator.com/item?id=50818107\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-09T04:38:39.981Z",
+    "published": "Wed, 09 Dec 2026 03:38:02 +0000"
+  },
+  {
+    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "title": "Microsoft says 'humanity has lost control' of AI",
+    "description": "Article URL: https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety\nComments URL: https://news.ycombinator.com/item?id=50818043\nPoints: 10\n# Comments: 3",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-09T04:38:39.981Z",
+    "published": "Wed, 09 Dec 2026 03:26:09 +0000"
+  },
+  {
+    "url": "https://www.economist.com/the-world-in-brief/2026/12/04/c769699a-8f5e-4e67-bf87-2b90232302f9",
+    "title": "America's jobs market defies the AI doomsters",
+    "description": "Article URL: https://www.economist.com/the-world-in-brief/2026/12/04/c769699a-8f5e-4e67-bf87-2b90232302f9\nComments URL: https://news.ycombinator.com/item?id=50817969\nPoints: 2\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-09T04:38:39.981Z",
+    "published": "Wed, 09 Dec 2026 03:16:06 +0000"
+  },
+  {
+    "url": "https://www.economist.com/business/2026/12/08/can-a-rudderless-substack-thrive-in-the-ai-era",
+    "title": "Can a rudderless Substack thrive in the AI era?",
+    "description": "Article URL: https://www.economist.com/business/2026/12/08/can-a-rudderless-substack-thrive-in-the-ai-era\nComments URL: https://news.ycombinator.com/item?id=50817827\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-09T04:38:39.981Z",
+    "published": "Wed, 09 Dec 2026 02:54:48 +0000"
+  },
+  {
+    "url": "https://bronto.io/blog/why-it-took-four-months-of-telemetry-to-fix-my-claude-code-setup",
+    "title": "Why It Took Four Months of Telemetry to Fix My Claude Code Setup",
+    "description": "Article URL: https://bronto.io/blog/why-it-took-four-months-of-telemetry-to-fix-my-claude-code-setup\nComments URL: https://news.ycombinator.com/item?id=50817759\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-09T04:38:39.981Z",
+    "published": "Wed, 09 Dec 2026 02:43:44 +0000"
+  },
+  {
+    "url": "https://hermesagent.com",
+    "title": "Hermes AI Agent by Nous Research – Official Site",
+    "description": "Article URL: https://hermesagent.com\nComments URL: https://news.ycombinator.com/item?id=50817446\nPoints: 3\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-09T04:38:39.981Z",
+    "published": "Wed, 09 Dec 2026 02:02:19 +0000"
+  },
+  {
+    "url": "https://github.com/Mesh-LLM/mesh-llm",
+    "title": "Mesh-LLM – Decentralized LLM inference across heterogeneous devices",
+    "description": "Article URL: https://github.com/Mesh-LLM/mesh-llm\nComments URL: https://news.ycombinator.com/item?id=50817350\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-09T04:38:39.981Z",
+    "published": "Wed, 09 Dec 2026 01:49:39 +0000"
+  },
+  {
+    "url": "https://www.caltech.edu/about/news/generating-worlds-with-ai-that-obey-physical-laws",
+    "title": "Generating Worlds with AI That Obey Physical Laws",
+    "description": "Article URL: https://www.caltech.edu/about/news/generating-worlds-with-ai-that-obey-physical-laws\nComments URL: https://news.ycombinator.com/item?id=50817244\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-09T04:38:39.981Z",
+    "published": "Wed, 09 Dec 2026 01:35:12 +0000"
+  },
+  {
+    "url": "https://www.washingtonpost.com/technology/2026/12/08/government-should-consider-blocking-private-firms-getting-most-dangerous-ai-microsoft-says/",
+    "title": "Some AI may be too dangerous for private firms to possess, Microsoft says",
+    "description": "Article URL: https://www.washingtonpost.com/technology/2026/12/08/government-should-consider-blocking-private-firms-getting-most-dangerous-ai-microsoft-says/\nComments URL: https://news.ycombinator.com/item?id=50817195\nPoints: 1\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-09T04:38:39.981Z",
+    "published": "Wed, 09 Dec 2026 01:29:52 +0000"
+  },
+  {
+    "url": "https://www.reuters.com/commentary/reuters-open-interest/ai-meets-its-match-rising-cost-money-2026-12-08/",
+    "title": "AI meets its match. The rising cost of money",
+    "description": "Article URL: https://www.reuters.com/commentary/reuters-open-interest/ai-meets-its-match-rising-cost-money-2026-12-08/\nComments URL: https://news.ycombinator.com/item?id=50817021\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-09T04:38:39.981Z",
+    "published": "Wed, 09 Dec 2026 01:05:56 +0000"
+  },
+  {
+    "url": "https://github.com/lifan-builds/perks-reminder",
+    "title": "Show HN: Perks Reminder – Credit card perks memory for AI agents (MCP and CLI)",
+    "description": "Article URL: https://github.com/lifan-builds/perks-reminder\nComments URL: https://news.ycombinator.com/item?id=50817001\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-09T04:38:39.981Z",
+    "published": "Wed, 09 Dec 2026 01:03:31 +0000"
+  },
+  {
+    "url": "https://github.com/dev-aly3n/aipager",
+    "title": "Show HN: Aipager – Drive Claude Code from Telegram, with Team Roles",
+    "description": "Article URL: https://github.com/dev-aly3n/aipager\nComments URL: https://news.ycombinator.com/item?id=50816976\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-09T04:38:39.981Z",
+    "published": "Wed, 09 Dec 2026 00:59:29 +0000"
+  },
+  {
+    "url": "https://hyperkube.org/blog/the-amd-ryzen-halo-ai-128gb-doesn-t-suck",
+    "title": "The AMD Ryzen Halo AI 128GB Doesn't Suck",
+    "description": "Article URL: https://hyperkube.org/blog/the-amd-ryzen-halo-ai-128gb-doesn-t-suck\nComments URL: https://news.ycombinator.com/item?id=50816960\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-09T04:38:39.981Z",
+    "published": "Wed, 09 Dec 2026 00:56:48 +0000"
+  },
+  {
+    "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+    "title": "CIA is sharing secret economic intelligence with top AI companies officials say",
+    "description": "Article URL: https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/\nComments URL: https://news.ycombinator.com/item?id=50816886\nPoints: 20\n# Comments: 3",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-09T04:38:39.981Z",
+    "published": "Wed, 09 Dec 2026 00:45:55 +0000"
+  },
+  {
+    "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+    "title": "AI made me quit my developer career",
+    "description": "Article URL: https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/\nComments URL: https://news.ycombinator.com/item?id=50816789\nPoints: 72\n# Comments: 86",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-09T04:38:39.981Z",
+    "published": "Wed, 09 Dec 2026 00:33:18 +0000"
+  },
+  {
+    "url": "https://schatzberg.xyz/projects/learn-vault/",
+    "title": "LLM Assisted Learning Tool",
+    "description": "Article URL: https://schatzberg.xyz/projects/learn-vault/\nComments URL: https://news.ycombinator.com/item?id=50816735\nPoints: 2\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-09T04:38:39.981Z",
+    "published": "Wed, 09 Dec 2026 00:25:39 +0000"
+  },
+  {
+    "url": "https://www.courthousenews.com/ai-based-antitrust-suit-filed-against-nations-largest-health-insurers/",
+    "title": "AI-based antitrust suit filed against nation's largest health insurers",
+    "description": "Article URL: https://www.courthousenews.com/ai-based-antitrust-suit-filed-against-nations-largest-health-insurers/\nComments URL: https://news.ycombinator.com/item?id=50816633\nPoints: 4\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-09T04:38:39.981Z",
+    "published": "Wed, 09 Dec 2026 00:10:05 +0000"
+  },
+  {
+    "url": "https://crawlcheck.io/",
+    "title": "Show HN: CrawlCheck – free check of what AI crawlers get from your site",
+    "description": "Article URL: https://crawlcheck.io/\nComments URL: https://news.ycombinator.com/item?id=50816631\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-09T04:38:39.981Z",
+    "published": "Wed, 09 Dec 2026 00:09:58 +0000"
+  },
+  {
+    "url": "https://www.jereme.net/writings/harness-engineering-patterns",
+    "title": "Harness engineering patterns for building with AI coding tools",
+    "description": "Article URL: https://www.jereme.net/writings/harness-engineering-patterns\nComments URL: https://news.ycombinator.com/item?id=50816629\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-09T04:38:39.981Z",
+    "published": "Wed, 09 Dec 2026 00:09:23 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+    "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+    "description": "Anthropic now bars the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. It warns that its filters could also block number theory research. Meanwhile, Anthropic mathematician Levent Alpöge has announced more AI-assisted proofs,",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-09T04:38:46.418Z",
+    "published": "Tue, 08 Dec 2026 21:03:07 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/canva-launches-cora-ai-agent-to-create-editable-designs-across-visual-suite",
+    "title": "Canva Launches AI Agent Cora to Create Editable Designs Across Visual Suite",
+    "description": "Cora can handle entire creative projects, from interpreting an initial brief to producing editable designs that users can refine and collaborate on.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-09T04:38:56.513Z",
+    "published": "Wed, 09 Dec 2026 04:14:44 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2335613/improve-ipad-experience-doing-simple-things/",
+    "title": "Improve your iPad experience by doing these simple things",
+    "description": "If your iPad still feels like an oversized phone, a few simple setting changes can improve how it handles your work, notes and daily routine.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-09T04:38:58.642Z",
+    "published": "Wed, 09 Dec 2026 01:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2335604/which-android-smartwatch-equivalent-to-apple-watch-series-12/",
+    "title": "Which Android smart watch is the closest counterpart to the Apple Watch Series 12?",
+    "description": "The Pixel Watch 5 matches Apple's $399 watch on price, size and storage.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-09T04:38:58.642Z",
+    "published": "Tue, 08 Dec 2026 23:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
+    "title": "Anthropic bans using Claude to break widely used cryptography",
+    "description": "The new rules follow a joint statement urging the adoption of post-quantum cryptography.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-09T04:38:58.642Z",
+    "published": "Tue, 08 Dec 2026 22:55:09 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2340207/the-ghost-of-tsushima-animes-first-trailer-delivers-brief-brutality/",
+    "title": "The Ghost of Tsushima anime's first trailer delivers brief brutality",
+    "description": "The series is coming to Crunchyroll in 2028.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-09T04:38:58.642Z",
+    "published": "Tue, 08 Dec 2026 21:26:13 +0000"
   }
 ]
