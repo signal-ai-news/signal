@@ -124299,5 +124299,564 @@
     "category": "news",
     "discovered": "2026-12-09T18:46:16.673Z",
     "published": "Wed, 09 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-10T08:09:02.755Z",
+    "published": "Wed, 09 Dec 2026 18:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-10T08:11:40.824Z"
+  },
+  {
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "title": "How much water and electricity does AI use?",
+    "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-10T08:09:02.755Z",
+    "published": "Wed, 09 Dec 2026 09:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-10T08:11:40.824Z"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "description": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+    "source": "Google AI Blog",
+    "category": "llm",
+    "discovered": "2026-12-10T08:09:04.242Z",
+    "published": "Wed, 09 Dec 2026 22:30:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-10T08:11:40.824Z"
+  },
+  {
+    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-10T08:09:04.890Z",
+    "published": "Wed, 09 Dec 2026 19:14:53 GMT",
+    "processed": true,
+    "processedAt": "2026-12-10T08:11:40.824Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "description": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-10T08:09:05.961Z",
+    "published": "Thu, 10 Dec 2026 02:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-10T08:11:40.824Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+    "title": "Former product chief at X launches trust infrastructure startup called Foil",
+    "description": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-10T08:09:05.961Z",
+    "published": "Wed, 09 Dec 2026 22:26:39 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "description": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-10T08:09:05.961Z",
+    "published": "Wed, 09 Dec 2026 22:19:32 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "description": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-10T08:09:05.961Z",
+    "published": "Wed, 09 Dec 2026 21:17:22 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+    "title": "AI’s Jevons paradox may be losing steam",
+    "description": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-10T08:09:05.961Z",
+    "published": "Wed, 09 Dec 2026 20:04:30 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+    "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+    "description": "Anthropic is also releasing a curated page of public artifacts.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-10T08:09:05.961Z",
+    "published": "Wed, 09 Dec 2026 19:00:00 +0000"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/pocket-fm",
+    "title": "Pocket FM gives 300,000 writers tools to produce audio series with ElevenLabs",
+    "description": "Pocket FM produces audio 10x faster and has generated 50B+ characters with ElevenLabs across 4+ Indian languages.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-10T08:09:08.949Z",
+    "published": "Thu, 10 Dec 2026 11:30:23 GMT"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/urbancompany",
+    "title": "Urban Company scales partner support by 6x with voice agents",
+    "description": "86% of CX queries 55% of partner experience queries are now resolved with AI agents powered by ElevenLabs",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-10T08:09:08.949Z",
+    "published": "Thu, 10 Dec 2026 11:30:00 GMT"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/enterprise-conversational-ai-buyers-guide",
+    "title": "Enterprise conversational AI buyer's guide for voice agents",
+    "description": "Use this enterprise conversational AI buyer's guide to compare voice agent platforms on accuracy, pricing, integrations, security, scale, and contracts.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-10T08:09:08.949Z",
+    "published": "Wed, 09 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/cars24",
+    "title": "Cars24 uses ElevenAgents to power India’s largest voice-driven car retail operation",
+    "description": "How Cars24 uses ElevenAgents to increase conversions, reduce operational gaps, and standardize quality across 300+ hubs.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-10T08:09:08.949Z",
+    "published": "Wed, 09 Dec 2026 11:30:00 GMT"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/facile-it-agents",
+    "title": "Facile.it now checks 100% of back-office cases with ElevenAgents, up from about 10%",
+    "description": "Facile.it uses ElevenAgents to check every back-office case, up from about 10%, and connect insurance callers to support right away.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-10T08:09:08.949Z",
+    "published": "Tue, 08 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://www.disruptingjapan.com/the-real-luddites-would-have-loved-ai/",
+    "title": "The Luddites would have loved AI",
+    "description": "Article URL: https://www.disruptingjapan.com/the-real-luddites-would-have-loved-ai/\nComments URL: https://news.ycombinator.com/item?id=50835060\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-10T08:09:12.843Z",
+    "published": "Thu, 10 Dec 2026 07:59:07 +0000"
+  },
+  {
+    "url": "https://github.com/sx4im/replaylens",
+    "title": "Show HN: ReplayLens – Local DevTools for Inspecting Claude Code Jsonl Sessions",
+    "description": "Article URL: https://github.com/sx4im/replaylens\nComments URL: https://news.ycombinator.com/item?id=50834955\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-10T08:09:12.843Z",
+    "published": "Thu, 10 Dec 2026 07:46:47 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50834907",
+    "title": "Ask HN: Nowadays how do you validate ideas in all the AI jargon",
+    "description": "Comments URL: https://news.ycombinator.com/item?id=50834907\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-10T08:09:12.843Z",
+    "published": "Thu, 10 Dec 2026 07:40:25 +0000"
+  },
+  {
+    "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+    "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
+    "description": "Article URL: https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353\nComments URL: https://news.ycombinator.com/item?id=50834847\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-10T08:09:12.843Z",
+    "published": "Thu, 10 Dec 2026 07:34:07 +0000"
+  },
+  {
+    "url": "https://github.com/franzenzenhofer/fardesk-open-source",
+    "title": "Show HN: Fardesk – WhatsApp for your local Claude Code tabs",
+    "description": "Article URL: https://github.com/franzenzenhofer/fardesk-open-source\nComments URL: https://news.ycombinator.com/item?id=50834793\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-10T08:09:12.843Z",
+    "published": "Thu, 10 Dec 2026 07:26:45 +0000"
+  },
+  {
+    "url": "https://www.doppelai.co",
+    "title": "Show HN: Doppel AI – Personal Branding as a Software",
+    "description": "Hi HN Fam!With Christmas just a few days away and New Year's right around the corner, we decided that this would be the perfect time to introduce the world to Doppel AI, especially because a lot of us are going to commit to the New Year's Resolution of building our own personal brands but never get",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-10T08:09:12.843Z",
+    "published": "Thu, 10 Dec 2026 07:24:16 +0000"
+  },
+  {
+    "url": "https://github.com/pahal-desai/BrowserEngineExperiment",
+    "title": "Show HN: Experimenting with agentic AI to create a new browser engine",
+    "description": "Hi. I'm trying to experiment with agentic ai for it to create a completely new browser engine.Of course I won't expect blink, gecho or webkit level of speed.The agent is given a single prompt and every single decision will be made by the agent.It selected rust as the language to create it.Let me kn",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-10T08:09:12.843Z",
+    "published": "Thu, 10 Dec 2026 07:15:00 +0000"
+  },
+  {
+    "url": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e",
+    "title": "EU to ensure nobody gets fired by an AI agent",
+    "description": "Article URL: https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e\nComments URL: https://news.ycombinator.com/item?id=50834531\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-10T08:09:12.843Z",
+    "published": "Thu, 10 Dec 2026 06:51:57 +0000"
+  },
+  {
+    "url": "https://github.com/zf0x00/one-memory",
+    "title": "OneMemory One shared, local persistent memory across every AI coding harness",
+    "description": "Article URL: https://github.com/zf0x00/one-memory\nComments URL: https://news.ycombinator.com/item?id=50834505\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-10T08:09:12.843Z",
+    "published": "Thu, 10 Dec 2026 06:47:49 +0000"
+  },
+  {
+    "url": "https://www.raceai.tech/",
+    "title": "Race AI Labs – An end-to-end AI platform for scientific research",
+    "description": "Article URL: https://www.raceai.tech/\nComments URL: https://news.ycombinator.com/item?id=50834347\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-10T08:09:12.843Z",
+    "published": "Thu, 10 Dec 2026 06:28:38 +0000"
+  },
+  {
+    "url": "https://tornikeo.com/the-weird-things-ai-agents-did-on-my-website/",
+    "title": "The weird things AI agents did on my website",
+    "description": "Article URL: https://tornikeo.com/the-weird-things-ai-agents-did-on-my-website/\nComments URL: https://news.ycombinator.com/item?id=50834254\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-10T08:09:12.843Z",
+    "published": "Thu, 10 Dec 2026 06:17:01 +0000"
+  },
+  {
+    "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary",
+    "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+    "description": "Article URL: https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary\nComments URL: https://news.ycombinator.com/item?id=50834244\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-10T08:09:12.843Z",
+    "published": "Thu, 10 Dec 2026 06:16:17 +0000"
+  },
+  {
+    "url": "https://yehudacohen.substack.com/p/on-trying-to-outrun-ai",
+    "title": "On trying to Outrun AI...",
+    "description": "Article URL: https://yehudacohen.substack.com/p/on-trying-to-outrun-ai\nComments URL: https://news.ycombinator.com/item?id=50834179\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-10T08:09:12.843Z",
+    "published": "Thu, 10 Dec 2026 06:07:23 +0000"
+  },
+  {
+    "url": "https://unbiasedheadlines.com/article/dragos-identifies-turntag-simple-and-likely-ai-assisted-malware-used-on-300",
+    "title": "Dragos identifies Turntag, likely AI-assisted malware, in water utility attacks",
+    "description": "Article URL: https://unbiasedheadlines.com/article/dragos-identifies-turntag-simple-and-likely-ai-assisted-malware-used-on-300\nComments URL: https://news.ycombinator.com/item?id=50834099\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-10T08:09:12.843Z",
+    "published": "Thu, 10 Dec 2026 05:56:11 +0000"
+  },
+  {
+    "url": "https://twitter.com/esrtweet/status/2130063069682290955",
+    "title": "Why Nvidia's Business Interests Align with Open-Source AI (Eric S. Raymond)",
+    "description": "Article URL: https://twitter.com/esrtweet/status/2130063069682290955\nComments URL: https://news.ycombinator.com/item?id=50834079\nPoints: 11\n# Comments: 3",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-10T08:09:12.843Z",
+    "published": "Thu, 10 Dec 2026 05:53:06 +0000"
+  },
+  {
+    "url": "https://www.oreilly.com/radar/reclaiming-our-freedom-in-the-ai-era/",
+    "title": "Reclaiming our freedom in the AI era",
+    "description": "Article URL: https://www.oreilly.com/radar/reclaiming-our-freedom-in-the-ai-era/\nComments URL: https://news.ycombinator.com/item?id=50834028\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-10T08:09:12.843Z",
+    "published": "Thu, 10 Dec 2026 05:45:24 +0000"
+  },
+  {
+    "url": "https://embarko.ai",
+    "title": "Show HN: Embarko – The shared home for work created with AI",
+    "description": "Article URL: https://embarko.ai\nComments URL: https://news.ycombinator.com/item?id=50833977\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-10T08:09:12.843Z",
+    "published": "Thu, 10 Dec 2026 05:39:17 +0000"
+  },
+  {
+    "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+    "title": "Bringing the Gemini agent to businesses everywhere",
+    "description": "Article URL: https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/\nComments URL: https://news.ycombinator.com/item?id=50833959\nPoints: 2\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-10T08:09:12.843Z",
+    "published": "Thu, 10 Dec 2026 05:36:12 +0000"
+  },
+  {
+    "url": "https://twitter.com/SenatorSlotkin/status/2130822849485046153",
+    "title": "Senate Democratic Caucus Voted to Create a Joint Select Committee on AI",
+    "description": "Article URL: https://twitter.com/SenatorSlotkin/status/2130822849485046153\nComments URL: https://news.ycombinator.com/item?id=50833682\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-10T08:09:12.843Z",
+    "published": "Thu, 10 Dec 2026 04:54:55 +0000"
+  },
+  {
+    "url": "https://www.reddit.com/r/LocalLLaMA/s/puCGHqSQYN",
+    "title": "Bipartisan duo wants to trace local AI model use",
+    "description": "Article URL: https://www.reddit.com/r/LocalLLaMA/s/puCGHqSQYN\nComments URL: https://news.ycombinator.com/item?id=50833668\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-10T08:09:12.843Z",
+    "published": "Thu, 10 Dec 2026 04:52:54 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+    "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+    "description": "OpenAI’s textGrain detects its watermark in about 90 percent of unedited, watermarked GPT-5.4 samples. Randomly deleting 20 percent of the words drops detection to 47 percent. Replacing about 6 percent with synonyms drops it to 80 percent. Those rates are probably too low for routine use, a",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-10T08:09:19.482Z",
+    "published": "Wed, 09 Dec 2026 20:27:00 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+    "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+    "description": "The CIA is sharing top-secret intelligence on China’s AI research with leading US companies like OpenAI, Anthropic, and Google, according to The Washington Post. A new unit was created specifically for the effort. The shift breaks with a longstanding rule against sharing espionage findings",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-10T08:09:19.482Z",
+    "published": "Wed, 09 Dec 2026 19:14:55 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+    "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+    "description": "OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics. With more time to reason, its average score on previously unseen tasks doubled from 0.26 to 0.52. OpenAI sees the approach as a way to unlo",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-10T08:09:19.482Z",
+    "published": "Wed, 09 Dec 2026 18:51:07 +0000"
+  },
+  {
+    "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+    "title": "GitHub availability report: November 2026",
+    "description": "In November, we experienced five incidents that resulted in degraded performance across GitHub services.\nThe post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
+    "source": "GitHub Copilot Blog",
+    "category": "code",
+    "discovered": "2026-12-10T08:09:24.566Z",
+    "published": "Thu, 10 Dec 2026 01:36:41 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+    "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+    "description": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-10T08:09:25.810Z",
+    "published": "Thu, 10 Dec 2026 08:00:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+    "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+    "description": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-10T08:09:25.810Z",
+    "published": "Wed, 09 Dec 2026 22:45:59 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+    "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+    "description": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-10T08:09:25.810Z",
+    "published": "Wed, 09 Dec 2026 21:00:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+    "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+    "description": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-10T08:09:25.810Z",
+    "published": "Wed, 09 Dec 2026 19:45:00 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+    "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
+    "description": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs. On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled to 53.8K tokens/s.\nThe post MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed appeared first on MarkTech",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-10T08:09:27.645Z",
+    "published": "Thu, 10 Dec 2026 04:21:02 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
+    "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
+    "description": "Cohere Transcribe 2.0 is a 2B open-weight speech recognition model with word timestamps, 14 languages and an Apache 2.0 license. A 450M Nano variant targets consumer devices and runs 8,120x real time on 1 H100.\nThe post Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model appeared",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-10T08:09:27.645Z",
+    "published": "Wed, 09 Dec 2026 23:43:06 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/spotify-to-lay-off-400-employees-as-generative-ai-increases-piracy",
+    "title": "Spotify Cuts 400 Jobs as AI Fuels a New Wave of Music Piracy",
+    "description": "The audio streaming giant has cautioned that 250 more roles may be cut in the coming year to accommodate leadership restructuring.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-10T08:09:30.295Z",
+    "published": "Thu, 10 Dec 2026 08:04:14 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/chariot-open-sources-indic-shift-to-reduce-token-use-across-22-indian-languages",
+    "title": "Chariot Open-Sources Indic Shift to Reduce Token Use Across 22 Indian Languages",
+    "description": "Chariot, empanelled under the IndiaAI Mission, has open-sourced the tokenizer to make AI models more efficient when processing Indian languages.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-10T08:09:30.295Z",
+    "published": "Thu, 10 Dec 2026 07:45:51 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/coforge-may-see-headcount-decline-in-q3-despite-revenue-growth",
+    "title": "Coforge May See Headcount Decline in Q3 Despite Revenue Growth",
+    "description": "Coforge also disclosed a $70,000 annual revenue-per-employee figure and outlined new AI pricing models alongside its FY28 margin target.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-10T08:09:30.295Z",
+    "published": "Thu, 10 Dec 2026 07:37:02 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/tech-mahindra-partners-with-robotics-startup-cynlr-for-manufacturing",
+    "title": "Tech Mahindra Partners With Robotics Startup CynLr for Manufacturing",
+    "description": "The partnership will target automotive, semiconductor and aerospace manufacturing, with a focus on product assembly and equipment maintenance.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-10T08:09:30.295Z",
+    "published": "Thu, 10 Dec 2026 07:30:35 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/gcc/gcc-watchlist-2027",
+    "title": "Twenty Companies Set to Open Their First India GCC in 2027",
+    "description": "AIM Research's 2027 watchlist: 20 global companies, including Jefferies, Woolworths, Hershey, TD and Circle, expected to open their first India GCC.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-10T08:09:30.295Z",
+    "published": "Thu, 10 Dec 2026 07:17:35 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/princeton-sierra-and-deepmind-alumni-raise-9m-as-curium-exits-stealth",
+    "title": "Princeton, Sierra and DeepMind Alumni Raise $9M as Curium Exits Stealth",
+    "description": "A 2023 Princeton research paper co-authored by the founders suggests that optimised content could improve a source’s visibility in AI-generated answers by up to",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-10T08:09:30.295Z",
+    "published": "Thu, 10 Dec 2026 06:35:42 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/nscale-scales-back-work-at-45-billion-anthropic-linked-data-centre-project",
+    "title": "Nscale Scales Back Work at $45 Billion Anthropic-Linked Data Centre Project",
+    "description": "The West Virginia campus is central to the $45 billion deal Nscale signed with Anthropic in August to supply AI computing capacity.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-10T08:09:30.295Z",
+    "published": "Thu, 10 Dec 2026 06:26:33 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/google-brings-openai-and-anthropics-models-to-gemini-agent",
+    "title": "Google Brings OpenAI and Anthropic’s Models to Gemini Agent",
+    "description": "The rollout also introduces minis, which can handle individual and team responsibilities and operate as extensions of an employee’s Gemini agent.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-10T08:09:30.295Z",
+    "published": "Thu, 10 Dec 2026 06:02:30 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/openai-reveals-how-much-electricity-and-water-chatgpt-uses",
+    "title": "OpenAI Reveals How Much Electricity and Water ChatGPT Uses",
+    "description": "The company has reported a 27% drop in average energy consumption and a 49% reduction in on-site water use between March and July.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-10T08:09:30.295Z",
+    "published": "Thu, 10 Dec 2026 05:54:44 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/google-to-deploy-its-first-commercial-quantum-computer-at-mit",
+    "title": "Google to Deploy its First Commercial Quantum Computer at MIT",
+    "description": "Google Quantum AI will build, deploy, operate and maintain the computer, with installation scheduled to begin in the next year.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-10T08:09:30.295Z",
+    "published": "Thu, 10 Dec 2026 04:10:21 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/",
+    "title": "Missouri senator proposes a one-year moratorium on AI data center construction",
+    "description": "It's the first Republican-led federal proposal to limit new data center builds.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-10T08:09:32.457Z",
+    "published": "Wed, 09 Dec 2026 23:21:50 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
+    "title": "Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp",
+    "description": "The CMA might force the company to let rival AI agents run on the app at least until the investigation wraps up.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-10T08:09:32.457Z",
+    "published": "Wed, 09 Dec 2026 21:08:46 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/",
+    "title": "ChatGPT promised Tumbler Ridge shooter notoriety for mass killing in a disturbing novella",
+    "description": "In one exchange, the chatbot generated a story chronicling the aftermath of a mall shooting.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-10T08:09:32.457Z",
+    "published": "Wed, 09 Dec 2026 20:51:33 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2341416/polymarket-is-mounting-a-first-amendment-defense-against-a-ban-in-utah/",
+    "title": "Polymarket is mounting a First Amendment defense against a ban in Utah",
+    "description": "The prediction market platform argues it is actually a publisher.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-10T08:09:32.457Z",
+    "published": "Wed, 09 Dec 2026 20:25:59 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2341365/we-finally-have-a-trailer-for-spaceballs-2-and-its-got-plenty-of-rick-moranis/",
+    "title": "We finally have a trailer for Spaceballs 2 and it's got plenty of Rick Moranis",
+    "description": "The film is inexplicably not titled The Search for More Money.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-10T08:09:32.457Z",
+    "published": "Wed, 09 Dec 2026 19:54:02 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/",
+    "title": "Americans have majorly soured on AI this year, Pew poll finds",
+    "description": "People are especially wary of its impact on the news and on human relationships.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-10T08:09:32.457Z",
+    "published": "Wed, 09 Dec 2026 19:07:34 +0000"
   }
 ]
