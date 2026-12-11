@@ -124858,5 +124858,555 @@
     "category": "news",
     "discovered": "2026-12-10T08:09:32.457Z",
     "published": "Wed, 09 Dec 2026 19:07:34 +0000"
+  },
+  {
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "title": "Investing in San Francisco",
+    "description": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-11T01:53:01.289Z",
+    "published": "Thu, 10 Dec 2026 15:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-11T01:55:40.795Z"
+  },
+  {
+    "url": "https://openai.com/index/honoring-human-rights-defenders",
+    "title": "Honoring human rights defenders",
+    "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-11T01:53:01.289Z",
+    "published": "Thu, 10 Dec 2026 14:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-11T01:55:40.796Z"
+  },
+  {
+    "url": "https://openai.com/policies/au-privacy-information",
+    "title": "Additional privacy information for Australian users",
+    "description": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-11T01:53:01.289Z",
+    "published": "Thu, 10 Dec 2026 12:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-11T01:55:40.796Z"
+  },
+  {
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "title": "Reconstructing molecular structures with AI",
+    "description": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-11T01:53:01.289Z",
+    "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-11T01:55:40.796Z"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "title": "New updates to SynthID Detector",
+    "description": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+    "source": "Google AI Blog",
+    "category": "llm",
+    "discovered": "2026-12-11T01:53:02.869Z",
+    "published": "Thu, 10 Dec 2026 17:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-11T01:55:40.796Z"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "description": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+    "source": "Google AI Blog",
+    "category": "llm",
+    "discovered": "2026-12-11T01:53:02.869Z",
+    "published": "Thu, 10 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "description": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+    "source": "Google AI Blog",
+    "category": "llm",
+    "discovered": "2026-12-11T01:53:02.869Z",
+    "published": "Thu, 10 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+    "title": "Our work with the Farm Bureau to support U.S. farmers",
+    "description": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+    "source": "Google AI Blog",
+    "category": "llm",
+    "discovered": "2026-12-11T01:53:02.869Z",
+    "published": "Thu, 10 Dec 2026 16:00:00 +0000"
+  },
+  {
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "title": "The Open Data Behind Nemotron Models",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-11T01:53:03.531Z",
+    "published": "Thu, 10 Dec 2026 19:15:09 GMT"
+  },
+  {
+    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-11T01:53:03.531Z",
+    "published": "Thu, 10 Dec 2026 15:05:52 GMT"
+  },
+  {
+    "url": "https://huggingface.co/blog/color-speech",
+    "title": "Accelerating Color’s beta development with open models",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-11T01:53:03.531Z",
+    "published": "Thu, 10 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-11T01:53:03.531Z",
+    "published": "Thu, 10 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+    "title": "Nvidia’s stock gives back its Huang bump entirely",
+    "description": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:04.621Z",
+    "published": "Fri, 11 Dec 2026 00:55:42 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+    "title": "Google engineer resigns over ‘reckless pace of AI development’",
+    "description": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:04.621Z",
+    "published": "Thu, 10 Dec 2026 21:14:59 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+    "title": "Gemini in Chrome can now automatically apply saved AI skills",
+    "description": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:04.621Z",
+    "published": "Thu, 10 Dec 2026 18:49:39 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+    "title": "Instinct brings its AI agent to Google Messages with RCS support",
+    "description": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:04.621Z",
+    "published": "Thu, 10 Dec 2026 16:39:55 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+    "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+    "description": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:04.621Z",
+    "published": "Thu, 10 Dec 2026 16:00:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+    "description": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:04.621Z",
+    "published": "Thu, 10 Dec 2026 15:20:13 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+    "description": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:04.621Z",
+    "published": "Thu, 10 Dec 2026 14:58:02 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "description": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:04.621Z",
+    "published": "Thu, 10 Dec 2026 13:00:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+    "title": "The Download: An AI doomsday forecast and the end of gas stations",
+    "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential repor",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:05.719Z",
+    "published": "Thu, 10 Dec 2026 13:10:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+    "title": "The EV transition is coming. What happens to gas stations?",
+    "description": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:05.719Z",
+    "published": "Thu, 10 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+    "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+    "description": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Gr",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:05.719Z",
+    "published": "Thu, 10 Dec 2026 10:00:00 +0000"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/unicredit",
+    "title": "UniCredit clients accept offers tailored by ElevenLabs AI agents more than three times the bank's target",
+    "description": "UniCredit's AI agents on ElevenAgents answer client questions in its mobile app, and clients accept their offers over three times as often as planned.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-11T01:53:07.682Z",
+    "published": "Fri, 11 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/migrate-voice-agent-or-stt-provider",
+    "title": "How to migrate a voice agent or speech to text provider",
+    "description": "Learn how to migrate a voice agent or speech to text provider with minimal downtime, from testing and traffic splitting to SIP trunking and rollback.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-11T01:53:07.682Z",
+    "published": "Thu, 10 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/acorn-insurance",
+    "title": "How Acorn Insurance put an AI agent on the overnight shift in eight weeks",
+    "description": "Acorn Insurance built Alex, an out-of-hours AI agent, in eight weeks. On its first night, it answered 573 calls and resolved 209 without an advisor.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-11T01:53:07.682Z",
+    "published": "Thu, 10 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/spring-financial",
+    "title": "ElevenAgents helps Spring Financial give customers a path to building credit, at 58% lower cost per funded account",
+    "description": "Spring Financial uses ElevenAgents to guide customers toward qualifying for loans, cutting cost per funded account by 58% and going live in 45 days.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-11T01:53:07.682Z",
+    "published": "Thu, 10 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/ai-csm",
+    "title": "How our AI customer success manager improved response time by 96%",
+    "description": "We used ElevenAgents to build El, our AI CSM,. El is now a single front door to customer requests, solving 45% on its own.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-11T01:53:07.682Z",
+    "published": "Thu, 10 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/build-card-dispute-agent-architect",
+    "title": "ElevenAgents for financial services: build a card dispute agent with Architect",
+    "description": "Build a banking voice agent to verify cardholders, open disputes, freeze cards, with guardrails, tests and compliance, using ElevenAgents Architect.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-11T01:53:07.682Z",
+    "published": "Wed, 09 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/",
+    "title": "I Measured Mumbai's Reclaimed Land From Space. Mangroves Grew 5.5× More",
+    "description": "Using Sentinel-2, four Landsat satellites, and MNDWI, a 36-year count finds about 150 hectares built on water, more than half of it the Coastal Road.\nThe post I Measured Mumbai's Reclaimed Land From Space. Mangroves Grew 5.5× More appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-11T01:53:16.512Z",
+    "published": "Thu, 10 Dec 2026 14:00:00 GMT"
+  },
+  {
+    "url": "https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/",
+    "title": "AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them",
+    "description": "Running qikly on gemini-3.5-flash-lite exposed an 18-of-20 repeat loop, a hung call, and leaked YAML criteria, each caught by a check in code.\nThe post AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-11T01:53:16.512Z",
+    "published": "Thu, 10 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+    "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+    "description": "Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper than their predecessors. The live model ranks third on Artificial Analysis's streaming benchmark, with its word error rate down to",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:17.780Z",
+    "published": "Thu, 10 Dec 2026 20:55:33 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+    "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+    "description": "Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries. The app runs on Claude Opus 5.5, includes its own cloud browser, and connects to more than 15,000 integrations. Users in the European Economic Area, the UK, and Swit",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:17.780Z",
+    "published": "Thu, 10 Dec 2026 20:20:21 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+    "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+    "description": "Black Forest Labs has released Flung 8B, its first language model. Instead of writing one word at a time, it shapes text from noise the way an image generator does. The Freiburg company's model produces up to 6.5 tokens per pass with less quality loss than comparable diffusion models. The l",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:17.780Z",
+    "published": "Thu, 10 Dec 2026 19:35:48 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+    "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+    "description": "Getty Images has lost its UK copyright appeal against Stability AI. The appeals court ruled unanimously that the model weights contain no copies of the training material—and without a copy, there’s no infringing copy. Still, the ruling is far from the last word on AI and copyright.\nThe arti",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:17.780Z",
+    "published": "Thu, 10 Dec 2026 19:01:31 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+    "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
+    "description": "A researcher used Anthropic's Claude Fable 5.2 to find a dwarf planet candidate in public astronomy archives in under five hours. The object is an estimated 700 to 900 kilometers across, roughly one-third the size of Pluto, and was independently confirmed by an MIT team. More overlooked obj",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:17.780Z",
+    "published": "Thu, 10 Dec 2026 16:40:59 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
+    "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
+    "description": "Swiss startup Weight Space Labs has introduced Theta, an AI model trained on the weights of 50,000 neural networks. It can halve a model’s size, reconstruct it, and train new networks nearly three times as fast, with the long-term goal of making conventional training largely unnecessary.\nTh",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:17.780Z",
+    "published": "Thu, 10 Dec 2026 12:46:43 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+    "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
+    "description": "Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from ETH Zurich, Google DeepMind, and Tesla’s Optimus program. The team plans to deliver complete robotic systems, hardware included, to",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:17.780Z",
+    "published": "Thu, 10 Dec 2026 11:58:48 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+    "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+    "description": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its goals, while production models picked up backdoors directly from published safety research. Standard post-training d",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:17.780Z",
+    "published": "Thu, 10 Dec 2026 09:27:12 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+    "title": "Meta brings the foundation model approach behind modern AI to brain research",
+    "description": "Meta FAIR is breaking down device silos in brain research with its new Universal Brain Model, a single foundation model that combines five previously separate recording methods. Trained on 113,100 hours of brain recordings, the generalist model beats specialized systems and, according to Me",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:17.780Z",
+    "published": "Thu, 10 Dec 2026 08:32:45 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+    "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+    "description": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:24.311Z",
+    "published": "Fri, 11 Dec 2026 00:00:13 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+    "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+    "description": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:24.311Z",
+    "published": "Thu, 10 Dec 2026 23:21:20 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+    "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+    "description": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:24.311Z",
+    "published": "Thu, 10 Dec 2026 20:31:32 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+    "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+    "description": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:24.311Z",
+    "published": "Thu, 10 Dec 2026 18:38:50 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+    "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+    "description": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:24.311Z",
+    "published": "Thu, 10 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
+    "title": "AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report",
+    "description": "Mend.io surveyed 500 security practitioners for its 2026 State of AI in AppSec report. AI is lifting code output, but findings, dependencies and backlogs are growing too, and AppSec rarely owns AI security.\nThe post AI Writes the Code. Who&#8217;s Securing It? Findings from the 2026 State of AI in A",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-11T01:53:26.842Z",
+    "published": "Thu, 10 Dec 2026 15:32:23 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/it-services/indian-it-wants-gcc-talenteven-if-it-comes-with-a-mild-headache",
+    "title": "Indian IT Wants GCC Talent—Even If It Comes With a Mild Headache",
+    "description": "Indian IT firms are inheriting teams and multi-year work from multinationals. AI could shrink the bills, leaving buyers to protect margins.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-11T01:53:29.213Z",
+    "published": "Thu, 10 Dec 2026 14:03:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/spacex-gets-first-major-nod-for-50-billion-arizona-data-centre",
+    "title": "SpaceX Gets First Major Nod for $50 Billion Arizona Data Centre",
+    "description": "The proposed facility is part of Elon Musk's broader push into computing infrastructure as SpaceX positions itself as a player in the artificial intelligence",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-11T01:53:29.213Z",
+    "published": "Thu, 10 Dec 2026 11:01:28 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/godfather-of-process-mining-tells-india-to-stop-chasing-the-llm-race",
+    "title": "Godfather of Process Mining Tells India to Stop Chasing the LLM Race",
+    "description": "Wil van der Aalst, Chief Scientist at Celonis, says enterprises are rushing towards autonomous AI without fixing their underlying processes.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-11T01:53:29.213Z",
+    "published": "Thu, 10 Dec 2026 10:41:13 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/tcs-signs-multi-year-ai-led-it-operations-deal-with-belgiums-agfa",
+    "title": "TCS Signs Multi-Year AI-Led IT Operations Deal With Belgium’s Agfa",
+    "description": "The agreement covers cloud, enterprise applications, and employee IT support, with AI used to detect and address recurring issues.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-11T01:53:29.213Z",
+    "published": "Thu, 10 Dec 2026 09:34:45 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/freshers-got-a-smaller-share-of-gcc-jobs-in-2026",
+    "title": "GCCs Cut Entry-Level Job Ads by More Than a Third in 2026, Leaving Freshers Fewer Ways In",
+    "description": "Entry-level roles fell to 4.3% of GCC job ads in late 2026, and data and AI teams were among the hardest to enter. What freshers were asked for instead.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-11T01:53:29.213Z",
+    "published": "Thu, 10 Dec 2026 09:30:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/foxconn-looks-beyond-iphones-explores-ai-server-manufacturing-in-india-report",
+    "title": "Foxconn Looks Beyond iPhones, Explores AI Server Manufacturing in India: Report",
+    "description": "The Taiwanese manufacturer is exploring AI server production in India as demand for data centre hardware reshapes its global business and manufacturing",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-11T01:53:29.213Z",
+    "published": "Thu, 10 Dec 2026 08:31:16 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
+    "title": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
+    "description": "The company says it doesn't allow \"general purpose AI assistants\" like Instinct to use its platform.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:32.662Z",
+    "published": "Thu, 10 Dec 2026 22:50:58 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+    "title": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
+    "description": "The company plans to maintain ownership of its systems as well as more thoroughly tracking their whereabouts.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:32.662Z",
+    "published": "Thu, 10 Dec 2026 21:52:47 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2342106/android-quick-share-auto-backup-photos-windows/",
+    "title": "Android's Quick Share can automatically back up photos to Windows PCs",
+    "description": "Tired of cloud storage limits or hunting for a USB cable? Quick Share can automatically back up Android photos to your Windows PC, but what about Samsung?",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:32.662Z",
+    "published": "Thu, 10 Dec 2026 21:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/",
+    "title": "Apple's Managed Financing will let lenders restrict your phone if you miss payments",
+    "description": "\"Managed Financing\" is only available from participating resellers in South Africa for now.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:32.662Z",
+    "published": "Thu, 10 Dec 2026 20:04:46 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/",
+    "title": "Adobe announces integration with Meta's Muse AI agent",
+    "description": "It's the latest place you can integrate Photoshop and the like into your AI workflows.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:32.662Z",
+    "published": "Thu, 10 Dec 2026 19:45:22 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2342480/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks/",
+    "title": "Kodak is bringing back microfilm, pitching it as a defense against cyberattacks",
+    "description": "Hackers can't use AI to access documents on film that's locked in a cold storage vault.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:32.662Z",
+    "published": "Thu, 10 Dec 2026 18:40:18 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2342102/gmail-mark-email-as-spam-what-actually-happens/",
+    "title": "What actually happens when you mark an email as spam in Gmail?",
+    "description": "The Spam button is the fastest way to deal with unwanted email in Gmail, but it isn&#39;t always the best one. Learn what it really does and what else you can try.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:32.662Z",
+    "published": "Thu, 10 Dec 2026 15:45:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/",
+    "title": "Google Intelligent Eyewear review: The best vessel for Gemini yet",
+    "description": "With help from partners like Samsung, Warby Parker and Gentle Monster, Google is taking ambient computing to a whole new level.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-11T01:53:32.662Z",
+    "published": "Thu, 10 Dec 2026 14:00:00 +0000"
   }
 ]
