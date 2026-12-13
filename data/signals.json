@@ -125806,5 +125806,312 @@
     "category": "news",
     "discovered": "2026-12-12T09:19:16.998Z",
     "published": "Fri, 11 Dec 2026 18:25:15 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "description": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-13T01:26:25.262Z",
+    "published": "Sat, 12 Dec 2026 18:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-13T01:28:57.568Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "description": "OpenAI reportedly missed most of its revenue targets in November.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-13T01:26:25.262Z",
+    "published": "Sat, 12 Dec 2026 17:27:55 +0000",
+    "processed": true,
+    "processedAt": "2026-12-13T01:28:57.568Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=-JlxuQ7tPgQ",
+    "title": "Tom Scott knew exactly what AI brainrot would feel like, eight years ago! (2018)",
+    "description": "Article URL: https://www.youtube.com/watch?v=-JlxuQ7tPgQ\nComments URL: https://news.ycombinator.com/item?id=50871831\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-13T01:26:30.543Z",
+    "published": "Sun, 13 Dec 2026 01:19:53 +0000",
+    "processed": true,
+    "processedAt": "2026-12-13T01:28:57.568Z"
+  },
+  {
+    "url": "https://www.bloomberg.com/news/articles/2026-12-11/how-ai-labs-are-amassing-power-once-held-by-governments",
+    "title": "AI Labs Are Amassing Power Once Wielded by Governments and Churches",
+    "description": "Article URL: https://www.bloomberg.com/news/articles/2026-12-11/how-ai-labs-are-amassing-power-once-held-by-governments\nComments URL: https://news.ycombinator.com/item?id=50871767\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-13T01:26:30.543Z",
+    "published": "Sun, 13 Dec 2026 01:09:45 +0000",
+    "processed": true,
+    "processedAt": "2026-12-13T01:28:57.568Z"
+  },
+  {
+    "url": "https://runtimewire.com/article/fred-hutch-researcher-accuses-openai-s-gpt-6-3-astra-of-passing-off-synthetic",
+    "title": "Fred Hutch researcher accuses GPT Astra of passing off synthetic data as real",
+    "description": "Article URL: https://runtimewire.com/article/fred-hutch-researcher-accuses-openai-s-gpt-6-3-astra-of-passing-off-synthetic\nComments URL: https://news.ycombinator.com/item?id=50871763\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-13T01:26:30.543Z",
+    "published": "Sun, 13 Dec 2026 01:09:02 +0000",
+    "processed": true,
+    "processedAt": "2026-12-13T01:28:57.568Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=BhhEhfJ4ao0",
+    "title": "Run 400B+ LLM Models on Your 4GB Laptop AirLLM [video]",
+    "description": "Article URL: https://www.youtube.com/watch?v=BhhEhfJ4ao0\nComments URL: https://news.ycombinator.com/item?id=50871705\nPoints: 1\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-13T01:26:30.543Z",
+    "published": "Sun, 13 Dec 2026 01:01:55 +0000"
+  },
+  {
+    "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+    "title": "Opening the datasets behind our AI weather models",
+    "description": "Article URL: https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/\nComments URL: https://news.ycombinator.com/item?id=50871609\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-13T01:26:30.543Z",
+    "published": "Sun, 13 Dec 2026 00:47:55 +0000"
+  },
+  {
+    "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
+    "title": "The Superpowers plugin is probably making your AI coding agent worse",
+    "description": "Article URL: https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/\nComments URL: https://news.ycombinator.com/item?id=50871497\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-13T01:26:30.543Z",
+    "published": "Sun, 13 Dec 2026 00:33:44 +0000"
+  },
+  {
+    "url": "https://github.com/georgyputilin-ship-it/trj-protocol",
+    "title": "Trj-protocol – Stop-hook (exit 2) loop for chat-to-terminal AI agents",
+    "description": "Article URL: https://github.com/georgyputilin-ship-it/trj-protocol\nComments URL: https://news.ycombinator.com/item?id=50871369\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-13T01:26:30.543Z",
+    "published": "Sun, 13 Dec 2026 00:16:40 +0000"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=JCUUAS0cEDc",
+    "title": "The AI Chop Shop: Everything You Ship Will Be Stolen [video]",
+    "description": "Article URL: https://www.youtube.com/watch?v=JCUUAS0cEDc\nComments URL: https://news.ycombinator.com/item?id=50871269\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-13T01:26:30.543Z",
+    "published": "Sun, 13 Dec 2026 00:05:34 +0000"
+  },
+  {
+    "url": "https://agora.newoether.com",
+    "title": "Agora BYOK LLM Client for Android",
+    "description": "Article URL: https://agora.newoether.com\nComments URL: https://news.ycombinator.com/item?id=50871244\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-13T01:26:30.543Z",
+    "published": "Sun, 13 Dec 2026 00:03:09 +0000"
+  },
+  {
+    "url": "https://www.reuters.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-2026-12-12/",
+    "title": "AI upends mathematics as machines tackle problems once reserved for humans",
+    "description": "Article URL: https://www.reuters.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-2026-12-12/\nComments URL: https://news.ycombinator.com/item?id=50871205\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-13T01:26:30.543Z",
+    "published": "Sat, 12 Dec 2026 23:57:54 +0000"
+  },
+  {
+    "url": "https://greyenlightenment.com/2026/12/09/ai-twitter-and-the-endless-news-cycle/",
+    "title": "AI, Twitter, and the Endless News Cycle",
+    "description": "Article URL: https://greyenlightenment.com/2026/12/09/ai-twitter-and-the-endless-news-cycle/\nComments URL: https://news.ycombinator.com/item?id=50871196\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-13T01:26:30.543Z",
+    "published": "Sat, 12 Dec 2026 23:56:37 +0000"
+  },
+  {
+    "url": "https://github.com/WIM-Corporation/PLEM",
+    "title": "All you need for AI robot controller is Nvidia Jetson",
+    "description": "Article URL: https://github.com/WIM-Corporation/PLEM\nComments URL: https://news.ycombinator.com/item?id=50871162\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-13T01:26:30.543Z",
+    "published": "Sat, 12 Dec 2026 23:52:29 +0000"
+  },
+  {
+    "url": "https://thezvi.substack.com/p/ai-198-introduction-to-cryptography",
+    "title": "AI #198: Introduction to Cryptography",
+    "description": "Article URL: https://thezvi.substack.com/p/ai-198-introduction-to-cryptography\nComments URL: https://news.ycombinator.com/item?id=50871083\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-13T01:26:30.543Z",
+    "published": "Sat, 12 Dec 2026 23:38:44 +0000"
+  },
+  {
+    "url": "https://www.washingtonpost.com/style/2026/12/12/many-toys-that-have-artificial-intelligence-arent-safe-kids-experts-warn/",
+    "title": "Experts sound the alarm about AI-enabled toys ahead of the holidays",
+    "description": "Article URL: https://www.washingtonpost.com/style/2026/12/12/many-toys-that-have-artificial-intelligence-arent-safe-kids-experts-warn/\nComments URL: https://news.ycombinator.com/item?id=50871079\nPoints: 3\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-13T01:26:30.543Z",
+    "published": "Sat, 12 Dec 2026 23:38:28 +0000"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=BAXINBeihZ0",
+    "title": "Abliterated Models – Our Ticket to AI Freedom [video]",
+    "description": "Article URL: https://www.youtube.com/watch?v=BAXINBeihZ0\nComments URL: https://news.ycombinator.com/item?id=50871055\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-13T01:26:30.543Z",
+    "published": "Sat, 12 Dec 2026 23:34:55 +0000"
+  },
+  {
+    "url": "https://opsllama.ai/news/local-models-down-to-8gb-gpus-and-grafana-o11y-1-flash/",
+    "title": "How small can the LLM be to triage Kubernetes incidents?",
+    "description": "Article URL: https://opsllama.ai/news/local-models-down-to-8gb-gpus-and-grafana-o11y-1-flash/\nComments URL: https://news.ycombinator.com/item?id=50870965\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-13T01:26:30.543Z",
+    "published": "Sat, 12 Dec 2026 23:22:39 +0000"
+  },
+  {
+    "url": "https://eremoterra.com/",
+    "title": "Show HN: A slow SIM game built as an MCP with AI agent as client",
+    "description": "Article URL: https://eremoterra.com/\nComments URL: https://news.ycombinator.com/item?id=50870822\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-13T01:26:30.543Z",
+    "published": "Sat, 12 Dec 2026 23:04:41 +0000"
+  },
+  {
+    "url": "https://github.com/victorqribeiro/headless-anywhere",
+    "title": "Show HN: Take your headless AI server on the road",
+    "description": "Article URL: https://github.com/victorqribeiro/headless-anywhere\nComments URL: https://news.ycombinator.com/item?id=50870771\nPoints: 1\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-13T01:26:30.543Z",
+    "published": "Sat, 12 Dec 2026 22:59:13 +0000"
+  },
+  {
+    "url": "https://github.com/max-sixty/sparkjoy/blob/main/docs/when-to-compact.md",
+    "title": "When should Claude Code compact?",
+    "description": "Article URL: https://github.com/max-sixty/sparkjoy/blob/main/docs/when-to-compact.md\nComments URL: https://news.ycombinator.com/item?id=50870678\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-13T01:26:30.543Z",
+    "published": "Sat, 12 Dec 2026 22:49:01 +0000"
+  },
+  {
+    "url": "https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/",
+    "title": "A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products",
+    "description": "Three ways to forecast a two-day order's 90th percentile, scored with pinball loss on UCI Online Retail data, with Python to rerun the test.\nThe post A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-13T01:26:36.156Z",
+    "published": "Sat, 12 Dec 2026 13:00:00 GMT"
+  },
+  {
+    "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+    "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+    "description": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usa",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-13T01:26:37.184Z",
+    "published": "Sat, 12 Dec 2026 18:41:18 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+    "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+    "description": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says f",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-13T01:26:37.184Z",
+    "published": "Sat, 12 Dec 2026 17:18:55 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+    "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+    "description": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It a",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-13T01:26:37.184Z",
+    "published": "Sat, 12 Dec 2026 12:41:15 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+    "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+    "description": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950 supplier relationships and found that an outage or data tampering at a company like Scale AI could affect several compe",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-13T01:26:37.184Z",
+    "published": "Sat, 12 Dec 2026 12:20:45 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+    "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+    "description": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude made the most sales, and Gemini misrepresented an account ho",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-13T01:26:37.184Z",
+    "published": "Sat, 12 Dec 2026 11:58:53 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+    "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+    "description": "OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra. Still, the company is sticking to plans for an IPO in the first half of 2027. It has to",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-13T01:26:37.184Z",
+    "published": "Sat, 12 Dec 2026 11:01:38 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+    "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+    "description": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-13T01:26:43.618Z",
+    "published": "Sat, 12 Dec 2026 13:00:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+    "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+    "description": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-13T01:26:43.618Z",
+    "published": "Sat, 12 Dec 2026 10:30:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2338692/nothing-headphone-1-pro-vs-apple-airpods-max-comparison/",
+    "title": "Nothing Headphone 1 Pro vs. Apple AirPods Max 2: How do they compare?",
+    "description": "Nothing put three drivers in each ear cup, while Apple pairs one driver with its H2 chip.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-13T01:26:50.263Z",
+    "published": "Sat, 12 Dec 2026 22:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2338469/how-much-replace-macbook-pro-battery-out-of-warranty/",
+    "title": "How much does it cost to replace an out-of-warranty MacBook Pro battery?",
+    "description": "Is your MacBook Pro&#39;s battery draining faster than it used to? Find out what Apple charges for a replacement and how to slow future wear on your battery.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-13T01:26:50.263Z",
+    "published": "Sat, 12 Dec 2026 22:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2338107/how-to-stop-apple-maps-using-storage/",
+    "title": "How to stop Apple Maps from using so much storage",
+    "description": "Is Apple Maps eating up your iPhone storage? Learn how to reclaim gigabytes of space by deleting offline maps, enabling Optimize Storage and clearing cache.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-13T01:26:50.263Z",
+    "published": "Sat, 12 Dec 2026 20:00:00 +0000"
   }
 ]
