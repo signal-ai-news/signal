@@ -126231,5 +126231,141 @@
     "category": "news",
     "discovered": "2026-12-13T14:56:11.083Z",
     "published": "Sun, 13 Dec 2026 13:15:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "description": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-14T05:30:44.462Z",
+    "published": "Sun, 13 Dec 2026 21:51:05 +0000",
+    "processed": true,
+    "processedAt": "2026-12-14T05:33:18.657Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "title": "Claude users’ biggest request is AI safety",
+    "description": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-14T05:30:44.462Z",
+    "published": "Sun, 13 Dec 2026 19:33:17 +0000",
+    "processed": true,
+    "processedAt": "2026-12-14T05:33:18.657Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "title": "There’s more to the AI viking slop that’s circulating the internet",
+    "description": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-14T05:30:44.462Z",
+    "published": "Sun, 13 Dec 2026 16:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-14T05:33:18.657Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "description": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-14T05:30:44.462Z",
+    "published": "Sun, 13 Dec 2026 15:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-14T05:33:18.657Z"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/motorway",
+    "title": "Motorway handles 30% of seller conversations autonomously with ElevenAgents",
+    "description": "How Motorway built Hattie, a conversational agent on ElevenAgents that routes seller conversations and hands over to specialists, resolving up to 30% autonomously.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-14T05:30:47.720Z",
+    "published": "Mon, 14 Dec 2026 12:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-14T05:33:18.657Z"
+  },
+  {
+    "url": "https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/",
+    "title": "I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers",
+    "description": "Using Turnitin's claimed 1% rate as a given, the simulation gave predictable writers a 69.5% chance of a false flag across 20 essays, versus 3.4% for others.\nThe post I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-14T05:30:57.835Z",
+    "published": "Sun, 13 Dec 2026 15:00:00 GMT"
+  },
+  {
+    "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+    "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+    "description": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves.\nThe a",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-14T05:30:58.842Z",
+    "published": "Sun, 13 Dec 2026 19:15:52 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+    "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+    "description": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game the",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-14T05:30:58.842Z",
+    "published": "Sun, 13 Dec 2026 15:08:42 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
+    "title": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+    "description": "Aleph Alpha released Bienenelfe-Mini, an 11.9B English-German MoE model with 0.65B active parameters. It runs on 1 GPU, ships under Apache 2.0, and comes with open checkpoints from every training stage.\nThe post Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params appeared first on M",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-14T05:31:06.910Z",
+    "published": "Sun, 13 Dec 2026 16:54:20 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/microsoft-azure-outage-disrupts-cloud-services-forces-indigo-to-cancel-10-of-flights",
+    "title": "Microsoft Azure Crash Forces IndiGo to Cancel 10% of Flights",
+    "description": "A software failure affecting Azure Storage servers disrupted services across multiple regions, impacting IndiGo's systems and forcing the airline to cancel",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-14T05:31:09.161Z",
+    "published": "Mon, 14 Dec 2026 05:08:54 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/enterprise-ai-agents-had-their-breakout-year-now-comes-the-hard-part",
+    "title": "Enterprise AI Agents Had Their Breakout Year. Now Comes the Hard Part",
+    "description": "In 2026, enterprises started relying on AI agents to handle tasks that once required many hands on deck. But many organisations also got a reality check.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-14T05:31:09.161Z",
+    "published": "Mon, 14 Dec 2026 04:31:52 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2338829/useful-food-apps-never-knew-apple-carplay/",
+    "title": "The useful food apps you probably never knew were available on Apple CarPlay",
+    "description": "If you absolutely need to order lunch without taking your eyes off the road, a handful of chains have apps that can be used right in your car&#39;s touchscreen.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-14T05:31:11.305Z",
+    "published": "Sun, 13 Dec 2026 23:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2338825/how-get-better-results-claude/",
+    "title": "How to get better results from Claude",
+    "description": "With these tips, you'll be a Claude pro before long.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-14T05:31:11.305Z",
+    "published": "Sun, 13 Dec 2026 22:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2339062/dont-overspend-on-expensive-pc-case-cheaper-works-just-as-well/",
+    "title": "Don't overspend on an expensive PC case when a cheaper one works just as well",
+    "description": "Don&#39;t let a flashy chassis eat your PC build budget. Learn how to pick an affordable case with strong airflow, modern I/O and plenty of hardware clearance.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-14T05:31:11.305Z",
+    "published": "Sun, 13 Dec 2026 21:15:00 +0000"
   }
 ]
