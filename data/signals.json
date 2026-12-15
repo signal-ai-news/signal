@@ -126998,5 +126998,609 @@
     "category": "news",
     "discovered": "2026-12-14T23:13:35.294Z",
     "published": "Mon, 14 Dec 2026 13:15:00 +0000"
+  },
+  {
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-15T16:57:27.751Z",
+    "published": "Tue, 15 Dec 2026 06:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-15T17:00:08.099Z"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "description": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-15T16:57:27.751Z",
+    "published": "Mon, 14 Dec 2026 00:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-15T17:00:08.099Z"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "title": "How scientists really use AI, according to new data",
+    "description": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+    "source": "Google AI Blog",
+    "category": "llm",
+    "discovered": "2026-12-15T16:57:29.315Z",
+    "published": "Tue, 15 Dec 2026 15:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-15T17:00:08.099Z"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "title": "3 things we learned from 60 million AI interactions",
+    "description": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+    "source": "Google AI Blog",
+    "category": "llm",
+    "discovered": "2026-12-15T16:57:29.315Z",
+    "published": "Tue, 15 Dec 2026 14:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-15T17:00:08.099Z"
+  },
+  {
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-15T16:57:29.967Z",
+    "published": "Tue, 15 Dec 2026 15:13:08 GMT",
+    "processed": true,
+    "processedAt": "2026-12-15T17:00:08.099Z"
+  },
+  {
+    "url": "https://huggingface.co/blog/phonon-small",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-15T16:57:29.967Z",
+    "published": "Tue, 15 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "description": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:31.097Z",
+    "published": "Tue, 15 Dec 2026 15:11:14 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "description": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:31.097Z",
+    "published": "Tue, 15 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "description": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:31.097Z",
+    "published": "Tue, 15 Dec 2026 12:41:58 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+    "title": "Claude now lets you create widgets on iOS and Android",
+    "description": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:31.097Z",
+    "published": "Tue, 15 Dec 2026 12:24:20 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+    "description": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:31.097Z",
+    "published": "Tue, 15 Dec 2026 12:00:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+    "description": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:31.097Z",
+    "published": "Tue, 15 Dec 2026 00:46:47 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+    "title": "The Download: Teaching robots to move and the AI clone economy",
+    "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Roboti",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:32.235Z",
+    "published": "Tue, 15 Dec 2026 13:10:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "title": "AI taught robots to think. Now they need to learn to move.",
+    "description": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:32.235Z",
+    "published": "Tue, 15 Dec 2026 08:24:23 +0000"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+    "title": "The world's first dubbing model that can sing",
+    "description": "Eleven Dubbing v2.5 is the first dubbing model that can sing. It dubs songs and video in 90+ languages, keeping the original voice and performance.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-15T16:57:34.110Z",
+    "published": "Tue, 15 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=9pNUPm-qcjA",
+    "title": "Everyone Is Selling AI Shovels. Be the Steel Mill",
+    "description": "Article URL: https://www.youtube.com/watch?v=9pNUPm-qcjA\nComments URL: https://news.ycombinator.com/item?id=50907350\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-15T16:57:37.802Z",
+    "published": "Tue, 15 Dec 2026 16:56:37 +0000"
+  },
+  {
+    "url": "https://www.jereme.net/writings/postgres-timestamp-precision-dotnet",
+    "title": "Postgres timestamp precision in .NET: from bug to AI guardrail",
+    "description": "Article URL: https://www.jereme.net/writings/postgres-timestamp-precision-dotnet\nComments URL: https://news.ycombinator.com/item?id=50907290\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-15T16:57:37.802Z",
+    "published": "Tue, 15 Dec 2026 16:52:49 +0000"
+  },
+  {
+    "url": "https://www.anyscale.com/blog/migrating-claude-code-traffic",
+    "title": "Migrating our Claude Code traffic from Opus to self-hosted GLM",
+    "description": "Article URL: https://www.anyscale.com/blog/migrating-claude-code-traffic\nComments URL: https://news.ycombinator.com/item?id=50907187\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-15T16:57:37.802Z",
+    "published": "Tue, 15 Dec 2026 16:46:45 +0000"
+  },
+  {
+    "url": "https://dumbideas.xyz/posts/llm-agents-are-measurably-unreliable/",
+    "title": "LLM Agents Are Measurably Unreliable: 68% of the Time, It Works Every Time",
+    "description": "Article URL: https://dumbideas.xyz/posts/llm-agents-are-measurably-unreliable/\nComments URL: https://news.ycombinator.com/item?id=50907150\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-15T16:57:37.802Z",
+    "published": "Tue, 15 Dec 2026 16:44:21 +0000"
+  },
+  {
+    "url": "https://albert.cx/20261215-ai-diatribes-against-ai",
+    "title": "AI-written diatribes against AI",
+    "description": "Article URL: https://albert.cx/20261215-ai-diatribes-against-ai\nComments URL: https://news.ycombinator.com/item?id=50907115\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-15T16:57:37.802Z",
+    "published": "Tue, 15 Dec 2026 16:41:55 +0000"
+  },
+  {
+    "url": "https://www.dailymail.com/news/article-16370259/Meta-promoted-AI-dead-boys-photo.html",
+    "title": "Meta promoted AI with dead 13-year-old-boy's photo six days after apology",
+    "description": "Article URL: https://www.dailymail.com/news/article-16370259/Meta-promoted-AI-dead-boys-photo.html\nComments URL: https://news.ycombinator.com/item?id=50906959\nPoints: 4\n# Comments: 3",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-15T16:57:37.802Z",
+    "published": "Tue, 15 Dec 2026 16:32:14 +0000"
+  },
+  {
+    "url": "https://servletcloud.github.io/blog/2026/12/15/rebuilding-ci-for-ai-coding-agents.html",
+    "title": "Minutes to 15 Seconds for 1 Cent a Run: Rebuilding CI for AI Coding Agents",
+    "description": "Article URL: https://servletcloud.github.io/blog/2026/12/15/rebuilding-ci-for-ai-coding-agents.html\nComments URL: https://news.ycombinator.com/item?id=50906946\nPoints: 3\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-15T16:57:37.802Z",
+    "published": "Tue, 15 Dec 2026 16:31:26 +0000"
+  },
+  {
+    "url": "https://www.urpp-equality.uzh.ch/dam/jcr:c3eb31e1-95cf-40d9-91d2-8b696fcb51a9/105_DEKMS-Unemployment.pdf",
+    "title": "Generative AI and Unemployment [pdf]",
+    "description": "Article URL: https://www.urpp-equality.uzh.ch/dam/jcr:c3eb31e1-95cf-40d9-91d2-8b696fcb51a9/105_DEKMS-Unemployment.pdf\nComments URL: https://news.ycombinator.com/item?id=50906877\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-15T16:57:37.802Z",
+    "published": "Tue, 15 Dec 2026 16:26:09 +0000"
+  },
+  {
+    "url": "https://github.com/rajrajak99/kavach-ai",
+    "title": "Show HN: Kavach AI – Local AST security scanner with 0.83% FPR and Git patches",
+    "description": "Hey HN,I built Kavach AI (Apache-2.0, https://github.com/rajrajak99/kavach-ai) because most SAST tools I tried in CI either took 30-60+ seconds per run, uploaded source code to external clouds, or spammed pull requests with style/false-positive noise so devs muted the bot.What Kavach AI does differ",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-15T16:57:37.802Z",
+    "published": "Tue, 15 Dec 2026 16:23:46 +0000"
+  },
+  {
+    "url": "https://github.com/inSeas0n/SphereLUT",
+    "title": "Show HN: SphereLUT – Zero-multiply LLM runtime, 3x faster JSON than llama.cpp",
+    "description": "Article URL: https://github.com/inSeas0n/SphereLUT\nComments URL: https://news.ycombinator.com/item?id=50906833\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-15T16:57:37.802Z",
+    "published": "Tue, 15 Dec 2026 16:23:29 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50906813",
+    "title": "Trained continual learning model on laptop and approached GPT-2 Large on enwik-9",
+    "description": "For the past couple of months I have been working on my mini-AGI project that allows me to train quite a substantial LLM (1B + params) on quite limited hardware continuously. In my case it was a laptop with rtx 3070 8GB VRAM GPU.The repo available here (MIT): https://github.com/volotat/mini-AGIThis",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-15T16:57:37.802Z",
+    "published": "Tue, 15 Dec 2026 16:21:31 +0000"
+  },
+  {
+    "url": "https://topiki.ai/",
+    "title": "Show HN: Learn how to run local AI from scratch",
+    "description": "Article URL: https://topiki.ai/\nComments URL: https://news.ycombinator.com/item?id=50906712\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-15T16:57:37.802Z",
+    "published": "Tue, 15 Dec 2026 16:14:49 +0000"
+  },
+  {
+    "url": "https://github.com/imshivamb/callback",
+    "title": "Show HN: Callback – Audio-level chaos testing for voice AI agents",
+    "description": "Article URL: https://github.com/imshivamb/callback\nComments URL: https://news.ycombinator.com/item?id=50906706\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-15T16:57:37.802Z",
+    "published": "Tue, 15 Dec 2026 16:14:25 +0000"
+  },
+  {
+    "url": "https://www.commondreams.org/news/meta-scan-destroy-books",
+    "title": "Documents Reveal Meta’s Scheme to Scan and Destroy Millions of Books to Train AI",
+    "description": "Article URL: https://www.commondreams.org/news/meta-scan-destroy-books\nComments URL: https://news.ycombinator.com/item?id=50906596\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-15T16:57:37.802Z",
+    "published": "Tue, 15 Dec 2026 16:05:22 +0000"
+  },
+  {
+    "url": "https://quickchat.ai/post/inside-the-attack-on-quickchat-ai",
+    "title": "Defending Quickchat AI Against Swarms of AI Agents",
+    "description": "Article URL: https://quickchat.ai/post/inside-the-attack-on-quickchat-ai\nComments URL: https://news.ycombinator.com/item?id=50906587\nPoints: 3\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-15T16:57:37.802Z",
+    "published": "Tue, 15 Dec 2026 16:04:36 +0000"
+  },
+  {
+    "url": "https://spectrum.ieee.org/agentic-ai-in-banking-finance",
+    "title": "AI Agents Are Handling People's Money–What If They Make Mistakes?",
+    "description": "Article URL: https://spectrum.ieee.org/agentic-ai-in-banking-finance\nComments URL: https://news.ycombinator.com/item?id=50906506\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-15T16:57:37.802Z",
+    "published": "Tue, 15 Dec 2026 15:58:30 +0000"
+  },
+  {
+    "url": "https://fortune.com/2026/12/13/ai-op-eds-wall-street-journal-financial-times-gptzero/",
+    "title": "12.5% of guest op-eds at major publications are at least partly AI-written",
+    "description": "Article URL: https://fortune.com/2026/12/13/ai-op-eds-wall-street-journal-financial-times-gptzero/\nComments URL: https://news.ycombinator.com/item?id=50906495\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-15T16:57:37.802Z",
+    "published": "Tue, 15 Dec 2026 15:57:54 +0000"
+  },
+  {
+    "url": "https://darka.app/blog/why-ai-projects-stall",
+    "title": "Why Your AI Projects and Continuous Workflows Stall One Notch Before Perfection",
+    "description": "Article URL: https://darka.app/blog/why-ai-projects-stall\nComments URL: https://news.ycombinator.com/item?id=50906485\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-15T16:57:37.802Z",
+    "published": "Tue, 15 Dec 2026 15:57:05 +0000"
+  },
+  {
+    "url": "https://github.com/taoeffect/dez",
+    "title": "Show HN: Dez – AI multimedia studio in a plain text editor",
+    "description": "Hi HN!Thought I'd share an open source project I've been working on with you!Dez lets you avoid vendor lock-in, it has support for over 3000+ models across various routers and providers.It's a fully sandboxed AI agent in a plain text editor that ships with all the tools you need to create amazing A",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-15T16:57:37.802Z",
+    "published": "Tue, 15 Dec 2026 15:56:53 +0000"
+  },
+  {
+    "url": "https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/",
+    "title": "I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part",
+    "description": "how agents, data apps, and automation bots are pulling data scientists toward solution-architect work.\nThe post I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-15T16:57:43.754Z",
+    "published": "Tue, 15 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+    "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+    "description": "Claude Enterprise customers can now let an automatic router choose which model handles each chat.\nThe article Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus appeared first on The Decoder.",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:44.895Z",
+    "published": "Tue, 15 Dec 2026 13:13:57 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+    "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
+    "description": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android.\nThe article Claude&#039;s new widgets hint at a future where you prompt your own phone OS appeared first on The Decoder.",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:44.895Z",
+    "published": "Tue, 15 Dec 2026 12:11:59 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+    "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+    "description": "Nvidia has halted shipments of several AI chips to China even though the chips comply with US export rules.\nThe article Nvidia halts shipments of four US-compliant AI chips to China appeared first on The Decoder.",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:44.895Z",
+    "published": "Tue, 15 Dec 2026 12:10:55 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
+    "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
+    "description": "AI startups like Squint can turn footage of experienced factory workers into interactive training guides in minutes, solving a problem manufacturers struggled with for years. At ventilation equipment maker Nailor Industries, AI-guided changes to the production process alone raised daily out",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:44.895Z",
+    "published": "Tue, 15 Dec 2026 11:55:06 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+    "title": "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
+    "description": "A strong AI model that delegates subtasks to a cheaper one beats two automatic model routers on agent tasks, according to Perplexity.\nThe article Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks appeared first on The Decoder.",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:44.895Z",
+    "published": "Tue, 15 Dec 2026 11:45:18 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
+    "title": "This developer got a real college diploma while an AI agent handled his coursework and exams",
+    "description": "Riley Walz enrolled an AI agent at Newlane University, an accredited school, and got a diploma after 22 courses and video exams without doing any studying himself. The agent turned in deliberately mediocre writing and fed him answers in real time during oral exams. Off-the-shelf cheating to",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:44.895Z",
+    "published": "Tue, 15 Dec 2026 11:37:14 +0000"
+  },
+  {
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+    "description": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.\nThe post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog.",
+    "source": "GitHub Copilot Blog",
+    "category": "code",
+    "discovered": "2026-12-15T16:57:49.433Z",
+    "published": "Tue, 15 Dec 2026 16:00:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
+    "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+    "description": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:50.680Z",
+    "published": "Tue, 15 Dec 2026 16:42:22 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+    "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+    "description": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:50.680Z",
+    "published": "Tue, 15 Dec 2026 10:00:00 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
+    "title": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
+    "description": "Genmo has introduced the Mochi 2 world model, a 45B system that simulates robots and controls them zero-shot. It reports 59.6% on MolmoSpaces and real-time pipelined control on 1 NVIDIA B200.\nThe post Genmo Introduces Mochi 2: A 45B World Model for Robot Control appeared first on MarkTechPost.",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-15T16:57:53.375Z",
+    "published": "Tue, 15 Dec 2026 12:30:29 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
+    "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
+    "description": "OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the model. It acts on voice or text and finishes OSWorld 2.1 tasks in about 2 minutes, down from 11.\nThe post OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac appeared first on MarkTe",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-15T16:57:53.375Z",
+    "published": "Tue, 15 Dec 2026 11:01:02 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
+    "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
+    "description": "Kimi K3.1 Pro and DeepSeek V4.1 Flash now run on 30+ inference hosts. We compare price, throughput, latency and agent-task error rates, plus hardware needs and licenses, to find the best provider for each workload.\nThe post Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-15T16:57:53.375Z",
+    "published": "Tue, 15 Dec 2026 00:10:03 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/oracles-300-bn-buildout-has-a-single-point-of-failure",
+    "title": "Oracle’s $300 Bn AI Infra Buildout Has a Single Point of Failure",
+    "description": "Oracle is developing multiple large-scale data centre campuses to meet OpenAI’s growing compute demand. If OpenAI cannot meet its contractual commitments, the",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-15T16:57:57.511Z",
+    "published": "Tue, 15 Dec 2026 14:02:18 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec",
+    "title": "Aktoria Robotics Raises $6 Million Seed Round Led by Accel to Build Robot Training Data",
+    "description": "The startup says it is profitable and generates six-figure contracted revenue every week, less than six months after its founding.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-15T16:57:57.511Z",
+    "published": "Tue, 15 Dec 2026 14:00:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-startups/sarvams-ai-is-out-there-but-who-is-using-it",
+    "title": "Sarvam Has Startup Founders’ Attention. Keeping Them is the Real Test",
+    "description": "From financial research to archival digitisation and devotional services, Indian startups are integrating Sarvam's AI models, giving it a steady base to build",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-15T16:57:57.511Z",
+    "published": "Tue, 15 Dec 2026 10:30:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/ai-layoffs-and-reskilling-in-2026-what-tech-workers-faced",
+    "title": "AI Took the Blame for 2026's Tech Layoffs While GCC Hiring Quietly Moved to Copilots and Governance",
+    "description": "2026 brought AI-linked job cuts, big reskilling pledges and a union push for rules. GCC hiring data shows where the new jobs went.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-15T16:57:57.511Z",
+    "published": "Tue, 15 Dec 2026 09:30:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/indias-gccs-will-pay-a-premium-for-ai-talent-just-not-their-own",
+    "title": "India’s GCCs Will Pay a Premium for AI Talent. Just Not Their Own",
+    "description": "Bulk hiring has slowed across India’s global capability centres, yet scarce AI and cybersecurity specialists are pulling hikes up to four times higher than core",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-15T16:57:57.511Z",
+    "published": "Tue, 15 Dec 2026 07:56:48 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/perplexity-ai-hits-35-bn-valuation-with-nvidias-backing",
+    "title": "Perplexity AI Hits $35 Bn Valuation With NVIDIA’s Backing",
+    "description": "Perplexity’s enterprise customers, including 52 of the Fortune 100 companies, now account for 48% of its revenue. Its ARR has hit $1 billion.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-15T16:57:57.511Z",
+    "published": "Tue, 15 Dec 2026 05:52:19 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/cloudflare-signs-ai-deal-worth-86-billion-to-supply-dedicated-cpu-infrastructure",
+    "title": "Cloudflare Signs AI Deal Worth $8.6 Billion to Supply Dedicated CPU Infrastructure",
+    "description": "The seven-year agreement includes $7.9 billion in dedicated CPU infrastructure and more than $750 million in cloud services.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-15T16:57:57.511Z",
+    "published": "Tue, 15 Dec 2026 05:49:36 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/nvidia-invests-2186-crore-in-lt-subsidiary-to-build-ai-infrastructure-in-india",
+    "title": "NVIDIA Invests ₹218.6 Crore in L&T Subsidiary to Build AI Infrastructure in India",
+    "description": "Following the transaction, Vyoma.AI will hold an 85.96% stake in LTN Compute, while NVIDIA will own the remaining 14.04%.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-15T16:57:57.511Z",
+    "published": "Tue, 15 Dec 2026 05:31:39 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/openai-unveils-skydive-to-control-computers-through-voice-in-real-time",
+    "title": "OpenAI Unveils Skydive to Control Computers Through Voice in Real Time",
+    "description": "Skydive can see the user's screen, click, type and navigate between applications in real time. Users can monitor its actions and provide feedback.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-15T16:57:57.511Z",
+    "published": "Tue, 15 Dec 2026 05:29:28 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/gemini-can-now-call-businesses-book-services-and-buy-things-for-you",
+    "title": "Gemini Can Now Call Businesses, Book Services and Buy Things for You",
+    "description": "The new agent can use Google Password Manager to sign in to websites with user permission, without exposing passwords in the process.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-15T16:57:57.511Z",
+    "published": "Tue, 15 Dec 2026 05:19:25 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/",
+    "title": "This Android 17 privacy feature protects your AI activity, but only for some users",
+    "description": "AI seal locks personal AI data in a hardware vault.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:59.699Z",
+    "published": "Tue, 15 Dec 2026 16:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2340199/run-more-apps-on-pc-adjust-settings/",
+    "title": "Run more apps on your PC by adjusting these settings",
+    "description": "Your PC may be using memory on things you never open. Tweak a few settings to reclaim some RAM and run more apps without buying new hardware.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:59.699Z",
+    "published": "Tue, 15 Dec 2026 14:45:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2340195/what-gmail-icons-and-buttons-mean/",
+    "title": "What do the icons and buttons in your Gmail toolbar actually mean?",
+    "description": "Archive, snooze, label or move? Gmail&#39;s toolbar icons are easy to mix up. Here is a quick guide to what each one actually does when you check a message.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:59.699Z",
+    "published": "Tue, 15 Dec 2026 14:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2346239/apple-home-collection-available/",
+    "title": "The Apple Home Collection will be available on December 16",
+    "description": "You can now buy Apple&#39;s lineup of smart home devices by LG and Schneider Electric.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:59.699Z",
+    "published": "Tue, 15 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2340194/ways-to-upgrade-mac-mini-storage/",
+    "title": "4 ways to upgrade your Mac mini storage without paying extra for iCloud",
+    "description": "Apple charges a lot for storage upgrades, so these options could save you some cash.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:59.699Z",
+    "published": "Tue, 15 Dec 2026 13:45:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2340190/how-to-schedule-texts-iphone-android/",
+    "title": "How to schedule texts on iPhone and Android so you never miss a birthday again",
+    "description": "Scheduling a message so it&#39;s delivered at just the right time, even if you won&#39;t be available then.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:59.699Z",
+    "published": "Tue, 15 Dec 2026 13:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
+    "title": "Apple's Siri AI is now on HomePod mini 2",
+    "description": "Apple&#39;s HomePod Software 27.3 brings Siri AI to the HomePod mini 2.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:59.699Z",
+    "published": "Tue, 15 Dec 2026 03:53:29 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+    "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+    "description": "The UK&#39;s competition regulator is investigating whether Meta had broken any law by preventing rival AI agents from accessing WhatsApp.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:59.699Z",
+    "published": "Tue, 15 Dec 2026 02:44:35 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2339739/power-bank-good-specifications-what-to-look-for/",
+    "title": "What are considered good specs for a power bank?",
+    "description": "USB-C access and power delivery are two features when selecting a power bank, especially with newer phone models that feature rapid-charging capabilities.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-15T16:57:59.699Z",
+    "published": "Tue, 15 Dec 2026 00:00:00 +0000"
   }
 ]
