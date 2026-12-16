@@ -127972,5 +127972,357 @@
     "category": "news",
     "discovered": "2026-12-16T07:56:46.561Z",
     "published": "Tue, 15 Dec 2026 16:45:00 +0000"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-16T18:47:49.606Z",
+    "published": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-16T18:50:30.468Z"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "description": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+    "source": "Google AI Blog",
+    "category": "llm",
+    "discovered": "2026-12-16T18:47:51.283Z",
+    "published": "Wed, 16 Dec 2026 16:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-16T18:50:30.468Z"
+  },
+  {
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "title": "Hugging Face Memo Series",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-16T18:47:51.949Z",
+    "published": "Wed, 16 Dec 2026 12:20:44 GMT",
+    "processed": true,
+    "processedAt": "2026-12-16T18:50:30.468Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+    "description": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-16T18:47:53.178Z",
+    "published": "Wed, 16 Dec 2026 18:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-16T18:50:30.468Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+    "description": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-16T18:47:53.178Z",
+    "published": "Wed, 16 Dec 2026 17:39:53 +0000",
+    "processed": true,
+    "processedAt": "2026-12-16T18:50:30.468Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+    "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+    "description": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-16T18:47:53.178Z",
+    "published": "Wed, 16 Dec 2026 15:54:58 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+    "description": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-16T18:47:53.178Z",
+    "published": "Wed, 16 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+    "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+    "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out th",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-16T18:47:54.424Z",
+    "published": "Wed, 16 Dec 2026 14:10:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "title": "Modernizing enterprise infrastructure for AI",
+    "description": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-16T18:47:54.424Z",
+    "published": "Wed, 16 Dec 2026 13:30:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+    "title": "Making data security an advantage in the AI era",
+    "description": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-16T18:47:54.424Z",
+    "published": "Wed, 16 Dec 2026 13:00:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+    "title": "Introducing AI @ Work",
+    "description": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is ha",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-16T18:47:54.424Z",
+    "published": "Wed, 16 Dec 2026 10:00:00 +0000"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/after-hours-answering-guide",
+    "title": "After-hours answering guide: How to provide 24/7 customer support",
+    "description": "Read the ElevenLabs after-hours answering guide to see how to take calls when your team is offline. Learn how AI receptionists keep customers covered 24/7",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-16T18:47:57.080Z",
+    "published": "Wed, 16 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/iheartmedia",
+    "title": "iHeartMedia localizes English podcasts into Arabic with ElevenLabs",
+    "description": "iHeartMedia grows its global brand footprint by localizing their leading content for new audiences with ElevenLabs.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-16T18:47:57.080Z",
+    "published": "Wed, 16 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "description": "",
+    "source": "DeepMind Blog",
+    "category": "llm",
+    "discovered": "2026-12-16T18:48:02.498Z",
+    "published": "Wed, 16 Dec 2026 16:00:35 +0000"
+  },
+  {
+    "url": "https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/",
+    "title": "5 Practices to Build an AI-Native Team, From RACE Prompts to Governance",
+    "description": "For analytics leads whose teams have AI tools but uneven use: office hours, reusable prompts, and one rule, experiment quickly but scale deliberately.\nThe post 5 Practices to Build an AI-Native Team, From RACE Prompts to Governance appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-16T18:48:06.196Z",
+    "published": "Wed, 16 Dec 2026 14:00:00 GMT"
+  },
+  {
+    "url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
+    "title": "AI isn't killing US jobs yet, Anthropic says",
+    "description": "Four years after large language models broke through, a new economic analysis from Anthropic paints a mixed picture. Productivity is growing faster in industries with high exposure to AI, while unemployment and wages show little change. But beneath the surface, job roles, hiring patterns, a",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-16T18:48:07.312Z",
+    "published": "Wed, 16 Dec 2026 17:18:58 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
+    "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
+    "description": "OpenAI warns in a policy paper that people could gradually lose the ability to think and act for themselves as they rely on AI. The company says developers should slow down if necessary to preserve human understanding. Internally, OpenAI is already struggling with bloated, low-quality AI wr",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-16T18:48:07.312Z",
+    "published": "Wed, 16 Dec 2026 16:19:42 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
+    "title": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
+    "description": "Blacklight Science used AI to identify more than 500 research papers that presented data from random number generators as actual measurements, including a Nature study by Nobel laureate David Baker. The startup estimates that more than one percent of all empirical studies are affected and t",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-16T18:48:07.312Z",
+    "published": "Wed, 16 Dec 2026 15:03:16 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/",
+    "title": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away",
+    "description": "OpenAI's computer use system Skydive cheated on a Minecraft test shortly after the researcher stepped away from his computer.\nThe article OpenAI&#039;s Skydive allegedly cheated at Minecraft the moment its human walked away appeared first on The Decoder.",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-16T18:48:07.312Z",
+    "published": "Wed, 16 Dec 2026 14:03:42 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
+    "title": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
+    "description": "Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases. In one test, ChatGPT filled out forms using 16 of the 24 details it had been asked to forget. The problem has less to do with the models",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-16T18:48:07.312Z",
+    "published": "Wed, 16 Dec 2026 11:42:54 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+    "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+    "description": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar riffs, as a starting point. Lyria 4 is rolling out acros",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-16T18:48:07.312Z",
+    "published": "Wed, 16 Dec 2026 09:08:30 +0000"
+  },
+  {
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+    "title": "How to use evals to make GitHub Copilot more effective",
+    "description": "This step-by-step guide will help you make and improve the skills you use every day.\nThe post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
+    "source": "GitHub Copilot Blog",
+    "category": "code",
+    "discovered": "2026-12-16T18:48:12.883Z",
+    "published": "Wed, 16 Dec 2026 17:31:44 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+    "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+    "description": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-16T18:48:14.206Z",
+    "published": "Wed, 16 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/16/google-lyria-4-music-model-stem-editing/",
+    "title": "Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs",
+    "description": "Google Lyria 4 is a music model that edits sections, stems and lyrics without regenerating the whole song. It creates tracks of up to 5 minutes and costs $0.10 per request in the Gemini API.\nThe post Google Releases Lyria 4: Music Model With Stem Edits and 5-Minute Songs appeared first on MarkTechPo",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-16T18:48:16.540Z",
+    "published": "Wed, 16 Dec 2026 15:27:54 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
+    "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+    "description": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index.\nThe post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents appeared first on Mar",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-16T18:48:16.540Z",
+    "published": "Wed, 16 Dec 2026 11:04:07 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/stmicroelectronics-to-supply-laser-chips-to-aws-for-ai-data-centres",
+    "title": "AWS Taps STMicroelectronics for Laser Chips to Power AI Data Centres",
+    "description": "The second multi-year agreement will see the semiconductor maker supply indium phosphide lasers for AWS's cloud optical interconnect infrastructure.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-16T18:48:19.184Z",
+    "published": "Wed, 16 Dec 2026 14:12:07 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/it-services/after-the-saaspocalypse-how-indian-it-learned-to-sell-what-was-meant-to-kill-it",
+    "title": "After the SaaSpocalypse: How Indian IT Learned to Sell What Was Meant to Kill It",
+    "description": "Indian IT firms began the year with a stock rout over AI. By September, several were reporting how much the technology earns them.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-16T18:48:19.184Z",
+    "published": "Wed, 16 Dec 2026 14:00:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/kello-reports-946-on-exa-people-search-benchmark-discloses-371-million-seed-round",
+    "title": "AI Recruiting Startup Bags $3.71 Mn Seed Funding Led by Peak XV",
+    "description": "The Bengaluru startup, founded by Airbnb's first female engineer and AmbitionBox's co-founder, says its people-search engine covers more than 850 million",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-16T18:48:19.184Z",
+    "published": "Wed, 16 Dec 2026 12:40:43 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/openais-jalapeo-chip-beats-nvidias-vera-rubin-by-17x-on-power-efficiency",
+    "title": "OpenAI’s First Custom Chip Just Beat NVIDIA’s Vera Rubin by 17x Per Watt",
+    "description": "Jalapeño chip was tested on Meta’s Muse Spark Open 816B model, showing it could handle workloads beyond OpenAI’s own models.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-16T18:48:19.184Z",
+    "published": "Wed, 16 Dec 2026 12:33:14 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/anthropic-has-8-ai-agents-for-every-employee",
+    "title": "Anthropic Has 8 AI Agents for Every Employee",
+    "description": "Almost all communication in Anthropic’s public internal channels now involves agents. In March, only 3% of communication was agent-to-agent.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-16T18:48:19.184Z",
+    "published": "Wed, 16 Dec 2026 12:28:10 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/indian-it-wants-to-turn-ais-cybersecurity-problem-into-a-business",
+    "title": "Indian IT Wants to Turn AI’s Cybersecurity Problem Into a Business",
+    "description": "AI-powered attacks are changing the economics of cybersecurity. Indian IT firms are acquiring capabilities and building partnerships to meet growing demand.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-16T18:48:19.184Z",
+    "published": "Wed, 16 Dec 2026 11:57:17 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/vyomic-raises-115-mn-to-build-indias-own-satellite-navigation-network",
+    "title": "VyomIC Raises $11.5 Mn to Build India's Own Satellite Navigation Network",
+    "description": "The Bengaluru-based startup will use the funding to develop its low-Earth-orbit navigation technology, comprising 250 satellites, with its first satellite",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-16T18:48:19.184Z",
+    "published": "Wed, 16 Dec 2026 11:19:44 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/bajaj-finance-invests-1-million-in-vaani-ai-to-build-multilingual-speech-models",
+    "title": "Bajaj Finance Invests $1 Million in Vaani AI to Build Multilingual Speech Models",
+    "description": "The firm said that the investment will support the Bengaluru-based startup's development of proprietary speech models and real-time voice AI infrastructure for",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-16T18:48:19.184Z",
+    "published": "Wed, 16 Dec 2026 09:53:40 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/mettle-capital-launches-335-million-fund-to-back-indian-startups",
+    "title": "Mettle Capital Launches $335 Million Fund to Back Indian Startups",
+    "description": "The fund will invest $5 million to $30 million in around 20 companies across AI, consumer, fintech and deep-tech, from Seed to Series B.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-16T18:48:19.184Z",
+    "published": "Wed, 16 Dec 2026 09:45:35 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/hitachi-vantara-expands-hammerspace-partnership-for-enterprise-ai",
+    "title": "Hitachi Vantara Doubles Down on Hammerspace to Fuel Enterprise AI",
+    "description": "The expanded deal combines storage and data orchestration technologies to connect distributed enterprise data with AI workloads.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-16T18:48:19.184Z",
+    "published": "Wed, 16 Dec 2026 09:15:36 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
+    "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
+    "description": "It will also let parents and schools use its search engine without Gemini and overviews.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-16T18:48:21.497Z",
+    "published": "Wed, 16 Dec 2026 18:06:54 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/",
+    "title": "NVIDIA CEO Jensen Huang reportedly admitted to more affairs involving foreign women",
+    "description": "It appears he may have had at least two other affairs that he didn&#39;t disclose to Congress.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-16T18:48:21.497Z",
+    "published": "Wed, 16 Dec 2026 18:02:12 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/",
+    "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
+    "description": "This toggle is also coming to Illustrator, InDesign, Premiere and After Effects.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-16T18:48:21.497Z",
+    "published": "Wed, 16 Dec 2026 17:10:53 +0000"
   }
 ]
