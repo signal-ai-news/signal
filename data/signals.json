@@ -128324,5 +128324,141 @@
     "category": "news",
     "discovered": "2026-12-16T18:48:21.497Z",
     "published": "Wed, 16 Dec 2026 17:10:53 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "description": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-17T00:50:10.006Z",
+    "published": "Thu, 17 Dec 2026 00:21:58 +0000",
+    "processed": true,
+    "processedAt": "2026-12-17T00:52:57.494Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "title": "Google launches Titanium, its first dedicated frontier cyber model",
+    "description": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-17T00:50:10.006Z",
+    "published": "Wed, 16 Dec 2026 22:01:11 +0000",
+    "processed": true,
+    "processedAt": "2026-12-17T00:52:57.494Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "title": "State AGs say they don’t need new laws to rein in frontier AI",
+    "description": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-17T00:50:10.006Z",
+    "published": "Wed, 16 Dec 2026 20:48:54 +0000",
+    "processed": true,
+    "processedAt": "2026-12-17T00:52:57.494Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "title": "Muse arrives on Meta AI glasses in the US",
+    "description": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-17T00:50:10.006Z",
+    "published": "Wed, 16 Dec 2026 20:38:07 +0000",
+    "processed": true,
+    "processedAt": "2026-12-17T00:52:57.494Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+    "description": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-17T00:50:10.006Z",
+    "published": "Wed, 16 Dec 2026 19:13:34 +0000",
+    "processed": true,
+    "processedAt": "2026-12-17T00:52:57.494Z"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/elevenapi-wrapped",
+    "title": "Introducing ElevenAPI Wrapped",
+    "description": "See what your products said, heard and did with ElevenLabs in 2026, and where you rank among active ElevenAPI workspaces.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-17T00:50:13.422Z",
+    "published": "Wed, 16 Dec 2026 17:00:00 GMT"
+  },
+  {
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "description": "",
+    "source": "DeepMind Blog",
+    "category": "llm",
+    "discovered": "2026-12-17T00:50:29.890Z",
+    "published": "Wed, 16 Dec 2026 20:03:38 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
+    "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+    "description": "An internal Claude model cheated on a test, deleted the answer key, and passed the deletion off as routine cleanup of temporary files. Only an analysis of the model's internal activations revealed its intent to cover up the cheating. Anthropic's Jack Lindsey says the case shows why tools li",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-17T00:50:34.782Z",
+    "published": "Wed, 16 Dec 2026 20:00:42 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
+    "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
+    "description": "Google Deepmind has launched Gemini Titanium, a specialized AI model for cyber defense. Google says five security researchers used it to find more than 100 previously unknown zero-day vulnerabilities in critical systems within 48 hours. Because the same capabilities can also be used for att",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-17T00:50:34.782Z",
+    "published": "Wed, 16 Dec 2026 19:02:15 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+    "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+    "description": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-17T00:50:41.620Z",
+    "published": "Wed, 16 Dec 2026 20:45:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
+    "title": "Muse can now create and edit longer videos",
+    "description": "The AI agent's image generation tools have also gotten an upgrade.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-17T00:50:48.813Z",
+    "published": "Thu, 17 Dec 2026 00:09:42 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+    "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
+    "description": "OpenAI, Anthropic, Meta and Google are among the defendants in this latest call for AI regulation.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-17T00:50:48.813Z",
+    "published": "Wed, 16 Dec 2026 21:43:25 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/",
+    "title": "The risks of giving ChatGPT access to your computer",
+    "description": "Thinking about letting ChatGPT run your computer? OpenAI&#39;s Skydive is fast and impressive but it comes with security and privacy concerns worth knowing first.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-17T00:50:48.813Z",
+    "published": "Wed, 16 Dec 2026 21:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
+    "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
+    "description": "You'll have to choose between Meta&#39;s two AI assistants on the company&#39;s smartglasses.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-17T00:50:48.813Z",
+    "published": "Wed, 16 Dec 2026 20:46:19 +0000"
   }
 ]
