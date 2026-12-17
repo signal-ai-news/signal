@@ -128587,5 +128587,213 @@
     "category": "news",
     "discovered": "2026-12-17T07:00:46.772Z",
     "published": "Thu, 17 Dec 2026 01:39:32 +0000"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-17T14:05:51.898Z",
+    "published": "Thu, 17 Dec 2026 00:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-17T14:08:38.907Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+    "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+    "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-17T14:05:56.213Z",
+    "published": "Thu, 17 Dec 2026 13:10:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-17T14:08:38.907Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+    "title": "Why is the world so worried about China’s control of rare earths?",
+    "description": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-17T14:05:56.213Z",
+    "published": "Thu, 17 Dec 2026 11:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-17T14:08:38.907Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "title": "These 10 charts show what changed in AI in 2026",
+    "description": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-17T14:05:56.213Z",
+    "published": "Thu, 17 Dec 2026 09:40:09 +0000",
+    "processed": true,
+    "processedAt": "2026-12-17T14:08:38.907Z"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/eleven-lipsync",
+    "title": "Introducing Eleven Lipsync, our first lip sync model",
+    "description": "Add lip sync to dubbed video with one API call. Eleven Lipsync matches every speaker's lips to any audio track.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-17T14:05:58.237Z",
+    "published": "Thu, 17 Dec 2026 17:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-17T14:08:38.907Z"
+  },
+  {
+    "url": "https://towardsdatascience.com/freehand-vs-codex-the-25-per-failure-break-even-for-agent-harnesses/",
+    "title": "Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses",
+    "description": "A December 2026 arXiv paper found Freehand cut cost per task 49.2% across 11 frontier comparisons, but on GPT-6 Sol it passed 5.7 fewer jobs per 100.\nThe post Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-17T14:06:17.006Z",
+    "published": "Thu, 17 Dec 2026 14:00:00 GMT"
+  },
+  {
+    "url": "https://towardsdatascience.com/why-untrained-neural-networks-favor-one-class-even-on-balanced-data/",
+    "title": "Why Untrained Neural Networks Favor One Class Even on Balanced Data",
+    "description": "ReLU, max pooling, and norm placement set how biased a fresh model is, and the edge-of-chaos initializations that train best sit inside biased phases.\nThe post Why Untrained Neural Networks Favor One Class Even on Balanced Data appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-17T14:06:17.006Z",
+    "published": "Thu, 17 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+    "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+    "description": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help optimize it",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-17T14:06:17.994Z",
+    "published": "Thu, 17 Dec 2026 12:47:00 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+    "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
+    "description": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conventional script failed. That mea",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-17T14:06:17.994Z",
+    "published": "Thu, 17 Dec 2026 12:03:01 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
+    "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
+    "description": "Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live. Duplex 1 does away with strict turn-taking and processes audio, video, and its own speech in parallel. According to Artificial Analysis, that puts the model in first place on the Spe",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-17T14:06:17.994Z",
+    "published": "Thu, 17 Dec 2026 11:56:38 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
+    "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
+    "description": "Google is paying $1 billion in an FTC settlement, the largest penalty ever for violating children's online privacy rules in the US. The company will now let schools and parents choose an AI-free version of Google Search. The FTC also alleges that Google activated the Gemini chatbot for acco",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-17T14:06:17.994Z",
+    "published": "Thu, 17 Dec 2026 10:49:51 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+    "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+    "description": "Internal US documents show that a smuggling network diverted at least $1.2 billion worth of AI chips to China through Taiwan, including Nvidia's Blackwell Ultra processors, which were subject to a strict export ban. According to the reports, the US Commerce Department under Howard Lutnick w",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-17T14:06:17.994Z",
+    "published": "Thu, 17 Dec 2026 10:27:01 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
+    "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
+    "description": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images.\nThe article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The Decoder.",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-17T14:06:17.994Z",
+    "published": "Thu, 17 Dec 2026 09:33:28 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+    "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+    "description": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-17T14:06:23.612Z",
+    "published": "Thu, 17 Dec 2026 11:45:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+    "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+    "description": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-17T14:06:23.612Z",
+    "published": "Thu, 17 Dec 2026 10:00:00 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
+    "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
+    "description": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31.\nThe post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support appeared first on",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-17T14:06:25.827Z",
+    "published": "Thu, 17 Dec 2026 09:25:17 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/cognizant-teams-up-with-vodafone-business-to-deliver-ai-services-in-uk",
+    "title": "Cognizant Teams Up With Vodafone Business to Deliver AI Services in UK",
+    "description": "Vodafone Business will contribute its expertise in connectivity, cloud and security, while Cognizant will bring its technology, data and AI capabilities.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-17T14:06:28.438Z",
+    "published": "Thu, 17 Dec 2026 10:43:08 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/kyndryl-partners-with-claude-mythos-for-ai-led-offensive-security-service",
+    "title": "Kyndryl Partners With Claude Mythos For AI-Led Offensive Security Service",
+    "description": "The enterprise technology service provider said the collaboration will help customers find and fix vulnerabilities across infrastructure, applications and AI",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-17T14:06:28.438Z",
+    "published": "Thu, 17 Dec 2026 08:49:39 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/cert-ins-cyber-drill-brings-together-over-400-bfsi-companies-to-fight-ai-driven-threats",
+    "title": "After AI Agent Warnings, CERT-In Tests Cyber Readiness With 400+ BFSI Firms",
+    "description": "The drill used simulated cyber incidents to assess the preparedness of financial institutions and test their incident response capabilities against emerging",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-17T14:06:28.438Z",
+    "published": "Thu, 17 Dec 2026 08:41:52 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/openais-gpt-63-astra-makes-anthropic-look-ridiculously-expensive",
+    "title": "OpenAI’s GPT-6.3 Astra Makes Anthropic Look Ridiculously Expensive",
+    "description": "GPT-6.3 Astra gives OpenAI a stronger position in coding and agentic AI, two areas where Anthropic has been competing aggressively.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-17T14:06:28.438Z",
+    "published": "Thu, 17 Dec 2026 08:33:02 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2348841/apple-new-products-services-2027/",
+    "title": "The new Apple products and services you can expect in 2027",
+    "description": "In 2026, Apple released its first foldable iPhone, debuted Siri AI and brought OLED to the iPad Mini, among others. Next year looks like it&#39;ll be even bigger.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-17T14:06:30.586Z",
+    "published": "Thu, 17 Dec 2026 13:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2348055/what-to-expect-at-ces-2027/",
+    "title": "What to expect at CES 2027",
+    "description": "Expect to see more AI hardware, huge TVs and a few robots in Las Vegas.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-17T14:06:30.586Z",
+    "published": "Thu, 17 Dec 2026 13:00:00 +0000"
   }
 ]
