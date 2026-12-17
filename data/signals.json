@@ -128460,5 +128460,132 @@
     "category": "news",
     "discovered": "2026-12-17T00:50:48.813Z",
     "published": "Wed, 16 Dec 2026 20:46:19 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "description": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-17T07:00:17.543Z",
+    "published": "Thu, 17 Dec 2026 04:53:24 +0000",
+    "processed": true,
+    "processedAt": "2026-12-17T07:02:55.471Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "description": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-17T07:00:17.543Z",
+    "published": "Thu, 17 Dec 2026 01:09:22 +0000",
+    "processed": true,
+    "processedAt": "2026-12-17T07:02:55.471Z"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+    "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
+    "description": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens.\nThe post Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security D",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-17T07:00:42.708Z",
+    "published": "Thu, 17 Dec 2026 05:25:14 +0000",
+    "processed": true,
+    "processedAt": "2026-12-17T07:02:55.471Z"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/16/best-ai-decision-models/",
+    "title": "Best AI Decision Models in 2026: 10 Models Ranked and Compared",
+    "description": "We rank the 10 best AI decision models of 2026 by independent Decision Index score. The guide compares GLiDE v1.3, Gemini Decision 2, SubQ Snap 1.3, Bison-1, Jev and others on speed, cost and open weights.\nThe post Best AI Decision Models in 2026: 10 Models Ranked and Compared appeared first on Mark",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-17T07:00:42.708Z",
+    "published": "Thu, 17 Dec 2026 02:26:09 +0000",
+    "processed": true,
+    "processedAt": "2026-12-17T07:02:55.471Z"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
+    "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
+    "description": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output.\nThe post Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-17T07:00:42.708Z",
+    "published": "Thu, 17 Dec 2026 01:08:19 +0000",
+    "processed": true,
+    "processedAt": "2026-12-17T07:02:55.471Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/the-ai-and-tech-takeovers-that-never-happened-in-2026",
+    "title": "From Meta’s Manus Unwind to Tesla–SpaceX Deadlock: 9 AI Deals That Fell Apart in 2026",
+    "description": "Across AI, chips, robotics, and cloud computing, several major deals fell apart in 2026. That reveals how much M&A in AI has changed.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-17T07:00:44.375Z",
+    "published": "Thu, 17 Dec 2026 06:48:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/ce-info-systems-takes-mappls-beyond-maps-with-3d-world-ai-platform",
+    "title": "MapmyIndia Maker Launches 3D AI World Platform on Mappls",
+    "description": "Mappls World combines a 3D digital representation of the Earth with navigation tools and APIs for developers. It is initially rolling it out on the web.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-17T07:00:44.375Z",
+    "published": "Thu, 17 Dec 2026 06:22:52 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/arm-anthropic-expand-ai-standard-for-robotics-and-industrial-automation",
+    "title": "Arm, Anthropic Expand AI Standard for Robotics and Industrial Automation",
+    "description": "The Model Hardware Standard will help AI agents connect with and control devices across robotics, manufacturing and industrial environments.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-17T07:00:44.375Z",
+    "published": "Thu, 17 Dec 2026 06:09:55 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/google-launches-gemini-titanium-to-outsmart-cybercriminals",
+    "title": "Google Launches Gemini Titanium to Outsmart Cybercriminals",
+    "description": "The model discovered 140 previously unknown vulnerabilities in Chromium during testing by Google's Chrome security team.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-17T07:00:44.375Z",
+    "published": "Thu, 17 Dec 2026 05:58:32 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/characterais-25-million-bankruptcy-sale-gets-court-nod-despite-data-concerns",
+    "title": "Character.AI's $25 Million Bankruptcy Sale Gets Court Nod Despite Data Concerns",
+    "description": "A US bankruptcy judge approved the sale to Octave-backed Smirks and Pangs, rejecting a competing $40 million offer over regulatory risks.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-17T07:00:44.375Z",
+    "published": "Thu, 17 Dec 2026 05:24:46 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/gcc/gcc-hiring-by-sector-2026",
+    "title": "Pharma, Logistics and Banks Led GCC Hiring Momentum in 2026",
+    "description": "How GCC hiring in India compared across industries in 2026: technology, BFSI, industrial, pharma, retail and logistics, from GCC Explorer job ad data.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-17T07:00:44.375Z",
+    "published": "Thu, 17 Dec 2026 04:30:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/databricks-hits-8-bn-revenue-run-rate-raises-4-bn-at-236-bn-valuation",
+    "title": "Databricks Hits $8 Bn Revenue Run-Rate, Raises $4 Bn at $236 Bn Valuation",
+    "description": "The company will use the capital to fund two AI offerings: Genie, an autonomous enterprise agent, and Unity Ontology, an open context layer connecting business",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-17T07:00:44.375Z",
+    "published": "Thu, 17 Dec 2026 04:10:28 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
+    "title": "The Justice Department was targeted in an AI-powered cyberattack",
+    "description": "The Department of Justice has confirmed that it suffered a breach affecting a &#39;legacy system that was being decommissioned.&#39;",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-17T07:00:46.772Z",
+    "published": "Thu, 17 Dec 2026 01:39:32 +0000"
   }
 ]
