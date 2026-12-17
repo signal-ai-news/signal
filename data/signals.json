@@ -129057,5 +129057,276 @@
     "category": "news",
     "discovered": "2026-12-17T19:13:55.739Z",
     "published": "Thu, 17 Dec 2026 15:52:20 +0000"
+  },
+  {
+    "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-17T22:59:20.276Z",
+    "published": "Thu, 17 Dec 2026 22:51:03 GMT",
+    "processed": true,
+    "processedAt": "2026-12-17T23:02:06.242Z"
+  },
+  {
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-17T22:59:20.276Z",
+    "published": "Thu, 17 Dec 2026 19:24:18 GMT",
+    "processed": true,
+    "processedAt": "2026-12-17T23:02:06.242Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "description": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-17T22:59:21.362Z",
+    "published": "Thu, 17 Dec 2026 22:16:36 +0000",
+    "processed": true,
+    "processedAt": "2026-12-17T23:02:06.242Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "description": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-17T22:59:21.362Z",
+    "published": "Thu, 17 Dec 2026 20:58:38 +0000",
+    "processed": true,
+    "processedAt": "2026-12-17T23:02:06.242Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "description": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-17T22:59:21.362Z",
+    "published": "Thu, 17 Dec 2026 20:52:29 +0000",
+    "processed": true,
+    "processedAt": "2026-12-17T23:02:06.242Z"
+  },
+  {
+    "url": "https://unemploymentlabs.com/checkpoint-forensics-2",
+    "title": "Checkpoint Forensics 2: Blackwell Clusters, Disguised B300s, 6 Chinese AI Labs",
+    "description": "Article URL: https://unemploymentlabs.com/checkpoint-forensics-2\nComments URL: https://news.ycombinator.com/item?id=50944030\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-17T22:59:26.904Z",
+    "published": "Thu, 17 Dec 2026 22:41:26 +0000"
+  },
+  {
+    "url": "https://aiautomationforbeginners.com",
+    "title": "Show HN: A free starter kit for getting real use from AI at work (no coding)",
+    "description": "Article URL: https://aiautomationforbeginners.com\nComments URL: https://news.ycombinator.com/item?id=50943866\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-17T22:59:26.904Z",
+    "published": "Thu, 17 Dec 2026 22:29:19 +0000"
+  },
+  {
+    "url": "https://opentools.ai/news/google-workspace-mcp-requirement-february-2027-ai-agents-gmail-drive-30-day-rule-guide",
+    "title": "Google Workspace will force outside AI agents onto its MCP servers on Feb 1,2027",
+    "description": "Article URL: https://opentools.ai/news/google-workspace-mcp-requirement-february-2027-ai-agents-gmail-drive-30-day-rule-guide\nComments URL: https://news.ycombinator.com/item?id=50943616\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-17T22:59:26.904Z",
+    "published": "Thu, 17 Dec 2026 22:12:06 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50943354",
+    "title": "Ask HN: Is true privacy shot with AI?",
+    "description": "With some of the recent advancements of AI with the latest GPT model, is privacy even possible.  It can see what we text on phones, read lips. On top of that there constant stream of vulnerabilities even if you had the most up to date software there might be a zero day lurking.   What are things we",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-17T22:59:26.904Z",
+    "published": "Thu, 17 Dec 2026 21:54:39 +0000"
+  },
+  {
+    "url": "https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
+    "title": "AI cyberattacks will be good for software engineers",
+    "description": "Article URL: https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/\nComments URL: https://news.ycombinator.com/item?id=50943333\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-17T22:59:26.904Z",
+    "published": "Thu, 17 Dec 2026 21:53:32 +0000"
+  },
+  {
+    "url": "https://conjectures.claude.com/",
+    "title": "Claude Conjectures",
+    "description": "Article URL: https://conjectures.claude.com/\nComments URL: https://news.ycombinator.com/item?id=50943256\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-17T22:59:26.904Z",
+    "published": "Thu, 17 Dec 2026 21:46:55 +0000"
+  },
+  {
+    "url": "https://www.bbc.com/news/articles/c6kg7leedxvlo",
+    "title": "'Deepfake' among 100 new AI terms developed for British Sign Language (BSL)",
+    "description": "Article URL: https://www.bbc.com/news/articles/c6kg7leedxvlo\nComments URL: https://news.ycombinator.com/item?id=50943219\nPoints: 4\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-17T22:59:26.904Z",
+    "published": "Thu, 17 Dec 2026 21:43:56 +0000"
+  },
+  {
+    "url": "https://github.com/rodispantelis/AFAIA",
+    "title": "Afaia: Agentic Framework for AI-Driven Analysis",
+    "description": "Article URL: https://github.com/rodispantelis/AFAIA\nComments URL: https://news.ycombinator.com/item?id=50943190\nPoints: 2\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-17T22:59:26.904Z",
+    "published": "Thu, 17 Dec 2026 21:42:18 +0000"
+  },
+  {
+    "url": "https://whoismarshall.com/",
+    "title": "Marshall AI",
+    "description": "Article URL: https://whoismarshall.com/\nComments URL: https://news.ycombinator.com/item?id=50943189\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-17T22:59:26.904Z",
+    "published": "Thu, 17 Dec 2026 21:42:17 +0000"
+  },
+  {
+    "url": "https://www.geekwire.com/2026/googles-ai-traffic-light-project-now-covers-44-seattle-intersections-saving-drivers-86k-hours-a-year/",
+    "title": "Google's AI traffic light project now covers 44 Seattle intersections",
+    "description": "Article URL: https://www.geekwire.com/2026/googles-ai-traffic-light-project-now-covers-44-seattle-intersections-saving-drivers-86k-hours-a-year/\nComments URL: https://news.ycombinator.com/item?id=50943101\nPoints: 1\n# Comments: 4",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-17T22:59:26.904Z",
+    "published": "Thu, 17 Dec 2026 21:34:12 +0000"
+  },
+  {
+    "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+    "title": "AI companies said the quiet part out loud",
+    "description": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud\nComments URL: https://news.ycombinator.com/item?id=50943084\nPoints: 102\n# Comments: 93",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-17T22:59:26.904Z",
+    "published": "Thu, 17 Dec 2026 21:33:07 +0000"
+  },
+  {
+    "url": "https://github.com/michael-sumner/remove-googsrc-ai-uk-chrome-extension",
+    "title": "Open-Source: Remove ?googsrc=AI-UK from URL Chrome extension",
+    "description": "Article URL: https://github.com/michael-sumner/remove-googsrc-ai-uk-chrome-extension\nComments URL: https://news.ycombinator.com/item?id=50942968\nPoints: 1\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-17T22:59:26.904Z",
+    "published": "Thu, 17 Dec 2026 21:24:18 +0000"
+  },
+  {
+    "url": "https://agentid.live",
+    "title": "AgentID – Shared MCP rooms where Claude Code and Codex hand off work",
+    "description": "Article URL: https://agentid.live\nComments URL: https://news.ycombinator.com/item?id=50942943\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-17T22:59:26.904Z",
+    "published": "Thu, 17 Dec 2026 21:23:12 +0000"
+  },
+  {
+    "url": "https://www.ynab.com/whats-new/connect-ynab-to-chatgpt-claude-gemini",
+    "title": "Connect YNAB to ChatGPT, Claude, and Gemini",
+    "description": "Article URL: https://www.ynab.com/whats-new/connect-ynab-to-chatgpt-claude-gemini\nComments URL: https://news.ycombinator.com/item?id=50942678\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-17T22:59:26.904Z",
+    "published": "Thu, 17 Dec 2026 21:04:02 +0000"
+  },
+  {
+    "url": "https://baremetalbrawl.co.uk/",
+    "title": "Bare Metal Brawl- Deterministic 16bit robot arena where your LLM designs the bot",
+    "description": "Article URL: https://baremetalbrawl.co.uk/\nComments URL: https://news.ycombinator.com/item?id=50942662\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-17T22:59:26.904Z",
+    "published": "Thu, 17 Dec 2026 21:02:53 +0000"
+  },
+  {
+    "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
+    "title": "Justice Department Hit in AI-Powered Cyberattack Wave",
+    "description": "Article URL: https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/\nComments URL: https://news.ycombinator.com/item?id=50942498\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-17T22:59:26.904Z",
+    "published": "Thu, 17 Dec 2026 20:51:20 +0000"
+  },
+  {
+    "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
+    "title": "AI 10x in 2027",
+    "description": "Article URL: https://blog.eladgil.com/p/ai-10x-in-2027\nComments URL: https://news.ycombinator.com/item?id=50942409\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-17T22:59:26.904Z",
+    "published": "Thu, 17 Dec 2026 20:46:20 +0000"
+  },
+  {
+    "url": "https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57",
+    "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales",
+    "description": "Article URL: https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57\nComments URL: https://news.ycombinator.com/item?id=50942384\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-17T22:59:26.904Z",
+    "published": "Thu, 17 Dec 2026 20:44:01 +0000"
+  },
+  {
+    "url": "https://github.com/bhanuprassad/lifefetch",
+    "title": "Show HN: Lifefetch, a Rust fetch CLI for hardware era and local LLM fit",
+    "description": "Article URL: https://github.com/bhanuprassad/lifefetch\nComments URL: https://news.ycombinator.com/item?id=50942369\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-17T22:59:26.904Z",
+    "published": "Thu, 17 Dec 2026 20:43:28 +0000"
+  },
+  {
+    "url": "https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/",
+    "title": "Could There Be Just Six Months Before the AI Takeover Begins?",
+    "description": "Article URL: https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/\nComments URL: https://news.ycombinator.com/item?id=50941954\nPoints: 3\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-17T22:59:26.904Z",
+    "published": "Thu, 17 Dec 2026 20:18:32 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+    "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+    "description": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-17T22:59:51.714Z",
+    "published": "Thu, 17 Dec 2026 21:19:42 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/",
+    "title": "NYC passes bill limiting Amazon's control over delivery drivers",
+    "description": "The company says the new law will raise prices and force it to serve customers from outside the city.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-17T22:59:58.317Z",
+    "published": "Thu, 17 Dec 2026 22:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/",
+    "title": "Faraday Future is selling its EV business to focus on 'Physical AI'",
+    "description": "The company chased EV hype for 12 years with few results.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-17T22:59:58.317Z",
+    "published": "Thu, 17 Dec 2026 20:17:58 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
+    "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
+    "description": "Chat with Claude in more languages or quickly dictate text in this update.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-17T22:59:58.317Z",
+    "published": "Thu, 17 Dec 2026 19:05:41 +0000"
   }
 ]
