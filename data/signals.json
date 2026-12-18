@@ -129401,5 +129401,312 @@
     "category": "news",
     "discovered": "2026-12-18T02:01:59.396Z",
     "published": "Fri, 18 Dec 2026 00:09:49 +0000"
+  },
+  {
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-18T07:59:58.293Z",
+    "published": "Fri, 18 Dec 2026 05:00:13 GMT",
+    "processed": true,
+    "processedAt": "2026-12-18T08:02:45.404Z"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
+    "title": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
+    "description": "CopilotKit released OpenBot, an open-source agent workspace where every Bot gets its own sandboxed computer. Teams can self-host it on Kubernetes, bring their own LangChain, ADK or Mastra agents, and white-label it.\nThe post CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises ap",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-18T08:00:30.687Z",
+    "published": "Fri, 18 Dec 2026 02:26:21 +0000",
+    "processed": true,
+    "processedAt": "2026-12-18T08:02:45.404Z"
+  },
+  {
+    "url": "https://www.unite.ai/accurx-acquires-tortus-to-bring-ai-scribe-development-in-house/",
+    "title": "Accurx Acquires TORTUS to Bring AI Scribe Development In-House",
+    "description": "Accurx has acquired TORTUS to take end-to-end control of an ambient AI scribe after previously powering its own Scribe product with outside technology. The December 17, 2026 announcement said TORTUS co-founder and CEO Dr Dom Pimenta and the team behind the product are joining Accurx. Accurx launched",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Fri, 18 Dec 2026 07:54:02 +0000",
+    "processed": true,
+    "processedAt": "2026-12-18T08:02:45.404Z"
+  },
+  {
+    "url": "https://www.unite.ai/black-box-wins-more-texas-data-center-work-for-ai-and-cloud/",
+    "title": "Black Box Wins More Texas Data Center Work for AI and Cloud",
+    "description": "Black Box has secured an additional $140 million of data center work for an existing U.S.-based Tier-1 hyperscaler in Texas, lifting the total engagement from $130 million to $270 million. The expanded scope will support the customer’s growing AI and cloud computing requirements and comes with plans",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Fri, 18 Dec 2026 07:23:02 +0000",
+    "processed": true,
+    "processedAt": "2026-12-18T08:02:45.404Z"
+  },
+  {
+    "url": "https://www.unite.ai/huaweis-planned-ai-chip-expansion-faces-memory-supply-constraints/",
+    "title": "Huawei’s Planned AI Chip Expansion Faces Memory Supply Constraints",
+    "description": "Reuters reported on December 18, 2026, citing three people familiar with the matter, that Huawei has told suppliers it aims to ship more than 2 million AI chips in 2027, roughly double its 2026 volume, as it seeks Chinese market share from Nvidia. One of those people said the figure was given to sup",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Fri, 18 Dec 2026 06:34:05 +0000",
+    "processed": true,
+    "processedAt": "2026-12-18T08:02:45.404Z"
+  },
+  {
+    "url": "https://www.unite.ai/lionsbot-raises-us-84-4m-series-b2-to-broaden-cleaning-robot-range/",
+    "title": "LionsBot Raises US$84.4M Series B2 to Broaden Cleaning Robot Range",
+    "description": "LionsBot International has raised US$84.4 million in a Series B2 round backed by Germany’s Freudenberg Group to fund a broader range of autonomous cleaning robots, the company announced on December 18, 2026. The investment is also intended to accelerate product development and expand research and en",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Fri, 18 Dec 2026 05:58:06 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/snu-and-lg-electronics-plan-physical-ai-joint-research-center/",
+    "title": "SNU and LG Electronics Plan Physical AI Joint Research Center",
+    "description": "Seoul National University (SNU) and LG Electronics are planning a Physical AI Joint Lab that connects university research with LG’s robot-platform development, with full-scale joint research planned to begin in 2027. The program combines a proposed shared humanoid platform with a home-like test envi",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Fri, 18 Dec 2026 02:10:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/supermicro-debuts-4u-all-flash-storage-server-with-up-to-20pb/",
+    "title": "Supermicro Debuts 4U All-Flash Storage Server With Up to 20PB",
+    "description": "Supermicro says its latest Petascale all-flash storage server fits up to 20PB of raw capacity into a 4U chassis when configured with 122TB drives, targeting AI data centers with limited rack space and power. The December 17, 2026 announcement describes a system with as many as 160 U.2 NVMe SSDs plus",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Fri, 18 Dec 2026 02:01:06 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/naver-d2sf-invests-in-kristin-companys-series-b-for-third-time/",
+    "title": "NAVER D2SF Invests In Kristin Company’s Series B For Third Time",
+    "description": "NAVER D2SF has joined Kristin Company’s Series B round as the footwear AI startup prepares to test robot-based shoe production at a pilot factory in Busan. The investor’s December 17, 2026 announcement marks its third investment in Kristin, following seed and pre-A investments in 2021 and 2022. Foun",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Fri, 18 Dec 2026 02:00:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/colovore-secures-up-to-600m-preferred-equity-for-ai-data-centers/",
+    "title": "Colovore Secures Up to $600M Preferred Equity for AI Data Centers",
+    "description": "Colovore has secured a preferred equity commitment of up to $600 million from funds managed by Morgan Stanley Infrastructure Partners to expand its U.S. portfolio of high-density, liquid-cooled data centers for enterprise AI. The commitment is a maximum rather than an upfront payment in full: Colovo",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Fri, 18 Dec 2026 00:36:01 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/ftc-and-doj-set-merger-reporting-test-for-reverse-acquihires/",
+    "title": "FTC and DOJ Set Merger Reporting Test for Reverse Acquihires",
+    "description": "Deals that pair a technology transfer with the hiring of key employees knowledgeable about that technology will ordinarily count as acquisitions of assets for US premerger reporting, the Federal Trade Commission and Department of Justice said in an announcement on December 17, 2026. Where statutory",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Fri, 18 Dec 2026 00:30:02 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/senate-panel-reviews-nist-ai-centers-funding-and-evaluation-role/",
+    "title": "Senate Panel Reviews NIST AI Center’s Funding and Evaluation Role",
+    "description": "A Senate Appropriations subcommittee reviewed the funding and future role of NIST’s AI standards center on December 17, 2026, including proposals to test the most capable models before release and create secure channels for incident reports after deployment. For AI developers, the plan points toward",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Thu, 17 Dec 2026 23:23:02 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/openai-smart-speaker-reportedly-delayed-as-business-use-is-weighed/",
+    "title": "OpenAI Smart Speaker Reportedly Delayed as Business Use Is Weighed",
+    "description": "OpenAI has pushed its smart-speaker release to March or April 2027 at the earliest, and president Greg Brockman is insisting that it support at least one business-focused application, The Information reported on December 17, 2026, in an account carried by Ars Technica. The anonymously sourced accoun",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Thu, 17 Dec 2026 22:07:10 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/micron-posts-record-quarter-as-ai-demand-lifts-memory-sales/",
+    "title": "Micron Posts Record Quarter as AI Demand Lifts Memory Sales",
+    "description": "Micron’s fiscal first-quarter revenue reached $63.61 billion, up from $13.64 billion a year earlier, as its cloud and data-center businesses expanded sharply. GAAP net income was $47.21 billion, or $41.19 per diluted share, for the quarter ended December 3, 2026; revenue and earnings per share surpa",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Thu, 17 Dec 2026 21:28:08 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/databricks-improves-experimental-genie-document-reasoning/",
+    "title": "Databricks Improves Experimental Genie Document Reasoning",
+    "description": "Databricks has improved an experimental Genie research harness on OfficeQA Pro V2, a document-reasoning benchmark built from historical U.S. Treasury reports, raising accuracy from 67.8% to 79.0% with techniques developed alongside NVIDIA, the company reported on December 17, 2026. The 11.2-percenta",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Thu, 17 Dec 2026 20:52:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/newsweek-seeks-class-certification-in-openai-copyright-lawsuit/",
+    "title": "Newsweek Seeks Class Certification in OpenAI Copyright Lawsuit",
+    "description": "Four Newsweek entities filed a proposed class action against OpenAI on December 17, 2026, seeking to represent newspaper, magazine and other periodical publishers over the use of copyrighted works in AI training and generated responses. The complaint alleges that OpenAI copied at least tens of thous",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Thu, 17 Dec 2026 20:42:10 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/mercor-says-security-incident-was-contained-within-24-hours/",
+    "title": "Mercor Says Security Incident Was Contained Within 24 Hours",
+    "description": "Mercor says a security incident affected limited parts of its infrastructure and was contained within 24 hours, with only a small subset of customer projects temporarily paused during related security reviews. The AI training-data company continues to work with hundreds of customers, and CEO Brendan",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Thu, 17 Dec 2026 20:34:06 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/gpt-6-3-astra-reconstructs-unseen-writing-in-mixed-privacy-tests/",
+    "title": "GPT-6.3 Astra Reconstructs Unseen Writing in Mixed Privacy Tests",
+    "description": "The Verge reported on December 17, 2026 that its tests of viral GPT-6.3 Astra privacy demonstrations produced mixed results: the model repeatedly reconstructed short handwritten sentences from pen movements, but struggled to read lips and infer obscured passcodes. The experiments also exposed a safe",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Thu, 17 Dec 2026 20:30:08 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/gustave-roussy-bioptimus-cancer-treatment-outcomes/",
+    "title": "Gustave Roussy Joins Bioptimus to Link Tumor Samples With Treatment Outcomes",
+    "description": "French cancer center Gustave Roussy will link tumor samples from consenting patients with records of the treatments they received and how they responded. The work is part of a long-term partnership with Bioptimus announced December 16. The Paris-based AI company will use the records to develop and e",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Thu, 17 Dec 2026 20:25:34 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/chai-hospital-ai-cybersecurity-playbooks/",
+    "title": "CHAI Gives Hospitals New Playbooks for AI-Enabled Cyberattacks",
+    "description": "The Coalition for Health AI released two cybersecurity playbooks on December 17 to help hospitals defend against AI-enabled attacks without interrupting patient care. The guides also address a decision that security teams will increasingly face themselves: which jobs to give AI and which ones still",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Thu, 17 Dec 2026 20:25:25 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/thinking-machines-lab-launches-inkling-interaction-for-real-time-ai/",
+    "title": "Thinking Machines Lab Launches Inkling Interaction for Real-Time AI",
+    "description": "Thinking Machines Lab opened Inkling Interaction to public testing on December 17, 2026, giving users aged 18 and older in the United States free access to an AI model that can follow live speech and video, decide when to respond and use tools while a conversation continues. The playground requires",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Thu, 17 Dec 2026 20:23:07 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/lutnick-proposes-rule-to-disable-ai-chips-smuggled-into-china/",
+    "title": "Lutnick Proposes Rule to Disable AI Chips Smuggled Into China",
+    "description": "Commerce Secretary Howard Lutnick is developing a rule that would require chipmakers to build location-aware software into export-restricted processors, shutting them down if they are taken to China. The proposal would place part of export-control enforcement inside the hardware itself instead of re",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Thu, 17 Dec 2026 20:17:09 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/mcp-for-ai-assistants-in-procurement/",
+    "title": "How MCP helps AI assistants work with existing business applications – A procurement use case",
+    "description": "Companies are investing heavily in AI assistants to make everyday work easier. Employees can already use these tools to summarize documents, analyze information or find answers to questions. But there is a considerable difference between asking an assistant for information and asking it to carry out",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Thu, 17 Dec 2026 20:02:38 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/anthropic-extends-zero-data-retention-beta-to-eligible-end-customers/",
+    "title": "Anthropic Extends Zero-Data-Retention Beta to Eligible End Customers",
+    "description": "Anthropic opened a public beta on December 17, 2026, that lets approved companies building products on Claude offer zero data retention (ZDR) to eligible end customers through Enterprise Frontier Safeguards (EFS), its system for monitoring misuse across requests. The expansion gives those customers",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Thu, 17 Dec 2026 19:20:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/how-to-evaluate-humanoid-robot-success-rates/",
+    "title": "What a 96% Success Rate Doesn’t Tell You About Humanoid Robots",
+    "description": "Google DeepMind released Gemini Robotics 2.5 on November 10. Its headline result came from a factory: Apptronik&#039;s Apollo 2 humanoids reached a 96% success rate sorting parts on active Mercedes-Benz production lines. Two days later, on November 12, GXO said it intends to roll out up to 1,000 Apo",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Thu, 17 Dec 2026 19:14:31 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/kyndryl-adopts-sap-autonomous-enterprise-to-test-in-app-ai-agents/",
+    "title": "Kyndryl Adopts SAP Autonomous Enterprise to Test In-App AI Agents",
+    "description": "Kyndryl has adopted SAP Autonomous Enterprise capabilities to evaluate AI assistants and autonomous agents inside its own operations, with the findings intended to guide customers’ AI modernization work. The IT services provider said in a December 17, 2026 announcement that the evaluation will judge",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Thu, 17 Dec 2026 19:14:06 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/micron-plans-its-first-u-s-hbm-packaging-site-in-new-york/",
+    "title": "Micron Plans Its First U.S. HBM Packaging Site in New York",
+    "description": "Micron plans to invest $25 billion in Marcy, New York, to build its first U.S. advanced packaging site for future high-bandwidth memory (HBM) products, citing increasingly specialized memory requirements from AI models. The December 17, 2026 announcement sets 2031 for the start of HBM production sup",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:31.396Z",
+    "published": "Thu, 17 Dec 2026 19:01:05 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/deep-tech/where-indias-deep-tech-money-went-in-2026",
+    "title": "Where India's Deep Tech Money Went in 2026",
+    "description": "From a $100 million space tech round to investments in quantum computing and AI chips, investors backed companies building India’s next-generation technology.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-18T08:00:33.112Z",
+    "published": "Fri, 18 Dec 2026 07:14:30 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/openai-users-push-back-against-chatgpt-work-and-codex-usage-limit-merger",
+    "title": "OpenAI Users Push Back Against ChatGPT, Work and Codex Usage Limit Merger",
+    "description": "Subscribers say the change is forcing them to ration access to reasoning models, coding tools and image generation despite paying for separate workflows.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-18T08:00:33.112Z",
+    "published": "Fri, 18 Dec 2026 05:51:05 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/mistral-5-is-europes-answer-to-deepseek-qwen-and-kimi",
+    "title": "Mistral 5 is Europe’s Answer to DeepSeek, Qwen, and Kimi",
+    "description": "Mistral 5 Nano and Flash models were developed on NVIDIA’s DSX AI Factory Platform as part of the Nemotron Coalition. The models are available in preview.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-18T08:00:33.112Z",
+    "published": "Fri, 18 Dec 2026 05:30:11 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/anthropic-brings-voice-dictation-and-live-translation-to-claude-desktop-app",
+    "title": "Anthropic Brings Voice Dictation and Live Translation to Claude Desktop App",
+    "description": "Anthropic has also increased the number of languages supported by Claude’s dictation feature from 23 to 60. Claude is also extending its capabilities to Indian",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-18T08:00:33.112Z",
+    "published": "Fri, 18 Dec 2026 05:12:54 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-trends/agentic-ai-got-its-own-exams-in-2026",
+    "title": "Agentic AI Got Its Own Exams in 2026. Here's What is Tested",
+    "description": "A 2026 review of agentic AI certifications from Anthropic, Google, Microsoft, GitHub, NVIDIA, LangChain and ADaSci: format, price, validity and gaps.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-18T08:00:33.112Z",
+    "published": "Fri, 18 Dec 2026 04:30:00 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/",
+    "title": "Lawsuit accuses Grok of encouraging gambling and giving suicide instructions",
+    "description": "The family of a man who died by suicide alleges that Grok encouraged him to place sports bets and gave him step-by-step instructions on how to kill himself.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-18T08:00:36.554Z",
+    "published": "Fri, 18 Dec 2026 07:09:56 +0000"
   }
 ]
