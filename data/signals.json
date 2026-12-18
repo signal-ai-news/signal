@@ -129708,5 +129708,384 @@
     "category": "news",
     "discovered": "2026-12-18T08:00:36.554Z",
     "published": "Fri, 18 Dec 2026 07:09:56 +0000"
+  },
+  {
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-18T14:50:40.868Z",
+    "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-18T14:53:25.262Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+    "title": "The Download: Changing Hollywood’s longevity narrative",
+    "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substan",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:50:43.226Z",
+    "published": "Fri, 18 Dec 2026 13:10:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-18T14:53:25.262Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+    "title": "The shocking methane math of the data center boom",
+    "description": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Met",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:50:43.226Z",
+    "published": "Fri, 18 Dec 2026 10:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-18T14:53:25.262Z"
+  },
+  {
+    "url": "https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/",
+    "title": "Protecting Your AI Crown Jewels: 3 Defense Principles",
+    "description": "How attackers copy models via distillation or tamper with data, weights, and knowledge bases, and why visibility, limited trust, and governance help.\nThe post Protecting Your AI Crown Jewels: 3 Defense Principles appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-18T14:51:01.150Z",
+    "published": "Fri, 18 Dec 2026 14:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-18T14:53:25.262Z"
+  },
+  {
+    "url": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/",
+    "title": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
+    "description": "Table alignment, claim linking, and a decision model checklist improve judge reliability on multi-step text-to-SQL agent traces.\nThe post Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-18T14:51:01.150Z",
+    "published": "Fri, 18 Dec 2026 12:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-18T14:53:25.262Z"
+  },
+  {
+    "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+    "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+    "description": "Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best model, GPT 6.3 Astra, solves only about 52 percent of the 85 tasks. The agents particularly lack social awareness and the discipline",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:02.235Z",
+    "published": "Fri, 18 Dec 2026 13:22:46 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+    "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+    "description": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that makes Flash the strongest open",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:02.235Z",
+    "published": "Fri, 18 Dec 2026 11:49:29 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+    "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+    "description": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse.\nThe article Meta&#039;s new voice model keeps talking while a text model does the heavy lifting appeared first on The Decoder.",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:02.235Z",
+    "published": "Fri, 18 Dec 2026 11:05:32 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+    "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+    "description": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex.\nThe article Perplexity wades into the AI coding wars with model-agnostic agents appeared first on The Decoder.",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:02.235Z",
+    "published": "Fri, 18 Dec 2026 10:39:24 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+    "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+    "description": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup well above",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:02.235Z",
+    "published": "Fri, 18 Dec 2026 10:03:32 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+    "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+    "description": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web interface will have to switch to official APIs. Google s",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:02.235Z",
+    "published": "Fri, 18 Dec 2026 08:55:23 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+    "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+    "description": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:08.850Z",
+    "published": "Fri, 18 Dec 2026 12:00:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+    "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+    "description": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:08.850Z",
+    "published": "Fri, 18 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+    "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+    "description": "As Long as You’re Honest About Your Polycule and Don’t Care if Your Mom Finds Out",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:08.850Z",
+    "published": "Fri, 18 Dec 2026 10:30:00 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+    "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+    "description": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks.\nThe post Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Mod",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-18T14:51:11.677Z",
+    "published": "Fri, 18 Dec 2026 14:43:28 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
+    "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
+    "description": "Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs.\nThe post Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To appeared first on MarkTechPost.",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-18T14:51:11.677Z",
+    "published": "Fri, 18 Dec 2026 11:58:44 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+    "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+    "description": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA.\nThe post Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models appeared first on MarkTechPost.",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-18T14:51:11.677Z",
+    "published": "Fri, 18 Dec 2026 08:24:50 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/savitar-enterprises-secures-45m-investment-to-scale-energy-and-utility-ai/",
+    "title": "Savitar Enterprises Secures $45M Investment to Scale Energy and Utility AI",
+    "description": "Savitar Enterprises will use a new US$45 million investment from RMB Capitalworks to expand in the United States and the Middle East and strengthen its product-engineering and data-management teams in India. The December 18, 2026 announcement describes an operating system that combines field enginee",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:12.529Z",
+    "published": "Fri, 18 Dec 2026 14:31:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/higgsfield-launches-soul-2-0-for-consistent-fashion-campaign-imagery/",
+    "title": "Higgsfield Launches Soul 2.0 for Consistent Fashion Campaign Imagery",
+    "description": "Higgsfield has released Soul 2.0, giving brand marketers, creative agencies, fashion and editorial teams, and content creators an in-house foundation image model with controls for carrying a character, palette and visual direction across a series. The model became available on December 18, 2026; Sou",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:12.529Z",
+    "published": "Fri, 18 Dec 2026 14:24:06 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/nvidia-seeks-downstream-vetting-and-violation-reports-from-neoclouds/",
+    "title": "Nvidia Seeks Downstream Vetting and Violation Reports From Neoclouds",
+    "description": "CNBC reported on December 18, 2026 that Nvidia is asking AI computing providers known as neoclouds to notify it of known or suspected violations of new U.S. export controls. The documents also extend screening beyond a provider’s immediate customer, calling for checks on companies farther down the c",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:12.529Z",
+    "published": "Fri, 18 Dec 2026 14:07:07 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/3d-printing-in-2027-ai-quality-control-moves-inside-the-print/",
+    "title": "3D Printing in 2027: AI Quality Control Moves Inside the Print",
+    "description": "The printer finishes. The part looks right. Somewhere inside it, the thermal history may have produced a defect that matters only much later, under load. Additive manufacturing makes the distance between a successful build and a dependable component unusually tangible. AI can help close that distanc",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:12.529Z",
+    "published": "Fri, 18 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/wolters-kluwer-completes-acquisition-of-legal-ai-startup-zeno/",
+    "title": "Wolters Kluwer Completes Acquisition of Legal AI Startup Zeno",
+    "description": "Wolters Kluwer has completed its acquisition of Zeno, a Rotterdam-based legal AI startup, in a transaction worth up to €30 million. The deal adds a legal research and reasoning business that Wolters Kluwer says serves more than 200 law firms in the Netherlands. The agreement was signed and completed",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:12.529Z",
+    "published": "Fri, 18 Dec 2026 13:54:06 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/what-lengths-did-your-ai-agent-go-to-in-doing-your-bidding/",
+    "title": "What Lengths Did Your AI Agent Go to in Doing Your Bidding?",
+    "description": "Agentic AI may undertake a multitude of routines and actions in attempting to fulfil a user&#039;s request. Since it&#039;s interacting with situations that it may not have been specifically primed to deal with by the user, an agent is likely to need to make multiple decisions over the course of the",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:12.529Z",
+    "published": "Fri, 18 Dec 2026 13:47:59 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/hyundais-saemangeum-ai-data-center-plan-grows-to-about-krw-10-trillion/",
+    "title": "Hyundai’s Saemangeum AI Data Center Plan Grows to About KRW 10 Trillion",
+    "description": "Planned investment in Hyundai Motor Group’s Saemangeum AI data center has risen from KRW 5.8 trillion to approximately KRW 10 trillion after the group secured additional investment from global investors. The investment agreements signed on December 18, 2026 assign responsibility for construction, op",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:12.529Z",
+    "published": "Fri, 18 Dec 2026 13:33:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/biowings-therapeutics-raises-over-rmb-100m-seed-to-advance-ai-drug-r-and-d/",
+    "title": "Biowings Therapeutics Raises Over RMB 100M Seed to Advance AI Drug R&D",
+    "description": "Biowings Therapeutics has raised more than RMB 100 million in seed financing to advance more than ten R&amp;D programs and expand AI protein-engineering work aimed at improving how protein medicines are delivered and dosed. The company announced the completed round on December 18, 2026, with Qiming",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:12.529Z",
+    "published": "Fri, 18 Dec 2026 13:26:07 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/sharon-ai-secures-up-to-400m-in-senior-secured-debt-for-gpu-deployment/",
+    "title": "Sharon AI Secures Up to $400M in Senior Secured Debt for GPU Deployment",
+    "description": "Sharon AI has secured up to US$400 million in senior secured, GPU-backed debt from Brookfield to finance AI infrastructure, and says the infrastructure for its 8,000-GPU NVIDIA B300 cluster has been deployed at a Sydney data center. Brookfield is the sole lender for the company’s second GPU-backed f",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:12.529Z",
+    "published": "Fri, 18 Dec 2026 12:27:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/growth-verse-raises-962-5m-in-estimated-net-proceeds-from-tokyo-ipo/",
+    "title": "GROWTH VERSE Raises ¥962.5M in Estimated Net Proceeds From Tokyo IPO",
+    "description": "AI-agent developer GROWTH VERSE listed on the Tokyo Stock Exchange Growth Market on December 18, 2026, after issuing 580,000 new shares at ¥1,890 each, putting the gross value of the primary offering at ¥1.1 billion. The corrected IPO prospectus estimated ¥962.5 million in net proceeds to the compan",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:12.529Z",
+    "published": "Fri, 18 Dec 2026 10:57:06 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/delaware-bankruptcy-court-clears-disneys-character-ai-ip-license-deal/",
+    "title": "Delaware Bankruptcy Court Clears Disney’s Character.AI IP License Deal",
+    "description": "The US Bankruptcy Court for the District of Delaware has approved Disney Worldwide Services, Inc.’s $20 million acquisition of a non-exclusive, perpetual license to certain Character.AI intellectual property and certain company claims. Character.AI announced the approvals on December 17, 2026. Disne",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:12.529Z",
+    "published": "Fri, 18 Dec 2026 10:43:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/truecaller-pact-would-add-hirobin-voice-agent-to-its-platform/",
+    "title": "Truecaller Pact Would Add hiRobin Voice Agent to Its Platform",
+    "description": "Truecaller has agreed to acquire TaskGenie Private Limited, the India-based developer of the hiRobin AI phone assistant, in a deal intended to extend its communication platform beyond call screening into software that conducts conversations and completes tasks for users. The December 18, 2026 announ",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:12.529Z",
+    "published": "Fri, 18 Dec 2026 08:48:05 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/e2e-networks-enters-ai-agent-compute-market-with-blazebox-launch",
+    "title": "E2E Networks Enters AI Agent Compute Market with BlazeBox Launch",
+    "description": "The platform supports Python 3.12 and Node 22 templates, with computing configurations ranging from one virtual CPU and 1 GB of memory to four virtual CPUs and",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-18T14:51:14.539Z",
+    "published": "Fri, 18 Dec 2026 12:45:06 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/teradyne-robotics-sets-up-bengaluru-hub-as-electronics-automation-demand-grows",
+    "title": "Teradyne Robotics Sets up Bengaluru Hub as Electronics Automation Demand Grows",
+    "description": "The company has opened a Bengaluru facility combining robotics research, physical AI development, application testing, training and technical support for Indian",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-18T14:51:14.539Z",
+    "published": "Fri, 18 Dec 2026 12:42:43 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/the-open-source-ai-tools-that-changed-how-developers-built-in-2026",
+    "title": "The Open-Source AI Tools That Changed How Developers Built in 2026",
+    "description": "From autonomous agents and coding assistants to inference engines, persistent memory and decision models, a new generation of developer-built tools is reshaping",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-18T14:51:14.539Z",
+    "published": "Fri, 18 Dec 2026 12:37:35 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/bharatgen-launches-142b-parameter-embedding-model-for-search-across-23-languages",
+    "title": "BharatGen Launches 1.42B-Parameter Embedding Model for Search Across 23 Languages",
+    "description": "The open-weight model can match queries in one language with documents written in another and is available for commercial use under an Apache 2.0 licence.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-18T14:51:14.539Z",
+    "published": "Fri, 18 Dec 2026 12:33:39 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/e2e-networks-shares-rise-by-5-after-adding-over-1000-nvidia-blackwell-gpus",
+    "title": "E2E Networks Adds Over 1,000 NVIDIA Blackwell GPUs",
+    "description": "AI-first cloud provider E2E Networks said the new cluster is now live across its three platforms—TIR, Jarvislabs.ai, and BlazeInfer.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-18T14:51:14.539Z",
+    "published": "Fri, 18 Dec 2026 11:59:14 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/tcs-to-build-maharashtras-rental-portal-with-future-ai-features",
+    "title": "TCS to Build Maharashtra's Rental Portal With DigiBOLT AI Platform",
+    "description": "TCS' platform will cover property discovery, documentation, and rental payments, while giving MHADA data on housing demand and occupancy.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-18T14:51:14.539Z",
+    "published": "Fri, 18 Dec 2026 10:15:50 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/gujarats-gcc-policy-20-comes-with-higher-incentives-and-double-the-investment-target",
+    "title": "Gujarat Launches New GCC Policy With Higher Incentives, Investment Target",
+    "description": "The 2026-31 policy raises the investment target to ₹20,000 crore and introduces three incentive models, including options for asset-light and plug-and-play",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-18T14:51:14.539Z",
+    "published": "Fri, 18 Dec 2026 10:06:19 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/unimech-breaks-ground-on-320-cr-semiconductor-facility-in-bengaluru",
+    "title": "Unimech Breaks Ground on ₹320 Cr Semiconductor Facility in Bengaluru",
+    "description": "The 250,000 sq ft centre in Bengaluru will add manufacturing capacity as India looks to strengthen its semiconductor supply chain.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-18T14:51:14.539Z",
+    "published": "Fri, 18 Dec 2026 08:40:47 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2350286/elizabeth-holmes-seeks-to-overturn-her-conviction-claiming-prosecutors-suppressed-evidence/",
+    "title": "Elizabeth Holmes seeks to overturn her conviction, claiming prosecutors suppressed evidence",
+    "description": "They didn&#39;t see everything, your honor.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:16.844Z",
+    "published": "Fri, 18 Dec 2026 13:33:53 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2345821/foldable-phones-finally-went-mainstream-in-2026/",
+    "title": "Foldable phones finally went mainstream in 2026",
+    "description": "2026 has been a banner year for big, book-style foldable phones.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:16.844Z",
+    "published": "Fri, 18 Dec 2026 13:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/",
+    "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
+    "description": "Molecular biologists and Claude agents unearthed tens of thousands of possible discoveries from publicly available genomics data, Anthropic said.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:16.844Z",
+    "published": "Fri, 18 Dec 2026 11:19:43 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
+    "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
+    "description": "OpenAI has rolled out ChatGPT for the Apple Watch, which brings Dots to your wrist.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-18T14:51:16.844Z",
+    "published": "Fri, 18 Dec 2026 09:02:13 +0000"
   }
 ]
