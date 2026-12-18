@@ -130087,5 +130087,429 @@
     "category": "news",
     "discovered": "2026-12-18T14:51:16.844Z",
     "published": "Fri, 18 Dec 2026 09:02:13 +0000"
+  },
+  {
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-18T19:37:14.414Z",
+    "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-18T19:39:50.018Z"
+  },
+  {
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-18T19:37:14.414Z",
+    "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-18T19:39:50.018Z"
+  },
+  {
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "title": "Market beyond your means",
+    "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-18T19:37:14.414Z",
+    "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-18T19:39:50.018Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "description": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:17.637Z",
+    "published": "Fri, 18 Dec 2026 16:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-18T19:39:50.018Z"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/myconnecting-mycoach-ia",
+    "title": "Practice a new language out loud before the client call",
+    "description": "MyConnecting is partnering with ElevenLabs to power MyCoach IA, a voice coach that helps employees practice a foreign language on the job.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-18T19:37:20.868Z",
+    "published": "Fri, 18 Dec 2026 12:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-18T19:39:50.018Z"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/dubbing-translation",
+    "title": "How a dub knows how long each line has to be",
+    "description": "Eleven Dubbing v2.5 uses a translation model built for dubbing, balancing meaning, natural phrasing, and timing. Read how researchers built it.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-18T19:37:20.868Z",
+    "published": "Fri, 18 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted",
+    "title": "Self-Hosted Claude Managed Agents",
+    "description": "Article URL: https://platform.claude.com/docs/en/managed-agents/self-hosted\nComments URL: https://news.ycombinator.com/item?id=50956298\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-18T19:37:23.996Z",
+    "published": "Fri, 18 Dec 2026 19:36:24 +0000"
+  },
+  {
+    "url": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725",
+    "title": "Robinhood users trading with Grok AI can opt out of human controls",
+    "description": "Article URL: https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725\nComments URL: https://news.ycombinator.com/item?id=50956275\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-18T19:37:23.996Z",
+    "published": "Fri, 18 Dec 2026 19:34:27 +0000"
+  },
+  {
+    "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+    "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+    "description": "Article URL: https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk\nComments URL: https://news.ycombinator.com/item?id=50956253\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-18T19:37:23.996Z",
+    "published": "Fri, 18 Dec 2026 19:32:48 +0000"
+  },
+  {
+    "url": "https://github.com/anthropics/FlashProve",
+    "title": "FlashProve: A research prototype for zero-knowledge proofs of AI inference",
+    "description": "Article URL: https://github.com/anthropics/FlashProve\nComments URL: https://news.ycombinator.com/item?id=50956252\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-18T19:37:23.996Z",
+    "published": "Fri, 18 Dec 2026 19:32:47 +0000"
+  },
+  {
+    "url": "https://text.npr.org/nx-s1-6082261",
+    "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+    "description": "Article URL: https://text.npr.org/nx-s1-6082261\nComments URL: https://news.ycombinator.com/item?id=50956025\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-18T19:37:23.996Z",
+    "published": "Fri, 18 Dec 2026 19:15:09 +0000"
+  },
+  {
+    "url": "https://lab.connorjdavis.com/posts/snarklens/",
+    "title": "SNARKLens: Proving White-Box Monitoring and Steering for Untrusted LLM Inference",
+    "description": "Article URL: https://lab.connorjdavis.com/posts/snarklens/\nComments URL: https://news.ycombinator.com/item?id=50955953\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-18T19:37:23.996Z",
+    "published": "Fri, 18 Dec 2026 19:10:32 +0000"
+  },
+  {
+    "url": "https://www.evalshift.dev/blog/gpt-4o-to-gpt-6-luna",
+    "title": "Testing a GPT-4o to GPT-6 Luna migration on 15 tickets",
+    "description": "Article URL: https://www.evalshift.dev/blog/gpt-4o-to-gpt-6-luna\nComments URL: https://news.ycombinator.com/item?id=50955917\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-18T19:37:23.996Z",
+    "published": "Fri, 18 Dec 2026 19:07:30 +0000"
+  },
+  {
+    "url": "https://motherduck.com/blog/build-a-better-search-for-your-ai-agent-with-duckdb/",
+    "title": "Build a better search for your AI agent with DuckDB",
+    "description": "Article URL: https://motherduck.com/blog/build-a-better-search-for-your-ai-agent-with-duckdb/\nComments URL: https://news.ycombinator.com/item?id=50955846\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-18T19:37:23.996Z",
+    "published": "Fri, 18 Dec 2026 19:02:20 +0000"
+  },
+  {
+    "url": "https://chaty2k.com",
+    "title": "ChatY2K: 20B vintage LLM with 31 Dec 1999 knowledge cutoff",
+    "description": "Article URL: https://chaty2k.com\nComments URL: https://news.ycombinator.com/item?id=50955783\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-18T19:37:23.996Z",
+    "published": "Fri, 18 Dec 2026 18:58:42 +0000"
+  },
+  {
+    "url": "https://www.provos.org/p/one-month-running-a-claude-adviser/",
+    "title": "One Month Running a Claude Adviser Across Three Agent Runtimes and Three OSes",
+    "description": "Article URL: https://www.provos.org/p/one-month-running-a-claude-adviser/\nComments URL: https://news.ycombinator.com/item?id=50955583\nPoints: 1\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-18T19:37:23.996Z",
+    "published": "Fri, 18 Dec 2026 18:44:52 +0000"
+  },
+  {
+    "url": "https://anagram.cal-data-audit.org",
+    "title": "Anagram: OSS, Continually Updated AI Text Detector",
+    "description": "Article URL: https://anagram.cal-data-audit.org\nComments URL: https://news.ycombinator.com/item?id=50955468\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-18T19:37:23.996Z",
+    "published": "Fri, 18 Dec 2026 18:37:04 +0000"
+  },
+  {
+    "url": "https://www.hcn.org/issues/58-12/what-ai-surveillance-sees-in-the-borderlands/",
+    "title": "What AI surveillance sees in the Borderlands",
+    "description": "Article URL: https://www.hcn.org/issues/58-12/what-ai-surveillance-sees-in-the-borderlands/\nComments URL: https://news.ycombinator.com/item?id=50955204\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-18T19:37:23.996Z",
+    "published": "Fri, 18 Dec 2026 18:19:47 +0000"
+  },
+  {
+    "url": "https://www.morphik.ai/guides/why-we-finetuned-a-4b-model-to-code-invoices",
+    "title": "How we moved 80% of our AI workload to a 4B model",
+    "description": "Article URL: https://www.morphik.ai/guides/why-we-finetuned-a-4b-model-to-code-invoices\nComments URL: https://news.ycombinator.com/item?id=50955200\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-18T19:37:23.996Z",
+    "published": "Fri, 18 Dec 2026 18:19:38 +0000"
+  },
+  {
+    "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+    "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+    "description": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc\nComments URL: https://news.ycombinator.com/item?id=50955160\nPoints: 33\n# Comments: 10",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-18T19:37:23.996Z",
+    "published": "Fri, 18 Dec 2026 18:16:57 +0000"
+  },
+  {
+    "url": "https://www.bankingdive.com/news/bank-of-america-moynihan-ai-spending-cybersecurity-jobs/886279/",
+    "title": "BofA's Moynihan: AI delivers, but defending against it costs",
+    "description": "Article URL: https://www.bankingdive.com/news/bank-of-america-moynihan-ai-spending-cybersecurity-jobs/886279/\nComments URL: https://news.ycombinator.com/item?id=50955141\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-18T19:37:23.996Z",
+    "published": "Fri, 18 Dec 2026 18:15:31 +0000"
+  },
+  {
+    "url": "https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca",
+    "title": "Chinese Researcher Stirs Encryption Fears with Claim of AI Breakthrough",
+    "description": "Article URL: https://www.wsj.com/tech/ai/chinese-researcher-stirs-encryption-fears-with-claim-of-ai-breakthrough-81947eca\nComments URL: https://news.ycombinator.com/item?id=50955087\nPoints: 5\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-18T19:37:23.996Z",
+    "published": "Fri, 18 Dec 2026 18:11:41 +0000"
+  },
+  {
+    "url": "https://zencastr.com/blog/paying-podcasters-to-improve-conversational-hindi",
+    "title": "Paying Podcasters to Improve Open-Weight AI for Conversational Hindi",
+    "description": "Article URL: https://zencastr.com/blog/paying-podcasters-to-improve-conversational-hindi\nComments URL: https://news.ycombinator.com/item?id=50955073\nPoints: 20\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-18T19:37:23.996Z",
+    "published": "Fri, 18 Dec 2026 18:10:15 +0000"
+  },
+  {
+    "url": "https://knowthyself.page/",
+    "title": "Show HN: I spent 1000 h making an AI that doesn't suck up to you. Meet SANA",
+    "description": "Article URL: https://knowthyself.page/\nComments URL: https://news.ycombinator.com/item?id=50954859\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-18T19:37:23.996Z",
+    "published": "Fri, 18 Dec 2026 17:53:25 +0000"
+  },
+  {
+    "url": "https://www.corvly.com",
+    "title": "Corvly – Practice conversations with custom scenarios and AI personas",
+    "description": "Article URL: https://www.corvly.com\nComments URL: https://news.ycombinator.com/item?id=50954808\nPoints: 1\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-18T19:37:23.996Z",
+    "published": "Fri, 18 Dec 2026 17:50:09 +0000"
+  },
+  {
+    "url": "https://jackson-cmd.github.io/claude-multi-desktop/",
+    "title": "Show HN: Multiple Claude Desktops, shares skills but no need to relogin",
+    "description": "I tired of all these websites charge $10 or $20. I made it free. Much more useful. Once login never logout. Multiple desktops, share skills, memory, etc. Update all accounts with one click. Many more features.brew install jackson-cmd/tap/claude-multi-desktop (Mac, MIT, unofficial)\n\nComments URL: ht",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-18T19:37:23.996Z",
+    "published": "Fri, 18 Dec 2026 17:49:59 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+    "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+    "description": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption. The company is also joining the Post-Quantum Cryptography Alliance.\nThe ar",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:30.727Z",
+    "published": "Fri, 18 Dec 2026 19:14:55 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+    "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+    "description": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost.\nThe article Google l",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:30.727Z",
+    "published": "Fri, 18 Dec 2026 18:34:29 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+    "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+    "description": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared screen in real time, and it's getting 15 new voices. Developers can now access full-duplex video through the API,",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:30.727Z",
+    "published": "Fri, 18 Dec 2026 17:43:37 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+    "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+    "description": "The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report. Committee chair Liam Byrne wants access to the report in a secure reading room and has called Anthropic's UK chief Pip White back to testify. Anthropic previously refused to hand over the report or le",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:30.727Z",
+    "published": "Fri, 18 Dec 2026 15:10:36 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+    "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+    "description": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:36.579Z",
+    "published": "Fri, 18 Dec 2026 16:00:00 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/perplexity-launches-12-pre-built-ai-teammates-for-engineering-work/",
+    "title": "Perplexity Launches 12 Pre-Built AI Teammates for Engineering Work",
+    "description": "Perplexity has made 12 pre-built Engineering Teammates available on Max and Enterprise plans, giving teams standing AI agents for recurring work such as reviewing pull requests, watching production and preparing tested fixes. The December 18, 2026 launch covers the web, iOS, Android and Perplexity’s",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:39.708Z",
+    "published": "Fri, 18 Dec 2026 19:30:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/rippling-ai-card-spending-per-employee/",
+    "title": "Rippling Finds a 21-Fold Gap Between Average and Median AI Card Spending",
+    "description": "Rippling’s November data show $5.31 per employee in median AI vendor card payments, versus a $113.56 average. The figures do not capture total AI budgets.",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:39.708Z",
+    "published": "Fri, 18 Dec 2026 19:23:53 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/benchsci-launches-emet-verification-agent-for-drug-discovery/",
+    "title": "BenchSci Launches EMET Verification Agent for Drug Discovery",
+    "description": "Scientists using BenchSci’s EMET drug-discovery platform can now inspect the evidence and methods behind individual AI-generated claims through a new verification agent. Launched on December 18, 2026, the feature gives publications, computations on third-party data and model predictions separate pat",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:39.708Z",
+    "published": "Fri, 18 Dec 2026 19:20:01 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/noetra-opens-applications-for-first-frontia-language-models/",
+    "title": "Noetra Opens Applications for First FRONTia Language Models",
+    "description": "Noetra opened applications on December 18, 2026 for access to two large language models developed as the first results of FRONTia, a Japanese government-backed project working toward domestically developed multimodal foundation models for AI robots. Qualifying Japanese corporations and organizations",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:39.708Z",
+    "published": "Fri, 18 Dec 2026 17:56:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/google-cloud-reports-preliminary-olmo-evaluation-gain-over-olmo-3-32b/",
+    "title": "Google Cloud Reports Preliminary Olmo Evaluation Gain Over Olmo 3 32B",
+    "description": "The next Olmo model scored 69.1 on OlmoBaseEval before mid-training, compared with 61.4 for dense Olmo 3 32B, while using roughly 70% less pretraining compute, according to preliminary results published by Google Cloud. OlmoBaseEval averages 35 tasks across math, code, STEM, non-STEM subjects and ge",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:39.708Z",
+    "published": "Fri, 18 Dec 2026 17:00:07 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/n8n-adds-preview-guardrails-and-approval-controls-for-ai-agents/",
+    "title": "N8n Adds Preview Guardrails and Approval Controls for AI Agents",
+    "description": "n8n users can now add Preview guardrails to AI agents, with controls to block requests, redact matched text or send activity for review rather than relying solely on prompt instructions. n8n introduced the guardrails on December 18, 2026, with availability from n8n 3.7.0 and a warning not to rely on",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:39.708Z",
+    "published": "Fri, 18 Dec 2026 16:37:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/pathway-faster-matrix-multiplication-nvidia-amd-gpus/",
+    "title": "Pathway Reports Faster Matrix Multiplication on Existing NVIDIA and AMD GPUs",
+    "description": "Pathway says a software change sped up one of the most common calculations in AI on GPUs already in data centers. In benchmarks published December 17, the AI lab reported 23% faster matrix multiplication on NVIDIA&#039;s H200 and B300 at BF16 precision, and up to 37% on AMD&#039;s Instinct MI355X at",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:39.708Z",
+    "published": "Fri, 18 Dec 2026 16:24:07 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/google-releases-gemini-helium-for-high-volume-ai-workloads/",
+    "title": "Google Releases Gemini Helium for High-Volume AI Workloads",
+    "description": "Developers can now use Google&#039;s Gemini Helium (gemini-helium) as a generally available model for high-volume agentic and coding work on both free and paid tiers. The December 18, 2026 changelog lists it in Google AI Studio and in the Gemini API through both the Interactions API and generateCont",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:39.708Z",
+    "published": "Fri, 18 Dec 2026 16:23:07 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/openai-launches-gpt-live-1-2-with-full-duplex-video-and-api-access/",
+    "title": "OpenAI Launches GPT-Live-1.2 With Full-Duplex Video and API Access",
+    "description": "ChatGPT Plus, Pro, Business and Enterprise users on iOS and Android can now show the assistant a live camera view or shared phone screen while carrying on a spoken conversation. The capability arrives with GPT-Live-1.2, which OpenAI introduced on December 18, 2026 as the default voice model for thos",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:39.708Z",
+    "published": "Fri, 18 Dec 2026 16:22:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/how-physical-ai-is-revolutionizing-embedded-processors/",
+    "title": "How Physical AI Is Revolutionizing Embedded Processors",
+    "description": "Physical artificial intelligence (AI) is moving beyond research labs and into machines that navigate, handle objects and respond to their surroundings. These tasks require embedded processors to interpret sensor data and control movement within tight power limits. As a result, chipmakers are rethink",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:39.708Z",
+    "published": "Fri, 18 Dec 2026 16:16:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/open-webui-security-update-private-ai-chats/",
+    "title": "Open WebUI Fixes Flaw That Put Private AI Chats at Risk",
+    "description": "Open WebUI has disclosed a security flaw in its self-hosted AI chat platform that could put private conversations at risk. The project identifies version 0.12.4 as containing the fix. The advisory lists versions 0.9.0 through 0.12.3 as affected. Administrators running those versions should move to a",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:39.708Z",
+    "published": "Fri, 18 Dec 2026 16:13:53 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/ai-shopping-agents-merchant-permission/",
+    "title": "An AI Agent Can Have Your Permission and Still Get the Booking Cancelled",
+    "description": "United Airlines revised its contract of carriage on November 11. Under the new text, software that books or manages United products counts as an AI agent &quot;whether or not Passenger or another individual supervises or approves its actions,&quot; so long as it acts autonomously or semi-autonomousl",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:39.708Z",
+    "published": "Fri, 18 Dec 2026 15:34:27 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/morgan-stanley-brings-claude-agents-to-finance-and-fund-administration/",
+    "title": "Morgan Stanley Brings Claude Agents to Finance and Fund Administration",
+    "description": "Morgan Stanley is applying Claude agents to two exception-heavy areas of its business: investigating mismatches in financial records and supporting hedge fund administration, Anthropic said on December 18, 2026. The finance agent is in production and suggests actions for controllers’ review, while a",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:39.708Z",
+    "published": "Fri, 18 Dec 2026 15:21:05 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2350738/theres-a-nintendo-direct-about-the-zelda-movie-scheduled-for-december-22-at-9am-et/",
+    "title": "There's a Nintendo Direct about the Zelda movie scheduled for December 22",
+    "description": "Are we finally getting a trailer?",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:42.964Z",
+    "published": "Fri, 18 Dec 2026 18:14:42 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/",
+    "title": "ChatGPT's voice mode can see now too",
+    "description": "The feature won't automatically turn on your camera.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-18T19:37:42.964Z",
+    "published": "Fri, 18 Dec 2026 16:03:45 +0000"
   }
 ]
