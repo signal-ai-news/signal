@@ -129328,5 +129328,78 @@
     "category": "news",
     "discovered": "2026-12-17T22:59:58.317Z",
     "published": "Thu, 17 Dec 2026 19:05:41 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-18T02:01:21.198Z",
+    "published": "Fri, 18 Dec 2026 01:32:25 +0000",
+    "processed": true,
+    "processedAt": "2026-12-18T02:04:07.464Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "description": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-18T02:01:21.198Z",
+    "published": "Fri, 18 Dec 2026 01:02:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-18T02:04:07.465Z"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/ai-agent-use-cases-banking",
+    "title": "AI agent use cases in banking: what to automate and how",
+    "description": "Learn which AI agent use cases in banking to automate first, how to score each journey, and how to scale with Accenture and ElevenLabs.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-18T02:01:24.429Z",
+    "published": "Thu, 17 Dec 2026 12:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-18T02:04:07.465Z"
+  },
+  {
+    "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+    "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+    "description": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what they say. The update also adds support for dictation in 60 languages, live translation on smart",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-18T02:01:45.970Z",
+    "published": "Thu, 17 Dec 2026 20:02:05 +0000",
+    "processed": true,
+    "processedAt": "2026-12-18T02:04:07.465Z"
+  },
+  {
+    "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
+    "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
+    "description": "US insurer Allstate attributes weeks of IT disruptions to suspected AI-powered cyberattacks that hit customer service and new business. Meanwhile, a wave of intrusions exploiting a Microsoft IIS vulnerability has affected around 80 US agencies, including NASA and the Justice Department. For",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-18T02:01:45.970Z",
+    "published": "Thu, 17 Dec 2026 19:25:53 +0000",
+    "processed": true,
+    "processedAt": "2026-12-18T02:04:07.465Z"
+  },
+  {
+    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+    "description": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.\nThe post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The Git",
+    "source": "GitHub Copilot Blog",
+    "category": "code",
+    "discovered": "2026-12-18T02:01:50.491Z",
+    "published": "Thu, 17 Dec 2026 23:34:10 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
+    "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
+    "description": "Parents told the company in 2023 they were worried about the effect AI could have on their kids.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-18T02:01:59.396Z",
+    "published": "Fri, 18 Dec 2026 00:09:49 +0000"
   }
 ]
