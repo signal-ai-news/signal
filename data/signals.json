@@ -131343,5 +131343,285 @@
     "category": "news",
     "discovered": "2026-12-19T14:30:38.196Z",
     "published": "Sat, 19 Dec 2026 10:10:37 +0000"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=gSd9tSn4i3s",
+    "title": "Interview with Depressed AI PM (Skit)",
+    "description": "Article URL: https://www.youtube.com/watch?v=gSd9tSn4i3s\nComments URL: https://news.ycombinator.com/item?id=50968498\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T18:42:13.671Z",
+    "published": "Sat, 19 Dec 2026 18:41:38 +0000",
+    "processed": true,
+    "processedAt": "2026-12-19T18:44:42.544Z"
+  },
+  {
+    "url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b",
+    "title": "US retail investors' exposure to AI stocks grows to more than a third",
+    "description": "Article URL: https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b\nComments URL: https://news.ycombinator.com/item?id=50968446\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T18:42:13.671Z",
+    "published": "Sat, 19 Dec 2026 18:37:48 +0000",
+    "processed": true,
+    "processedAt": "2026-12-19T18:44:42.544Z"
+  },
+  {
+    "url": "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase",
+    "title": "One Account Stole CI Secrets from Gemini CLI, Supabase and Six More Projects",
+    "description": "Article URL: https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase\nComments URL: https://news.ycombinator.com/item?id=50968338\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T18:42:13.671Z",
+    "published": "Sat, 19 Dec 2026 18:28:16 +0000",
+    "processed": true,
+    "processedAt": "2026-12-19T18:44:42.544Z"
+  },
+  {
+    "url": "https://guise.nightmode.dev/",
+    "title": "Show HN: Guise – A profile switcher for Claude Code, Codex, and other CLI tools",
+    "description": "I work across multiple contracts, each with its own GitHub, cloud, and AI coding accounts. I got tired of switching accounts in half a dozen CLI tools every time I changed projects, so I built Guise to switch them all at once, either with a single command or automatically when I cd into a project.G",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T18:42:13.671Z",
+    "published": "Sat, 19 Dec 2026 18:13:08 +0000",
+    "processed": true,
+    "processedAt": "2026-12-19T18:44:42.544Z"
+  },
+  {
+    "url": "https://superdupersays.com/",
+    "title": "Show HN: Guess What AI's Think – Party Game",
+    "description": "We asked 27 frontier AIs a bunch of questions and you get points by guessing how they answered them.Like Family Feud but we survey AIs instead.Fun party game you can play on your phone solo, with others, or cast it to a TV. In person or remote.Free and fun! I made this after having a debate with my",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T18:42:13.671Z",
+    "published": "Sat, 19 Dec 2026 18:06:28 +0000",
+    "processed": true,
+    "processedAt": "2026-12-19T18:44:42.544Z"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.21973",
+    "title": "AI stress-testing AI: system simulates workflow ripple effects to catch harms",
+    "description": "Article URL: https://arxiv.org/abs/2612.21973\nComments URL: https://news.ycombinator.com/item?id=50968076\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T18:42:13.671Z",
+    "published": "Sat, 19 Dec 2026 18:05:30 +0000"
+  },
+  {
+    "url": "https://github.com/kate8382/AURA",
+    "title": "Show HN: Aura v0.3.0 – Deterministic, zero-network guard for AI agents (NPM)",
+    "description": "Article URL: https://github.com/kate8382/AURA\nComments URL: https://news.ycombinator.com/item?id=50968071\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T18:42:13.672Z",
+    "published": "Sat, 19 Dec 2026 18:05:19 +0000"
+  },
+  {
+    "url": "https://medium.com/@kate8382/aura-v0-3-0-shipping-a-deterministic-guard-for-ai-agents-as-an-npm-package-e5cdb5eba4b9",
+    "title": "Aura v0.3.0: Shipping a Deterministic Guard for AI Agents as an NPM Package",
+    "description": "Article URL: https://medium.com/@kate8382/aura-v0-3-0-shipping-a-deterministic-guard-for-ai-agents-as-an-npm-package-e5cdb5eba4b9\nComments URL: https://news.ycombinator.com/item?id=50968027\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T18:42:13.672Z",
+    "published": "Sat, 19 Dec 2026 18:02:11 +0000"
+  },
+  {
+    "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+    "title": "Anthropic's guardrails against open science will rapidly increase AI risk",
+    "description": "Article URL: https://www.interconnects.ai/p/anthropics-guardrails-against-open\nComments URL: https://news.ycombinator.com/item?id=50967884\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T18:42:13.672Z",
+    "published": "Sat, 19 Dec 2026 17:50:54 +0000"
+  },
+  {
+    "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+    "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+    "description": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy\nComments URL: https://news.ycombinator.com/item?id=50967788\nPoints: 9\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T18:42:13.672Z",
+    "published": "Sat, 19 Dec 2026 17:41:33 +0000"
+  },
+  {
+    "url": "https://chaty2k.com/",
+    "title": "ChatY2K: Chat with an AI that thinks it's 1999",
+    "description": "Article URL: https://chaty2k.com/\nComments URL: https://news.ycombinator.com/item?id=50967765\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T18:42:13.672Z",
+    "published": "Sat, 19 Dec 2026 17:39:55 +0000"
+  },
+  {
+    "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+    "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
+    "description": "Article URL: https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown\nComments URL: https://news.ycombinator.com/item?id=50967763\nPoints: 7\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T18:42:13.672Z",
+    "published": "Sat, 19 Dec 2026 17:39:48 +0000"
+  },
+  {
+    "url": "https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf",
+    "title": "HSBC blocks customers from linking AI tools to accounts",
+    "description": "Article URL: https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf\nComments URL: https://news.ycombinator.com/item?id=50967756\nPoints: 8\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T18:42:13.672Z",
+    "published": "Sat, 19 Dec 2026 17:39:15 +0000"
+  },
+  {
+    "url": "https://github.com/manifold-security/chicane",
+    "title": "Show HN: Chicane, a proxy that answers AI pentest agents with fake secrets",
+    "description": "Article URL: https://github.com/manifold-security/chicane\nComments URL: https://news.ycombinator.com/item?id=50967734\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T18:42:13.672Z",
+    "published": "Sat, 19 Dec 2026 17:37:37 +0000"
+  },
+  {
+    "url": "https://github.com/dstrml/wu",
+    "title": "Zed fork without AI service, collaboration and telemetry",
+    "description": "Article URL: https://github.com/dstrml/wu\nComments URL: https://news.ycombinator.com/item?id=50967704\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T18:42:13.672Z",
+    "published": "Sat, 19 Dec 2026 17:35:26 +0000"
+  },
+  {
+    "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+    "title": "AI-enabled hacks leave cybersecurity firms 'maxed out'",
+    "description": "Article URL: https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out\nComments URL: https://news.ycombinator.com/item?id=50967690\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T18:42:13.672Z",
+    "published": "Sat, 19 Dec 2026 17:34:30 +0000"
+  },
+  {
+    "url": "https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da",
+    "title": "How AI is warping the job market for software developers",
+    "description": "Article URL: https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da\nComments URL: https://news.ycombinator.com/item?id=50967567\nPoints: 4\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T18:42:13.672Z",
+    "published": "Sat, 19 Dec 2026 17:25:41 +0000"
+  },
+  {
+    "url": "https://venturebeat.com/security/perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-testing-records-reveal-gaps-buyers-need-to-investigate",
+    "title": "Perplexity, Google, Anthropic and others are releasing AI security models",
+    "description": "Article URL: https://venturebeat.com/security/perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-testing-records-reveal-gaps-buyers-need-to-investigate\nComments URL: https://news.ycombinator.com/item?id=50967357\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T18:42:13.672Z",
+    "published": "Sat, 19 Dec 2026 17:11:26 +0000"
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "title": "Fake Fixes in OpenAI Codex, Claude Code GitHub Issues Push Malware",
+    "description": "Article URL: https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/\nComments URL: https://news.ycombinator.com/item?id=50967225\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T18:42:13.672Z",
+    "published": "Sat, 19 Dec 2026 17:03:05 +0000"
+  },
+  {
+    "url": "https://danielabaron.me/blog/css-refactoring-with-an-ai-safety-net/",
+    "title": "CSS Refactoring with an AI Safety Net",
+    "description": "Article URL: https://danielabaron.me/blog/css-refactoring-with-an-ai-safety-net/\nComments URL: https://news.ycombinator.com/item?id=50966899\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T18:42:13.672Z",
+    "published": "Sat, 19 Dec 2026 16:41:21 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+    "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+    "description": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan.\nThe post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared fi",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-19T18:42:29.460Z",
+    "published": "Sat, 19 Dec 2026 18:34:00 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/anthropic-wants-to-stop-claude-from-building-better-ai-models",
+    "title": "Anthropic Wants to Stop Claude From Building Better AI Models",
+    "description": "The restrictions don't apply to the company's internal research models. Anthropic acknowledged that its safeguards could block legitimate research, particularly",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-19T18:42:31.728Z",
+    "published": "Sat, 19 Dec 2026 15:19:12 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2345283/smartwatch-battery-dies-fast-cold-weather/",
+    "title": "Why your smartwatch battery dies so fast in cold weather (and how to prevent it)",
+    "description": "Frozen commutes, snowy trails and Canadian winter mornings all test a smartwatch. A few small habits decide whether it lasts until dinner or quits by lunch.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-19T18:42:34.343Z",
+    "published": "Sat, 19 Dec 2026 18:30:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2343104/subaru-trailseeker-features-wish-every-car-had/",
+    "title": "6 Subaru Trailseeker features we wish every car had",
+    "description": "Subaru&#39;s 2026 Trailseeker has a lot of technical features we demand to see in other cars.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-19T18:42:34.343Z",
+    "published": "Sat, 19 Dec 2026 18:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2345257/extended-warranty-alternatives-best-value/",
+    "title": "Extended warranties aren't always the best bang for the buck – do this instead",
+    "description": "Extended warranties are a profitable upsell for retailers, but they rarely pay off for shoppers. Here&#39;s what to know before you say yes at checkout.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-19T18:42:34.343Z",
+    "published": "Sat, 19 Dec 2026 17:45:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2345241/how-to-recover-deleted-texts-iphone-android/",
+    "title": "How to recover deleted texts on your iPhone or Android",
+    "description": "Deleting texts can feel liberating - until you realize you shouldn&#39;t have done so. Thankfully, you can recover them, provided you don&#39;t wait too long.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-19T18:42:34.343Z",
+    "published": "Sat, 19 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/",
+    "title": "Google released Gemini Decision 2 — here's what's new and better than before",
+    "description": "The new decision model is both faster and more accurate than Gemini Decision 1.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-19T18:42:34.343Z",
+    "published": "Sat, 19 Dec 2026 16:30:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2345232/icloud-email-cant-access-on-iphone/",
+    "title": "5 possible reasons why your iPhone won't let you access iCloud email",
+    "description": "When Apple&#39;s Mail app suddenly goes quiet, the cause is usually mundane. Work through these quick checks before assuming anything is permanently broken.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-19T18:42:34.343Z",
+    "published": "Sat, 19 Dec 2026 16:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2346882/best-monitor-settings-for-eye-strain/",
+    "title": "These 5 settings can make your monitor easier on the eyes",
+    "description": "Eye strain isn&#39;t inevitable if you have to use a computer all day. Changing your habits and a few settings can help make the experience more comfortable.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-19T18:42:34.343Z",
+    "published": "Sat, 19 Dec 2026 15:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2345216/how-much-would-it-cost-replace-iphone-battery-out-of-warranty/",
+    "title": "How much would it cost to replace an out-of-warranty iPhone battery?",
+    "description": "Every iPhone battery fails eventually, and when that time comes, you&#39;d best be ready to pay for a replacement. How much that&#39;ll cost depends on several factors.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-19T18:42:34.343Z",
+    "published": "Sat, 19 Dec 2026 15:00:00 +0000"
   }
 ]
