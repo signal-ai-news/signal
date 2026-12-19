@@ -130936,5 +130936,60 @@
     "category": "news",
     "discovered": "2026-12-19T02:31:26.837Z",
     "published": "Fri, 18 Dec 2026 23:33:08 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/x-humanoid-launches-tianyi-3-0-at-global-ecosystem-conference/",
+    "title": "X-Humanoid Launches TianYi 3.0 at Global Ecosystem Conference",
+    "description": "X-Humanoid launched TianYi 3.0 at its Global Ecosystem Partner Conference in Yizhuang, Beijing, on December 19, 2026, adding a new robot to a hardware lineup built for developing and deploying embodied AI. The official conference program placed the product launch at 11:00 a.m. local time, with later",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-19T08:26:46.462Z",
+    "published": "Sat, 19 Dec 2026 07:22:04 +0000",
+    "processed": true,
+    "processedAt": "2026-12-19T08:28:59.836Z"
+  },
+  {
+    "url": "https://www.unite.ai/metas-muse-interests-connector-will-share-preference-summaries/",
+    "title": "Meta’s Muse Interests Connector Will Share Preference Summaries",
+    "description": "Meta is connecting its Muse AI agent to personalization across Instagram and Facebook through editable summaries of users’ interests and shopping preferences. The company introduced the Interests connector on December 18, 2026, with a rollout over the coming days in most regions and no use for ad pe",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-19T08:26:46.462Z",
+    "published": "Sat, 19 Dec 2026 03:25:03 +0000",
+    "processed": true,
+    "processedAt": "2026-12-19T08:28:59.836Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-startups/can-this-indian-ai-startup-help-end-six-infectious-diseases",
+    "title": "Can This Indian AI Startup Help End 6 Infectious Diseases?",
+    "description": "Froncort AI is using geospatial AI to help ASHA workers decide where to screen patients for TB, whom to approach, and where to send samples.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-19T08:26:49.113Z",
+    "published": "Sat, 19 Dec 2026 05:30:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-19T08:28:59.836Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code",
+    "title": "Anthropic Debuts Rattle, a Programming Language Built to Verify AI Code",
+    "description": "Rattle uses a dependent type system and a proof assistant called AnTT to mathematically verify programs. Anthropic warns against deploying it in production.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-19T08:26:49.113Z",
+    "published": "Sat, 19 Dec 2026 05:26:48 GMT",
+    "processed": true,
+    "processedAt": "2026-12-19T08:28:59.836Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-startups/every-indian-ai-funding-round-of-2026-ranked",
+    "title": "Every Indian AI Funding Round of 2026, Ranked From Sarvam to the Smallest Seed Cheque",
+    "description": "All 90 Indian AI and deep-tech startup rounds AIM reported in 2026, ranked by size, with sectors, cities and the infrastructure deals that dwarfed them.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-19T08:26:49.113Z",
+    "published": "Sat, 19 Dec 2026 04:30:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-19T08:28:59.836Z"
   }
 ]
