@@ -131623,5 +131623,258 @@
     "category": "news",
     "discovered": "2026-12-19T18:42:34.343Z",
     "published": "Sat, 19 Dec 2026 15:00:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-19T21:57:52.144Z",
+    "published": "Sat, 19 Dec 2026 20:43:28 +0000",
+    "processed": true,
+    "processedAt": "2026-12-19T22:00:24.768Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-19T21:57:52.144Z",
+    "published": "Sat, 19 Dec 2026 20:05:57 +0000",
+    "processed": true,
+    "processedAt": "2026-12-19T22:00:24.768Z"
+  },
+  {
+    "url": "https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507",
+    "title": "Human babies are better than AI at learning language",
+    "description": "Article URL: https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507\nComments URL: https://news.ycombinator.com/item?id=50970467\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T21:57:59.305Z",
+    "published": "Sat, 19 Dec 2026 21:40:42 +0000",
+    "processed": true,
+    "processedAt": "2026-12-19T22:00:24.768Z"
+  },
+  {
+    "url": "https://jwaschkau.github.io/music-demo/",
+    "title": "I gave 9 AI models the same prompts to compose with my synth engine",
+    "description": "Article URL: https://jwaschkau.github.io/music-demo/\nComments URL: https://news.ycombinator.com/item?id=50970451\nPoints: 1\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T21:57:59.305Z",
+    "published": "Sat, 19 Dec 2026 21:38:58 +0000",
+    "processed": true,
+    "processedAt": "2026-12-19T22:00:24.768Z"
+  },
+  {
+    "url": "https://dumpclaude.com/",
+    "title": "Cancel Claude and Keep AI Research Open",
+    "description": "Article URL: https://dumpclaude.com/\nComments URL: https://news.ycombinator.com/item?id=50970379\nPoints: 40\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T21:57:59.305Z",
+    "published": "Sat, 19 Dec 2026 21:29:21 +0000",
+    "processed": true,
+    "processedAt": "2026-12-19T22:00:24.768Z"
+  },
+  {
+    "url": "https://github.com/atomic14/chess-tutor",
+    "title": "Show HN: Claude Code Chess Tutor",
+    "description": "Article URL: https://github.com/atomic14/chess-tutor\nComments URL: https://news.ycombinator.com/item?id=50970087\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T21:57:59.305Z",
+    "published": "Sat, 19 Dec 2026 20:58:20 +0000"
+  },
+  {
+    "url": "https://forgeeks.me/claude-quick-write-live-translation-guide/",
+    "title": "Claude Quick Write and Live Translation: Setup, Shortcuts, and Privacy Rules",
+    "description": "Article URL: https://forgeeks.me/claude-quick-write-live-translation-guide/\nComments URL: https://news.ycombinator.com/item?id=50970028\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T21:57:59.305Z",
+    "published": "Sat, 19 Dec 2026 20:51:52 +0000"
+  },
+  {
+    "url": "https://www.businessinsider.com/levent-alpoge-anthropic-math-apology-2026-12",
+    "title": "Levent Alpöge apologizes for 'unusual' behavior, blames Claude and himself",
+    "description": "Article URL: https://www.businessinsider.com/levent-alpoge-anthropic-math-apology-2026-12\nComments URL: https://news.ycombinator.com/item?id=50969969\nPoints: 4\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T21:57:59.305Z",
+    "published": "Sat, 19 Dec 2026 20:46:30 +0000"
+  },
+  {
+    "url": "https://github.com/Prefrontal-AI/latent-sparse-attention",
+    "title": "Scaling LLM Context Up to 10M Tokens with Latent Sparse Attention",
+    "description": "Article URL: https://github.com/Prefrontal-AI/latent-sparse-attention\nComments URL: https://news.ycombinator.com/item?id=50969812\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T21:57:59.305Z",
+    "published": "Sat, 19 Dec 2026 20:32:13 +0000"
+  },
+  {
+    "url": "https://antonioferrara.me/posts/ai-doomscroll/",
+    "title": "How I make AI doomscroll for me",
+    "description": "Article URL: https://antonioferrara.me/posts/ai-doomscroll/\nComments URL: https://news.ycombinator.com/item?id=50969732\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T21:57:59.305Z",
+    "published": "Sat, 19 Dec 2026 20:26:26 +0000"
+  },
+  {
+    "url": "https://www.seattletimes.com/seattle-news/uw-nobel-laureate-david-baker-apologizes-as-ai-review-flags-papers/",
+    "title": "UW Nobel laureate David Baker apologizes as AI review flags papers",
+    "description": "Article URL: https://www.seattletimes.com/seattle-news/uw-nobel-laureate-david-baker-apologizes-as-ai-review-flags-papers/\nComments URL: https://news.ycombinator.com/item?id=50969712\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T21:57:59.305Z",
+    "published": "Sat, 19 Dec 2026 20:24:35 +0000"
+  },
+  {
+    "url": "https://veriline.org",
+    "title": "Show HN: VeriLine – SoC Approval and LLM gateway attestation for AI code",
+    "description": "Article URL: https://veriline.org\nComments URL: https://news.ycombinator.com/item?id=50969600\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T21:57:59.305Z",
+    "published": "Sat, 19 Dec 2026 20:13:15 +0000"
+  },
+  {
+    "url": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94",
+    "title": "US cyber insurance claims hit record after surge in AI-powered attacks",
+    "description": "Article URL: https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94\nComments URL: https://news.ycombinator.com/item?id=50969589\nPoints: 4\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T21:57:59.305Z",
+    "published": "Sat, 19 Dec 2026 20:12:11 +0000"
+  },
+  {
+    "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+    "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+    "description": "Article URL: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/\nComments URL: https://news.ycombinator.com/item?id=50969502\nPoints: 25\n# Comments: 4",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T21:57:59.305Z",
+    "published": "Sat, 19 Dec 2026 20:04:52 +0000"
+  },
+  {
+    "url": "https://twitter.com/heymakio/status/2134046130199826696",
+    "title": "Ask HN: How much has AI improved your work over the past 6 months?",
+    "description": "Article URL: https://twitter.com/heymakio/status/2134046130199826696\nComments URL: https://news.ycombinator.com/item?id=50969498\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T21:57:59.305Z",
+    "published": "Sat, 19 Dec 2026 20:04:38 +0000"
+  },
+  {
+    "url": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927",
+    "title": "We're Seeing a Desire for National AI Regulation",
+    "description": "Article URL: https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927\nComments URL: https://news.ycombinator.com/item?id=50969475\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T21:57:59.305Z",
+    "published": "Sat, 19 Dec 2026 20:02:47 +0000"
+  },
+  {
+    "url": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd",
+    "title": "Anthropic debates whether AI chatbot might deserve rights",
+    "description": "Article URL: https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd\nComments URL: https://news.ycombinator.com/item?id=50969461\nPoints: 8\n# Comments: 3",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T21:57:59.305Z",
+    "published": "Sat, 19 Dec 2026 20:01:54 +0000"
+  },
+  {
+    "url": "https://boliv.substack.com/p/iterating-with-ai-in-product-development",
+    "title": "Iterating with AI in Product Development",
+    "description": "Article URL: https://boliv.substack.com/p/iterating-with-ai-in-product-development\nComments URL: https://news.ycombinator.com/item?id=50969373\nPoints: 1\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T21:57:59.305Z",
+    "published": "Sat, 19 Dec 2026 19:56:42 +0000"
+  },
+  {
+    "url": "https://www.theatlantic.com/international/2026/12/nvidia-huang-selling-chips/689862/",
+    "title": "The Case Against Banning AI Chips to China",
+    "description": "Article URL: https://www.theatlantic.com/international/2026/12/nvidia-huang-selling-chips/689862/\nComments URL: https://news.ycombinator.com/item?id=50969329\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T21:57:59.305Z",
+    "published": "Sat, 19 Dec 2026 19:53:17 +0000"
+  },
+  {
+    "url": "https://k1024.org/posts/2026/2026-12-19-debian-ai-assisted-packaging-workflow/",
+    "title": "Debian: My AI-assisted packaging workflow",
+    "description": "Article URL: https://k1024.org/posts/2026/2026-12-19-debian-ai-assisted-packaging-workflow/\nComments URL: https://news.ycombinator.com/item?id=50969266\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T21:57:59.305Z",
+    "published": "Sat, 19 Dec 2026 19:48:23 +0000"
+  },
+  {
+    "url": "https://text.npr.org/nx-s1-6081325",
+    "title": "Four states are suing AI giants. New Mexico's Attorney General explains why",
+    "description": "Article URL: https://text.npr.org/nx-s1-6081325\nComments URL: https://news.ycombinator.com/item?id=50969085\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-19T21:57:59.305Z",
+    "published": "Sat, 19 Dec 2026 19:32:17 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+    "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+    "description": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted about the most",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-19T21:58:05.974Z",
+    "published": "Sat, 19 Dec 2026 18:46:58 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+    "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+    "description": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model.\nThe post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared firs",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-19T21:58:13.741Z",
+    "published": "Sat, 19 Dec 2026 19:11:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/pixverse-review/",
+    "title": "PixVerse Review: Up to 60-Second AI Videos From One Prompt",
+    "description": "Most AI video clips end just as they get interesting. You get five or ten seconds, then you have to generate the next shot, hope the character still looks the same, and stitch it all together yourself. By the time you have a 30 second video, you&#039;ve spent an afternoon and most of your credits. P",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-19T21:58:14.489Z",
+    "published": "Sat, 19 Dec 2026 19:39:57 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2345288/how-to-mass-delete-all-emails-icloud/",
+    "title": "You can mass-delete all of your iCloud emails in only a few clicks",
+    "description": "A cluttered inbox can eat into your iCloud storage fast. Here&#39;s how the Mail app on your iPhone or iPad can help you clean house in a few taps.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-19T21:58:17.923Z",
+    "published": "Sat, 19 Dec 2026 20:30:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2345279/what-do-macbook-cursor-moving-on-its-own/",
+    "title": "What to do if your MacBook cursor keeps moving on its own",
+    "description": "A cursor moving on its own can be creepy. Thankfully, it&#39;s probably not a ghost taking over your MacBook. Here are some places and settings to check.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-19T21:58:17.923Z",
+    "published": "Sat, 19 Dec 2026 19:45:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2345276/windows-security-settings-you-should-check/",
+    "title": "6 Windows security settings you should check immediately",
+    "description": "A quick security tune-up will make sure your system is protected against threats like hacking, malware and prying eyes.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-19T21:58:17.923Z",
+    "published": "Sat, 19 Dec 2026 19:15:00 +0000"
   }
 ]
