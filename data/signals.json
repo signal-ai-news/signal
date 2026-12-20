@@ -15164,7 +15164,9 @@
     "source": "ZDNet AI",
     "category": "news",
     "discovered": "2026-08-04T20:58:50.731Z",
-    "published": "Tue, 04 Aug 2026 16:27:34 GMT"
+    "published": "Tue, 04 Aug 2026 16:27:34 GMT",
+    "processed": true,
+    "processedAt": "2026-12-20T06:03:07.722Z"
   },
   {
     "url": "https://www.engadget.com/2230316/doj-extracts-dollar32-million-from-openai-over-hiring-discrimination-allegations/",
@@ -15173,7 +15175,9 @@
     "source": "Engadget AI",
     "category": "news",
     "discovered": "2026-08-04T20:58:51.315Z",
-    "published": "Tue, 04 Aug 2026 19:19:09 +0000"
+    "published": "Tue, 04 Aug 2026 19:19:09 +0000",
+    "processed": true,
+    "processedAt": "2026-12-20T06:03:07.722Z"
   },
   {
     "url": "https://www.engadget.com/2230268/can-ms-paint-run-doom-yes/",
@@ -131895,5 +131899,38 @@
     "published": "Sat, 19 Dec 2026 22:30:00 +0000",
     "processed": true,
     "processedAt": "2026-12-20T00:41:48.795Z"
+  },
+  {
+    "url": "https://www.unite.ai/openai-releases-model-generated-proof-of-bsd-rank-conjecture/",
+    "title": "OpenAI Releases Model-Generated Proof of BSD Rank Conjecture",
+    "description": "OpenAI has released a model-generated preprint and an accompanying Lean formalization asserting the rank case of the Birch–Swinnerton–Dyer conjecture for every elliptic curve over the rationals. The December 19, 2026 work equates the number of independent rational points on a curve, modulo torsion,",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-20T06:00:53.306Z",
+    "published": "Sun, 20 Dec 2026 02:05:11 +0000",
+    "processed": true,
+    "processedAt": "2026-12-20T06:03:07.725Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/global-tech/the-top-10-biggest-tech-acquisitions-of-2026-explained",
+    "title": "The Top 10 Biggest Tech Acquisitions of 2026 Explained",
+    "description": "From AI coding and model development to cybersecurity and data centres, 2026 saw companies spending billions to secure their next competitive advantage.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-20T06:00:55.609Z",
+    "published": "Sun, 20 Dec 2026 04:50:32 GMT",
+    "processed": true,
+    "processedAt": "2026-12-20T06:03:07.725Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled",
+    "title": "India Promised a Dozen Foundation Models in 2026 and Only One Reached Real Scale",
+    "description": "Sarvam, BharatGen, Soket, Gnani, CoRover, Tech Mahindra, Fractal and Krutrim rated on what they launched in 2026 and who actually uses their models.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-20T06:00:55.609Z",
+    "published": "Sun, 20 Dec 2026 04:30:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-20T06:03:07.725Z"
   }
 ]
