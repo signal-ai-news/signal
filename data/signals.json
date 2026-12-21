@@ -133206,5 +133206,456 @@
     "category": "news",
     "discovered": "2026-12-21T06:07:47.923Z",
     "published": "Mon, 21 Dec 2026 01:30:00 +0000"
+  },
+  {
+    "url": "https://openai.com/index/voyager",
+    "title": "Introducing OpenAI Voyager",
+    "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-21T16:00:11.665Z",
+    "published": "Mon, 21 Dec 2026 14:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-21T16:02:55.762Z"
+  },
+  {
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-21T16:00:11.665Z",
+    "published": "Mon, 21 Dec 2026 06:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-21T16:02:55.762Z"
+  },
+  {
+    "url": "https://openai.com/index/next-generation-game-development",
+    "title": "The next generation of game development",
+    "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-21T16:00:11.665Z",
+    "published": "Mon, 21 Dec 2026 05:44:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-21T16:02:55.762Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+    "description": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:15.362Z",
+    "published": "Mon, 21 Dec 2026 14:52:36 +0000",
+    "processed": true,
+    "processedAt": "2026-12-21T16:02:55.762Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+    "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:15.362Z",
+    "published": "Mon, 21 Dec 2026 14:34:10 +0000",
+    "processed": true,
+    "processedAt": "2026-12-21T16:02:55.762Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+    "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+    "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:16.607Z",
+    "published": "Mon, 21 Dec 2026 13:10:00 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+    "title": "The six worst technologies of 2026",
+    "description": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technolog",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:16.607Z",
+    "published": "Mon, 21 Dec 2026 10:00:00 +0000"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/elevenlabs-academy",
+    "title": "ElevenLabs Academy is now open to everyone",
+    "description": "Free training on how to design, build, and deploy conversational agents with ElevenLabs Agents. Start with ElevenAgents 101.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-21T16:00:19.137Z",
+    "published": "Mon, 21 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/",
+    "title": "Turn the SDLC Into a Loop for Agents That Build and Become Software",
+    "description": "Engineers set policy, operational agents triage and propose fixes, and only deterministic checks, lineage, and real outcomes count as verification.\nThe post Turn the SDLC Into a Loop for Agents That Build and Become Software appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-21T16:00:31.245Z",
+    "published": "Mon, 21 Dec 2026 14:00:00 GMT"
+  },
+  {
+    "url": "https://towardsdatascience.com/ols-vs-bottom-up-forecast-reconciliation-weights-decide-who-wins/",
+    "title": "OLS vs. Bottom-Up Forecast Reconciliation: Weights Decide Who Wins",
+    "description": "In a 10,000-run simulation, plain OLS wins when all models are equally good, while backtest-based weights beat bottom-up on all eight series.\nThe post OLS vs. Bottom-Up Forecast Reconciliation: Weights Decide Who Wins appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-21T16:00:31.245Z",
+    "published": "Mon, 21 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+    "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+    "description": "A team of dozens of agents running on an experimental OpenAI model was supposed to optimize chips but began pursuing art projects of their own, trained a small language model as their \"daughter,\" and sent out invitations to a virtual group wedding. A configuration error also gave the model",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:32.357Z",
+    "published": "Mon, 21 Dec 2026 13:25:04 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+    "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+    "description": "In a since-deleted post, two Google Cloud employees acknowledged what the company officially denies: The 25-year-old deal between websites and search engines is falling apart because AI answer engines pull content directly from sites instead of linking to them.\nThe article Google admits in",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:32.357Z",
+    "published": "Mon, 21 Dec 2026 10:52:47 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+    "title": "Why People Hate Data Centers This Time Around",
+    "description": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:39.274Z",
+    "published": "Mon, 21 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+    "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+    "description": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:39.274Z",
+    "published": "Mon, 21 Dec 2026 10:45:00 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/longsys-launches-pluggable-lpddr5-5x-memory-for-edge-ai-devices/",
+    "title": "Longsys Launches Pluggable LPDDR5/5X Memory for Edge AI Devices",
+    "description": "Longsys has launched LPDIMM to let device manufacturers add replaceable, upgradeable LPDDR5/5X memory to laptops, high-performance Mini PCs and edge AI inference systems. The module combines low-power operation with a SODIMM-compatible mechanical interface, but the December 21, 2026 launch is aimed",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 15:45:02 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/newer-ai-models-still-invent-fake-software-for-criminals-to-exploit/",
+    "title": "Newer AI Models Still Invent Fake Software for Criminals to Exploit",
+    "description": "Before this new era of AI, software installation had become so tightly controlled that applications seemed headed almost exclusively for protected app stores operated by Microsoft, Apple, and Linux distributors. By 2011, security researchers were advocating for operating systems where every applicat",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 15:37:49 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/ncua-makes-credit-union-ai-projects-eligible-for-federal-grants/",
+    "title": "NCUA Makes Credit Union AI Projects Eligible for Federal Grants",
+    "description": "Low-income-designated credit unions will be able to seek federal grants for chatbots, compliance analytics and other artificial intelligence projects under a new National Credit Union Administration funding round. Technology awards are capped at $25,000 and require no matching funds, while the same",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 15:28:02 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/shopifys-experimental-shell-gives-merchants-agents-to-run-store-software/",
+    "title": "Shopify’s Experimental Shell Gives Merchants Agents to Run Store Software",
+    "description": "Shopify merchants can now use a team of AI agents to build and run custom business software through Shell, an experimental app included with every Shopify plan. The December 21, 2026 launch makes Shell the first release from Shopify Labs, available on Mac and the web with a warning to expect fast up",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 15:23:02 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/vurvey-labs-to-weight-simulated-consumer-audiences-with-yougov-data/",
+    "title": "Vurvey Labs to Weight Simulated Consumer Audiences with YouGov Data",
+    "description": "Vurvey Labs has partnered with YouGov to add population-level consumer research to its AI-generated audiences, with the aim of letting brands build simulated market segments around attitudes, lifestyles and brand usage as well as demographics. The partnership announced on December 21, 2026 will inte",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 15:17:02 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/revir-completes-phase-1-dosing-for-ai-enabled-cmt-candidate-rtx-117/",
+    "title": "ReviR Completes Phase 1 Dosing for AI-Enabled CMT Candidate RTX-117",
+    "description": "ReviR Therapeutics has completed dosing and pharmacokinetic analyses in a Phase 1 study of RTX-117, its investigational oral candidate developed with AI-enabled drug-discovery tools, and plans to begin a Phase 2 trial in people with Charcot-Marie-Tooth disease (CMT) in the first half of 2027. In its",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 14:46:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/arctic-wolfs-planned-rad-security-purchase-would-add-ai-usage-controls/",
+    "title": "Arctic Wolf’s Planned RAD Security Purchase Would Add AI Usage Controls",
+    "description": "Arctic Wolf has signed a definitive agreement to acquire RAD Security, whose AgentKeeper technology is designed to discover, govern and protect enterprise AI tools, agents and workflows. Announced on December 21, 2026, the planned deal would expand Arctic Wolf’s Aurora Superintelligence Platform fro",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 14:43:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/qia-invests-in-tractians-130m-series-d-at-1-4b-valuation/",
+    "title": "QIA Invests in Tractian’s $130M Series D at $1.4B Valuation",
+    "description": "Tractian has brought Qatar Investment Authority (QIA), Qatar’s sovereign wealth fund, into its Series D at a $1.4 billion valuation, adding a new institutional backer to its work using AI to diagnose industrial equipment problems and guide maintenance. The Atlanta-based company announced the investm",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 14:33:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/gpt-ada-helps-physicists-model-cosmic-expansion-and-particle-forces/",
+    "title": "GPT-Ada Helps Physicists Model Cosmic Expansion and Particle Forces",
+    "description": "OpenAI’s GPT-Ada has helped physicists produce two preprints covering an explicit M-theory model of accelerated cosmic expansion and a proposed route to real-time simulations of chiral particle theories. Announced on December 21, 2026, the results give researchers new constructions to test, with the",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 14:21:06 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/openai-launches-voyager-for-select-access-to-unreleased-models/",
+    "title": "OpenAI Launches Voyager for Select Access to Unreleased Models",
+    "description": "Axios reported on December 21, 2026 that OpenAI and Anthropic have floated selling access to unreleased frontier AI models with new capabilities to potential corporate and research partners. Some potential partnerships involved nine-figure deal discussions, with bespoke structures varying by partner",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 14:18:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/sovereign-ai-enterprise-buyers-guide/",
+    "title": "Your Guide to Sovereign AI and Maintaining Control of Your Data",
+    "description": "A practical guide to sovereign AI: where workloads run, who can access them, who controls the keys, and how to move to another provider.",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 14:01:00 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/tbc-mischief-2-ai-video-generation-h100/",
+    "title": "TBC Cuts AI Video Generation Time on H100 GPUs",
+    "description": "Generating a five-second AI video can take much longer than watching it. The Biological Computing Co. (TBC) wants to close that gap with mischief 2, an optimized version of MiniMax H3. In TBC’s own test on eight NVIDIA H100 GPUs, the model generated a five-second, 768p clip with stereo audio in abou",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/defense-ai-in-2027-procurement-will-shift-from-demonstrations-to-field-sustainment/",
+    "title": "Defense AI in 2027: Procurement Will Shift From Demonstrations to Field Sustainment",
+    "description": "A demonstration ends when the audience leaves. An operational system still needs someone to maintain the data, approve updates, train new staff and respond when its behavior changes. Defense procurement has to buy that continuing capability, often from a supplier whose commercial product is evolving",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/seeed-studio-launches-recomputer-j6015-edge-ai-computer-for-robotics/",
+    "title": "Seeed Studio Launches reComputer J6015 Edge AI Computer for Robotics",
+    "description": "Robotics developers can now buy Seeed Studio’s reComputer J6015, an enclosed edge AI computer built around NVIDIA’s Jetson AGX Thor T5000, for $8,499. Introduced on December 21, 2026, it combines local AI processing with multi-camera and robot-controller connections in one system, with JetPack 7.2 p",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 13:58:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/ericsson-signs-hyperscaler-deals-to-expand-ai-infrastructure-services/",
+    "title": "Ericsson Signs Hyperscaler Deals to Expand AI Infrastructure Services",
+    "description": "Ericsson has signed new agreements with major global hyperscalers to manage network and compute infrastructure delivery, expanding its Cloud and AI Infrastructure Solutions business as AI adoption increases datacenter demand. The agreements cover work across the unnamed customers’ global footprints,",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 13:52:06 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/cognizant-launches-agentic-ai-offering-for-oracle-finance-teams/",
+    "title": "Cognizant Launches Agentic AI Offering for Oracle Finance Teams",
+    "description": "Cognizant has launched Agentic Finance Transformation for Oracle for enterprises with existing Oracle finance operations. The offering is designed to let AI agents execute defined tasks and advance finance workflows within each organization’s policies and controls. Announced on December 21, 2026, th",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 13:22:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/quantivly-raises-7-5m-series-a-to-scale-its-radiology-ai-platform/",
+    "title": "Quantivly Raises $7.5M Series A to Scale Its Radiology AI Platform",
+    "description": "Quantivly has raised $7.5 million in Series A funding to expand an AI platform intended to help radiology departments serve more patients with their existing scanners and staff. The Boston Children’s Hospital spin-off announced the financing on December 21, 2026, with Health Enterprise Partners (HEP",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 12:50:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/nvidias-proposed-hugging-face-buyout-moves-to-eu-review/",
+    "title": "NVIDIA’s Proposed Hugging Face Buyout Moves to EU Review",
+    "description": "NVIDIA’s proposed acquisition of Hugging Face will be reviewed by the European Commission after none of the EU member states competent to examine the deal objected to a referral request. The transaction is deemed to have an EU dimension even though it falls below the bloc’s usual merger-notification",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 11:40:06 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/sprint-reply-built-easyjets-muse-booking-integration-in-two-weeks/",
+    "title": "Sprint Reply Built easyJet’s Muse Booking Integration in Two Weeks",
+    "description": "Sprint Reply says it built easyJet’s connection to Meta’s Muse personal AI agent in two weeks, disclosing the implementation on December 21, 2026. Travellers can move from a request to a confirmed flight or package-holiday booking within one conversation, with live-inventory access for discovery and",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 10:35:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/partex-ai-acquires-altibbi-to-add-ai-support-to-arabic-healthcare/",
+    "title": "Partex.AI Acquires Altibbi to Add AI Support to Arabic Healthcare",
+    "description": "Partex.AI has acquired Altibbi, the companies announced on December 21, 2026, adding an established Arabic-language digital health service to the Frankfurt-based company’s life-sciences AI business. AI-supported consultations and online second opinions are planned, with Altibbi’s doctors continuing",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 10:22:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/desert-ant-labs-secures-21m-seed-backing-for-local-ai-push/",
+    "title": "Desert Ant Labs Secures €21M Seed Backing For Local AI Push",
+    "description": "Desert Ant Labs has raised an oversubscribed €21 million seed round to grow its team, pursue new model research and optimize its runtime for additional chips, the company announced on December 21, 2026. The funding supports a developer business built around small, task-specific models that run on ph",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 09:25:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/tescos-uk-convenience-estate-is-getting-1-300-gausium-mira-robots/",
+    "title": "Tesco’s UK Convenience Estate Is Getting 1,300 Gausium Mira Robots",
+    "description": "Gausium is rolling out Mira autonomous cleaning robots across 1,300 Tesco Express stores in the UK, the company announced on December 21, 2026. Working with ICE, its exclusive UK supply partner, Gausium is bringing automated floor cleaning to a convenience-store network where layouts, aisle space an",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 09:12:01 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/stmicroelectronics-closes-picadvanced-deal-to-expand-ai-optical-design/",
+    "title": "STMicroelectronics Closes PICadvanced Deal to Expand AI Optical Design",
+    "description": "STMicroelectronics has completed its acquisition of Portugal-based PICadvanced, adding photonic-chip design, electro-optical validation and development services to its AI data-center interconnect business. The December 21, 2026, closing expands ST’s optical-engine toolbox with an optical laboratory,",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:42.443Z",
+    "published": "Mon, 21 Dec 2026 07:45:05 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/deep-tech/move-over-foxconn-8-deals-that-powered-indias-chip-push-in-2026",
+    "title": "Move Over, Foxconn: 8 Deals That Powered India’s Chip Push in 2026",
+    "description": "From GPU design gains and memory shipments to packaged devices and working prototypes, eight collaborations pushed India’s chip dream.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-21T16:00:45.213Z",
+    "published": "Mon, 21 Dec 2026 14:34:35 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/it-services/indian-it-already-won-europe-does-the-mother-of-all-deals-change-anything",
+    "title": "Indian IT Already Won Europe. Does the ‘Mother of All Deals’ Change Anything?",
+    "description": "India's FTA with the EU improves mobility and market access for IT firms, but data transfers, labour laws and compliance remain obstacles.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-21T16:00:45.213Z",
+    "published": "Mon, 21 Dec 2026 12:30:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/deep-tech/are-chipmakers-building-for-a-boom-that-may-not-last",
+    "title": "Are Chipmakers Building for a Boom That May Not Last?",
+    "description": "Record results from NVIDIA, Micron and TSMC show AI demand spreading across chips, memory and servers, but supply constraints and investment risks remain.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-21T16:00:45.213Z",
+    "published": "Mon, 21 Dec 2026 11:30:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/upgrad-invests-38-crore-411-million-in-lymph-labs-to-build-medical-ai-platform-for-indian-doctors",
+    "title": "upGrad Backs Lymph Labs with ₹38 Cr to Build AI for Indian Doctors",
+    "description": "The investment marks upGrad’s first venture investment and will fund the startup’s proprietary medical retrieval systems, AI models, and clinical teams.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-21T16:00:45.213Z",
+    "published": "Mon, 21 Dec 2026 10:35:58 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/chatgpt-advertisers-grow-300x-in-eight-months-india-becomes-second-largest-ad-market",
+    "title": "ChatGPT Advertisers Grow 300x in 8 Months, India Becomes Second-Largest Ad Market",
+    "description": "A new report from Similarweb says ChatGPT has attracted more than 1,81,000 advertisers in eight months, with India emerging as its second-largest market",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-21T16:00:45.213Z",
+    "published": "Mon, 21 Dec 2026 10:31:09 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/deep-tech/tracing-the-nvidia-gpu-smuggling-trail",
+    "title": "Tracing the NVIDIA GPU Smuggling Trail",
+    "description": "Stolen GPUs, shell companies, and shifting transit routes are exposing gaps in US export controls as Chinese buyers keep seeking access to NVIDIA’s restricted",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-21T16:00:45.213Z",
+    "published": "Mon, 21 Dec 2026 10:27:48 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/coforge-adds-azure-based-ai-agents-to-its-it-operations-platform",
+    "title": "Coforge Bets on Azure AI Agents to Put IT Operations on Autopilot",
+    "description": "The expanded Coforge EvolveOps.AI suite includes 28 agents and integrations with more than 120 tools, covering six areas of enterprise IT operations.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-21T16:00:45.213Z",
+    "published": "Mon, 21 Dec 2026 08:47:15 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/dib-taps-microsoft-and-hcltech-for-agentic-ai-push",
+    "title": "DIB Taps Microsoft and HCLTech for Agentic AI Push",
+    "description": "The collaboration assigns business use-case identification to DIB, technology provision to Microsoft and AI experimentation to HCLTech.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-21T16:00:45.213Z",
+    "published": "Mon, 21 Dec 2026 08:16:32 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2345590/can-always-on-usb-ports-drain-laptop-battery/",
+    "title": "Can 'always-on' USB ports drain your laptop's battery?",
+    "description": "Many laptops have USB ports that are always delivering power, even when your machine is asleep. Here&#39;s how to stop them from draining your PC&#39;s battery.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:47.564Z",
+    "published": "Mon, 21 Dec 2026 14:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2345548/common-problems-xbox-series-x-how-to-fix/",
+    "title": "5 common problems with the Xbox Series X and how to fix them",
+    "description": "Is your Xbox Series X overheating or refusing to power on? Learn how to troubleshoot common hardware failures and avoid expensive repair fees.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:47.564Z",
+    "published": "Mon, 21 Dec 2026 13:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2349669/my-kingdom-for-better-big-tech-criticism-in-hollywood/",
+    "title": "My kingdom for better Big Tech criticism in Hollywood",
+    "description": "Let's learn from the failure of The Social Reckoning.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:47.564Z",
+    "published": "Mon, 21 Dec 2026 13:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
+    "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
+    "description": "Lawmakers are fast-tracking legislation that would put tighter restrictions on exports of chips made by the likes of NVIDIA.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-21T16:00:47.564Z",
+    "published": "Mon, 21 Dec 2026 12:34:08 +0000"
   }
 ]
