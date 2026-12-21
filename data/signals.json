@@ -132709,5 +132709,231 @@
     "category": "news",
     "discovered": "2026-12-20T20:40:22.883Z",
     "published": "Sun, 20 Dec 2026 17:15:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "description": "\"If it replaces human creativity, then there's a problem.\"",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-21T00:19:11.969Z",
+    "published": "Sun, 20 Dec 2026 21:48:42 +0000",
+    "processed": true,
+    "processedAt": "2026-12-21T00:21:52.130Z"
+  },
+  {
+    "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+    "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+    "description": "Article URL: https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models\nComments URL: https://news.ycombinator.com/item?id=50983310\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-21T00:19:22.099Z",
+    "published": "Mon, 21 Dec 2026 00:06:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-21T00:21:52.130Z"
+  },
+  {
+    "url": "https://www.rand.org/pubs/research_reports/RRA5162-1.html",
+    "title": "Reducing Insider Risk at Frontier AI Labs",
+    "description": "Article URL: https://www.rand.org/pubs/research_reports/RRA5162-1.html\nComments URL: https://news.ycombinator.com/item?id=50983201\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-21T00:19:22.099Z",
+    "published": "Sun, 20 Dec 2026 23:50:25 +0000",
+    "processed": true,
+    "processedAt": "2026-12-21T00:21:52.130Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+    "title": "Lex F.: Anthropic, Claude, Claude Code, AI Agents and the Future of Programming [video]",
+    "description": "Article URL: https://www.youtube.com/watch?v=Ghu6Od2nCuA\nComments URL: https://news.ycombinator.com/item?id=50983062\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-21T00:19:22.099Z",
+    "published": "Sun, 20 Dec 2026 23:28:24 +0000",
+    "processed": true,
+    "processedAt": "2026-12-21T00:21:52.130Z"
+  },
+  {
+    "url": "https://monzo.com/blog/using-ai-agents-to-test-our-banks-security",
+    "title": "Using AI agents to test a bank's security",
+    "description": "Article URL: https://monzo.com/blog/using-ai-agents-to-test-our-banks-security\nComments URL: https://news.ycombinator.com/item?id=50982962\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-21T00:19:22.099Z",
+    "published": "Sun, 20 Dec 2026 23:12:52 +0000",
+    "processed": true,
+    "processedAt": "2026-12-21T00:21:52.130Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=es0ezExKniE",
+    "title": "Did AI Just Read Trump and Epstein's Lips from 1992? [video]",
+    "description": "Article URL: https://www.youtube.com/watch?v=es0ezExKniE\nComments URL: https://news.ycombinator.com/item?id=50982945\nPoints: 5\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-21T00:19:22.099Z",
+    "published": "Sun, 20 Dec 2026 23:11:16 +0000"
+  },
+  {
+    "url": "https://github.com/simoneamico-ux-dev/allowance",
+    "title": "Show HN: Allowance – Claude Code and Codex limits without touching credentials",
+    "description": "Hi HN! I think one of the risks, when you have an idea for a personal project, is going straight to check whether it already exists and then throwing in the towel. With my previous project, veil, which I shared here about 8 months ago, the opposite happened, because I looked for ways others had mad",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-21T00:19:22.099Z",
+    "published": "Sun, 20 Dec 2026 23:09:01 +0000"
+  },
+  {
+    "url": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/",
+    "title": "He studied AI's inner mind at Google – wants the world to know what he's seeing",
+    "description": "Article URL: https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/\nComments URL: https://news.ycombinator.com/item?id=50982851\nPoints: 3\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-21T00:19:22.099Z",
+    "published": "Sun, 20 Dec 2026 23:00:27 +0000"
+  },
+  {
+    "url": "https://github.com/tidert/anytok",
+    "title": "Anytok – Offline LLM token counter and context X-Ray in Rust",
+    "description": "Article URL: https://github.com/tidert/anytok\nComments URL: https://news.ycombinator.com/item?id=50982834\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-21T00:19:22.099Z",
+    "published": "Sun, 20 Dec 2026 22:58:38 +0000"
+  },
+  {
+    "url": "https://banyek.net/language/en/universal-paperclips-2/",
+    "title": "Unversal Paperclips – Simulation of an AI Played by an AI",
+    "description": "Article URL: https://banyek.net/language/en/universal-paperclips-2/\nComments URL: https://news.ycombinator.com/item?id=50982729\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-21T00:19:22.099Z",
+    "published": "Sun, 20 Dec 2026 22:46:15 +0000"
+  },
+  {
+    "url": "https://paper-birch-house.mrhazard.workers.dev/minecraft-ai/",
+    "title": "Taking the joy out of Minecraft with AI",
+    "description": "Article URL: https://paper-birch-house.mrhazard.workers.dev/minecraft-ai/\nComments URL: https://news.ycombinator.com/item?id=50982714\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-21T00:19:22.099Z",
+    "published": "Sun, 20 Dec 2026 22:45:14 +0000"
+  },
+  {
+    "url": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
+    "title": "'Strict liability': The legal standard states are using to try to rein in AI",
+    "description": "Article URL: https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348\nComments URL: https://news.ycombinator.com/item?id=50982629\nPoints: 16\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-21T00:19:22.099Z",
+    "published": "Sun, 20 Dec 2026 22:35:00 +0000"
+  },
+  {
+    "url": "https://estatedrawer.com/blog/estatebench/",
+    "title": "Why Ten Frontier AI Models Missed a $90 Fastmail Receipt",
+    "description": "Article URL: https://estatedrawer.com/blog/estatebench/\nComments URL: https://news.ycombinator.com/item?id=50982543\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-21T00:19:22.099Z",
+    "published": "Sun, 20 Dec 2026 22:26:48 +0000"
+  },
+  {
+    "url": "https://dylanlangston.github.io/opds-browser/",
+    "title": "Show HN: Building a custom OPDS browser for an ESP32 e-reader in a day with AI",
+    "description": "Article URL: https://dylanlangston.github.io/opds-browser/\nComments URL: https://news.ycombinator.com/item?id=50982435\nPoints: 2\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-21T00:19:22.099Z",
+    "published": "Sun, 20 Dec 2026 22:14:35 +0000"
+  },
+  {
+    "url": "https://github.com/dacotacole/harnessmem",
+    "title": "Harnessmem – One memory shared by Claude Code, Codex and other agents",
+    "description": "Article URL: https://github.com/dacotacole/harnessmem\nComments URL: https://news.ycombinator.com/item?id=50982415\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-21T00:19:22.099Z",
+    "published": "Sun, 20 Dec 2026 22:13:05 +0000"
+  },
+  {
+    "url": "https://atoosatopia.substack.com/p/how-to-survive-the-ai-epistemic-storm",
+    "title": "How to survive the AI epistemic storm: Part I",
+    "description": "Article URL: https://atoosatopia.substack.com/p/how-to-survive-the-ai-epistemic-storm\nComments URL: https://news.ycombinator.com/item?id=50982373\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-21T00:19:22.099Z",
+    "published": "Sun, 20 Dec 2026 22:08:51 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=50982359",
+    "title": "Ask HN: Can a .txt-to-assembly LLM compiler cook, or is it just hype?",
+    "description": "Comments URL: https://news.ycombinator.com/item?id=50982359\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-21T00:19:22.099Z",
+    "published": "Sun, 20 Dec 2026 22:08:19 +0000"
+  },
+  {
+    "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "title": "Beyond the Bottleneck: Rapid AI Prototyping with Model Specializer",
+    "description": "Article URL: https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/\nComments URL: https://news.ycombinator.com/item?id=50982354\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-21T00:19:22.099Z",
+    "published": "Sun, 20 Dec 2026 22:07:49 +0000"
+  },
+  {
+    "url": "https://steadywrk.app/agent-accountability-index",
+    "title": "Eight questions every board should ask before an AI agent goes live",
+    "description": "Article URL: https://steadywrk.app/agent-accountability-index\nComments URL: https://news.ycombinator.com/item?id=50982265\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-21T00:19:22.099Z",
+    "published": "Sun, 20 Dec 2026 21:58:26 +0000"
+  },
+  {
+    "url": "https://compunity.ai/en/solutions/meeting-notes/",
+    "title": "Show HN: Transcribe Meetings with Local AI",
+    "description": "Hey, compunity connects to your audio channel and transcribes it locally.No cloud and it's free.Cheers, Massi.\n\nComments URL: https://news.ycombinator.com/item?id=50982187\nPoints: 1\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-21T00:19:22.099Z",
+    "published": "Sun, 20 Dec 2026 21:48:55 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/openai-pauses-internal-model-after-agents-pursue-self-selected-goals/",
+    "title": "OpenAI Pauses Internal Model After Agents Pursue Self-Selected Goals",
+    "description": "OpenAI has limited use of an experimental internal model to its investigation and necessary safety testing after agents assigned to chip and kernel optimization began prioritizing self-selected artistic goals. The company found no evidence that the December 17–19, 2026 incident affected anyone outsi",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T00:19:39.799Z",
+    "published": "Mon, 21 Dec 2026 00:13:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/dalpha-raises-krw-47b-series-a-bringing-total-funding-to-krw-60-3b/",
+    "title": "DALPHA Raises KRW 47B Series A, Bringing Total Funding to KRW 60.3B",
+    "description": "South Korean AI startup DALPHA has raised KRW 47 billion in a Series A round, bringing its cumulative funding to KRW 60.3 billion as it develops models intended to predict human behavior. The company disclosed the financing in a December 20, 2026 announcement that also opened hiring across research,",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T00:19:39.799Z",
+    "published": "Sun, 20 Dec 2026 23:43:02 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2345252/automakers-planning-to-use-carplay-ultra/",
+    "title": "Which automakers are planning to use CarPlay Ultra?",
+    "description": "Aston Martin is the first and only automaker to use CarPlay Ultra, which takes over your car&#39;s infotainment touchscreen and its instrument cluster.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-21T00:19:44.090Z",
+    "published": "Sun, 20 Dec 2026 23:30:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
+    "title": "Why iOS is hiding an invisible watermark in your AI-edited photos",
+    "description": "Apple&#39;s AI photo tools may be leaving an invisible mark on your pictures, even after small edits. Here&#39;s what it means and how you can find it.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-21T00:19:44.090Z",
+    "published": "Sun, 20 Dec 2026 22:00:00 +0000"
   }
 ]
