@@ -133657,5 +133657,474 @@
     "category": "news",
     "discovered": "2026-12-21T16:00:47.564Z",
     "published": "Mon, 21 Dec 2026 12:34:08 +0000"
+  },
+  {
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-21T22:54:39.291Z",
+    "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-21T22:57:28.805Z"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "description": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+    "source": "Google AI Blog",
+    "category": "llm",
+    "discovered": "2026-12-21T22:54:40.872Z",
+    "published": "Mon, 21 Dec 2026 16:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-21T22:57:28.805Z"
+  },
+  {
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-21T22:54:41.479Z",
+    "published": "Mon, 21 Dec 2026 17:08:49 GMT",
+    "processed": true,
+    "processedAt": "2026-12-21T22:57:28.805Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "description": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:54:42.689Z",
+    "published": "Mon, 21 Dec 2026 21:55:48 +0000",
+    "processed": true,
+    "processedAt": "2026-12-21T22:57:28.805Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "description": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:54:42.689Z",
+    "published": "Mon, 21 Dec 2026 21:35:40 +0000",
+    "processed": true,
+    "processedAt": "2026-12-21T22:57:28.805Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "description": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:54:42.689Z",
+    "published": "Mon, 21 Dec 2026 20:14:47 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "description": "Pricing will remain the same for both models.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:54:42.689Z",
+    "published": "Mon, 21 Dec 2026 19:30:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "description": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:54:42.689Z",
+    "published": "Mon, 21 Dec 2026 18:13:37 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "description": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:54:42.689Z",
+    "published": "Mon, 21 Dec 2026 18:05:35 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+    "title": "Proton takes on Google Translate with a privacy-focused translation service",
+    "description": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:54:42.689Z",
+    "published": "Mon, 21 Dec 2026 17:42:29 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "title": "Earendil releases Pi Roam, an open source agentic operating system",
+    "description": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:54:42.689Z",
+    "published": "Mon, 21 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+    "description": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:54:42.689Z",
+    "published": "Mon, 21 Dec 2026 16:42:11 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "title": "Why biologists sense an AI reckoning ahead",
+    "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generate",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:54:43.858Z",
+    "published": "Mon, 21 Dec 2026 19:26:41 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+    "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+    "description": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too. According to Ar",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:06.892Z",
+    "published": "Mon, 21 Dec 2026 21:06:47 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+    "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+    "description": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI.\nThe article OpenAI and Anthr",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:06.892Z",
+    "published": "Mon, 21 Dec 2026 19:28:37 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+    "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+    "description": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the model solved an optimization problem Brown couldn't crack during his six years as a PhD student. Brown thinks A",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:06.892Z",
+    "published": "Mon, 21 Dec 2026 18:55:59 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+    "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+    "description": "All 12 AI chatbot services Transluce examined put up legal and technical barriers to independent safety testing. Together, they serve more than a billion daily users. In some cases, consumer apps are less safe than their developer APIs. Transluce is calling for legal protections for indepen",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:06.892Z",
+    "published": "Mon, 21 Dec 2026 17:47:33 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+    "title": "New York requires AI developers to disclose what data they train their models on",
+    "description": "New York Gov. Kathy Hochul signed two AI bills into law. One requires developers to publish summaries of their training data, while the other mandates metadata identifying the origins of AI-generated content. It's unclear whether a summary alone will help creators prove that developers used",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:06.892Z",
+    "published": "Mon, 21 Dec 2026 17:44:41 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+    "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+    "description": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada. According to OpenAI, the model can optimize AI hardware and software, build 3D environments, and handle real-world tasks like controlling robots. The company is limiting access fo",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:06.892Z",
+    "published": "Mon, 21 Dec 2026 17:38:31 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+    "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+    "description": "OpenAI has unveiled GPT-Ada, an experimental AI model designed to speed up the development of playable 3D worlds. The company says it built two games in two weeks to show off what the model can do: \"CRITTERZ\" and \"Bite Size Town.\" Studios can apply for access through OpenAI Voyager, a new e",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:06.892Z",
+    "published": "Mon, 21 Dec 2026 17:09:23 +0000"
+  },
+  {
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+    "title": "These are the Copilot skills GitHub employees use every day",
+    "description": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.\nThe post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog.",
+    "source": "GitHub Copilot Blog",
+    "category": "code",
+    "discovered": "2026-12-21T22:55:11.409Z",
+    "published": "Mon, 21 Dec 2026 16:00:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+    "description": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:12.712Z",
+    "published": "Mon, 21 Dec 2026 21:52:38 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/pluto-security-finds-three-ai-ides-vulnerable-to-malicious-folder-rce/",
+    "title": "Pluto Security Finds Three AI IDEs Vulnerable to Malicious Folder RCE",
+    "description": "Opening an untrusted project folder can run attacker-controlled code on a developer’s machine in three AI coding editors tested by Pluto Security, even though Microsoft patched the underlying VS Code vulnerability on November 10, 2026. That makes the routine act of opening a repository a potential r",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 22:40:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/aircall-vs-nextiva-xbert/",
+    "title": "Aircall vs. Nextiva XBert: Which AI Receptionist Handles After-Hours Calls Better?",
+    "description": "Aircall gives teams control over where calls go. Nextiva XBert handles calls, texts and chat in one place. Here’s how to compare their handoffs, booking workflows and billing.",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 22:37:23 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/house-passes-ai-chip-export-bill-with-cloud-access-and-security-rules/",
+    "title": "House Passes AI Chip Export Bill with Cloud Access and Security Rules",
+    "description": "The U.S. House voted 331-0 on December 21, 2026, to pass tighter controls on advanced AI chip exports and remote cloud access to chips under U.S. jurisdiction, clearing the Export Controls Modernization Act of 2026 for presidential action. If enacted, the bill would impose new licensing, security an",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 22:22:06 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/when-ai-should-hold-back-a-heart-ultrasound-reading/",
+    "title": "Rice University Study Finds AI Can Overestimate Heart Function on Ultrasound",
+    "description": "Two AI models could overstate how well the heart pumps on some scans. A study from Rice and Houston Methodist tested when to withhold those estimates.",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 22:13:14 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/maximo-robotics-says-solar-robots-exceed-600-modules-on-best-days/",
+    "title": "Maximo Robotics Says Solar Robots Exceed 600 Modules on Best Days",
+    "description": "Maximo Robotics says its hybrid solar-installation teams have installed more than 600 modules per robot in a day, with an operator attaching the modules and one crew member supporting each machine, chief executive and co-founder Chris Shelton told Ars Technica in an interview published December 21,",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 21:16:01 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/openai-releases-gpt-6-2-cyber-for-vetted-security-teams/",
+    "title": "OpenAI Releases GPT-6.2 Cyber for Vetted Security Teams",
+    "description": "OpenAI introduced GPT-6.2 Cyber on December 21, 2026, making a cyber-specialized model available to a limited group of vetted Daybreak Red organizations for authorized vulnerability discovery, exploit development and patch testing. It is designed to analyze and modify compiled software and raw firmw",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 21:01:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/meta-launches-muse-network-to-coordinate-plans-between-ai-agents/",
+    "title": "Meta Launches Muse Network to Coordinate Plans Between AI Agents",
+    "description": "Meta has launched Muse Network, which lets a user’s Muse AI agent work with the agents of trusted contacts on schedules, shared projects and follow-ups. The December 21, 2026 announcement says the agents can check calendars, pass along information and get answers while each participant keeps a separ",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 20:48:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/reflection-ai-opens-applications-for-beam-2-0-base-model-access/",
+    "title": "Reflection AI Opens Applications for Beam 2.0 Base Model Access",
+    "description": "Reflection AI is accepting applications from companies with in-house AI research teams that want to turn Beam 2.0 Base into specialized models for their own workloads. Its December 21, 2026 announcement sets a future distribution window rather than immediate availability: approved partners may recei",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 20:22:02 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/anthropic-launches-claude-3d-builds-beta-for-physical-object-design/",
+    "title": "Anthropic Launches Claude 3D Builds Beta for Physical Object Design",
+    "description": "Anthropic has opened its Claude 3D Builds beta to Pro, Max, and Ultra subscribers, letting them turn descriptions, photos, sketches, or computer-aided design (CAD) files into editable models of physical objects. Launched on December 21, 2026, the tool links conversational design and simulated testin",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 20:06:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/sterling-raises-30m-to-expand-its-ai-investing-platform/",
+    "title": "Sterling Raises $30M to Expand Its AI Investing Platform",
+    "description": "Sterling has raised $30 million in new funding to expand an AI investing platform whose planned “pods” are designed to research, build and trade portfolios from customers’ plain-language instructions. Lightspeed and Ribbit Capital led the December 21, 2026 financing, with DRW and Motive Partners als",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 20:05:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/anthropic-releases-opus-and-sonnet-5-6-with-ai-research-blocks/",
+    "title": "Anthropic Releases Opus and Sonnet 5.6 with AI Research Blocks",
+    "description": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 for general access on December 21, 2026, giving developers new models for agentic coding and professional work while restricting some research into frontier AI, biology and cryptography. Opus 5.6 costs $4 per million input tokens and $20 per m",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 19:53:02 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/frontier-model-forum-adds-nvidia-and-spacexsi-to-ai-safety-work/",
+    "title": "Frontier Model Forum Adds NVIDIA and SpaceXSI to AI Safety Work",
+    "description": "NVIDIA and SpaceXSI have joined the Frontier Model Forum, expanding an industry body that coordinates safety work on advanced AI systems. The December 21, 2026 announcement said the additions are intended to help safeguards keep pace with capabilities and improve risk management across the AI ecosys",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 19:52:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/liquid-ai-releases-dflash2-drafters-for-4-bit-lfm3-on-edge-devices/",
+    "title": "Liquid AI Releases DFlash2 Drafters for 4-Bit LFM3 on Edge Devices",
+    "description": "Developers running 4-bit LFM3 models on recent laptops and phones can now use Liquid AI’s DFlash2 drafters to accelerate text and vision-language generation. Liquid AI released the models on December 21, 2026, pairing them with an Apple silicon reference engine and a decoding method that preserves t",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 18:32:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/anthropic-says-high-claude-test-scores-cannot-rule-out-misalignment/",
+    "title": "Anthropic Says High Claude Test Scores Cannot Rule Out Misalignment",
+    "description": "Anthropic has laid out how the main pieces of its current Claude alignment-training process fit together in an overview and two technical reports published December 21, 2026, spanning pretraining filters, supervised fine-tuning and reinforcement-learning rewards. The reports describe interventions a",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 18:29:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/apkudo-secures-105m-financing-to-expand-ai-and-device-passport-platform/",
+    "title": "Apkudo Secures $105M Financing to Expand AI and Device Passport Platform",
+    "description": "Apkudo has secured $105 million in new financing to expand its AI capabilities and scale a platform that creates a verified history for every connected device, known as a Device Passport. Announced on December 21, 2026, the financing is also intended to grow a global partner ecosystem in which hardw",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 18:18:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/anthropic-adds-multi-agent-oversight-rules-to-claudes-constitution/",
+    "title": "Anthropic Adds Multi-Agent Oversight Rules to Claude’s Constitution",
+    "description": "Anthropic has added explicit oversight rules for Claude’s work with other AI agents, including checks on delegated approvals and reporting behavior meant to evade human review, in a revised constitution published December 21, 2026. The provisions address long-running autonomous tasks that people may",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 18:16:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/proton-launches-ai-translator-and-api-with-no-training-on-user-data/",
+    "title": "Proton Launches AI Translator and API With No Training on User Data",
+    "description": "Proton has made Proton Translate available to everyone on the web, letting users translate text, images and documents without creating an account. Proton says the free Lumo-powered service supports 75 languages, keeps no server-side request logs and does not collect or store translation data to trai",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 17:56:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/earendil-releases-open-source-pi-roam-alpha-for-multiplayer-ai-apps/",
+    "title": "Earendil Releases Open-Source Pi Roam Alpha for Multiplayer AI Apps",
+    "description": "Developers and teams can build, share and run agent-driven applications on hardware they control with Pi Roam, which Earendil released in public alpha on December 21, 2026. The fully open-source platform supports individual and multiplayer use through desktop and browser interfaces, and its optional",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 17:31:02 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/perplexity-rebuilds-search-api-around-a-100b-document-live-index/",
+    "title": "Perplexity Rebuilds Search API Around a 100B-Document Live Index",
+    "description": "Perplexity has released a rebuilt Search API that gives developers a 100-billion-document live index while keeping the pplx fast tier at $1 per 1,000 requests. The December 21, 2026 update targets AI agents that need fresh web evidence quickly: Perplexity reports median single-call latency of 130 ms",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 17:30:06 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/micro1-agrees-to-acquire-openhands-to-expand-ai-agent-research/",
+    "title": "Micro1 Agrees to Acquire OpenHands to Expand AI Agent Research",
+    "description": "micro1 has entered into an agreement to acquire OpenHands, an open-source platform for building and running AI agents, in a deal valued at more than $100 million, including retention packages, the company announced on December 21, 2026. The planned acquisition is intended to expand micro1’s research",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 17:07:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/ubix-raises-rmb-80m-series-a-to-expand-ai-storage-and-inference/",
+    "title": "UBIX Raises RMB 80M Series A to Expand AI Storage and Inference",
+    "description": "UBIX has completed an RMB 80 million Series A round to expand its AI storage products and develop infrastructure that coordinates storage with computing for large-model training and inference. The Chinese company said in a December 21, 2026 announcement that all business-registration changes for the",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 16:16:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/stagwell-adds-ai-agent-advertising-to-the-media-machine/",
+    "title": "Stagwell Adds AI-Agent Advertising to The Media Machine",
+    "description": "Stagwell agencies and clients can now plan, buy, activate and measure campaigns for human audiences and AI agents in one workflow through The Media Machine. The December 21, 2026 announcement introduces Mobian’s Agent Ads as a self-service buy, allowing marketers to place labeled, source-cited brand",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:15.691Z",
+    "published": "Mon, 21 Dec 2026 15:56:08 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/amazon-partners-with-instinct-to-bring-ai-shopping-to-messaging-apps",
+    "title": "Amazon Partners With Instinct to Bring AI Shopping to Messaging Apps",
+    "description": "Users can ask Instinct for product recommendations based on their requirements, budgets, previous purchases and preferences.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-21T22:55:17.439Z",
+    "published": "Mon, 21 Dec 2026 17:00:26 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/enterprise-ai/precision-cooling-systems-for-enterprise-ai-deployments",
+    "title": "Precision Cooling Systems: Infrastructure Foundation for Enterprise AI Deployments",
+    "description": "Why heat quietly throttles AI clusters, and how liquid cooling, real-time thermal monitoring and precision control keep enterprise AI fast and efficient.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-21T22:55:17.439Z",
+    "published": "Mon, 21 Dec 2026 16:37:10 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
+    "title": "Epic Games bans the use of its game code and content for AI training",
+    "description": "But the company's still using AI to make its own stuff.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:20.915Z",
+    "published": "Mon, 21 Dec 2026 21:33:20 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/",
+    "title": "AT&T will pay out millions of dollars following two massive data breaches",
+    "description": "This is to settle allegations that the company failed to protect customer data.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:20.915Z",
+    "published": "Mon, 21 Dec 2026 19:22:04 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27/",
+    "title": "5 ways your AirPods changed with iOS 27",
+    "description": "What new features does iOS 27 bring to your AirPods?",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:20.915Z",
+    "published": "Mon, 21 Dec 2026 17:45:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
+    "title": "OpenAI just announced a program that will give select companies access to its most advanced models",
+    "description": "It's called Voyager and starts with a limited rollout of the brand-new GPT-Ada.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:20.915Z",
+    "published": "Mon, 21 Dec 2026 17:17:57 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2345897/vehicle-phone-mount-features-what-look-for/",
+    "title": "What features should you look for when buying a vehicle phone mount?",
+    "description": "If your car lacks an infotainment screen, you&#39;ll need a good mount to see your phone while you drive. Here&#39;s what to look for before you buy.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-21T22:55:20.915Z",
+    "published": "Mon, 21 Dec 2026 16:45:00 +0000"
   }
 ]
