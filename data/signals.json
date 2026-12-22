@@ -134407,5 +134407,456 @@
     "category": "ml",
     "discovered": "2026-12-22T11:16:44.755Z",
     "published": "Tue, 22 Dec 2026 04:59:51 GMT"
+  },
+  {
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "title": "Opening an OpenAI Office in Canada",
+    "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-22T18:10:33.626Z",
+    "published": "Tue, 22 Dec 2026 00:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-22T18:13:15.551Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "description": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:10:37.203Z",
+    "published": "Tue, 22 Dec 2026 16:41:50 +0000",
+    "processed": true,
+    "processedAt": "2026-12-22T18:13:15.551Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "description": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:10:37.203Z",
+    "published": "Tue, 22 Dec 2026 15:45:15 +0000",
+    "processed": true,
+    "processedAt": "2026-12-22T18:13:15.551Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+    "title": "Are we in the middle of the next crypto war?",
+    "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:10:37.203Z",
+    "published": "Tue, 22 Dec 2026 15:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-22T18:13:15.551Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "description": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:10:37.203Z",
+    "published": "Tue, 22 Dec 2026 13:33:18 +0000",
+    "processed": true,
+    "processedAt": "2026-12-22T18:13:15.551Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+    "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+    "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160;",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:10:38.489Z",
+    "published": "Tue, 22 Dec 2026 13:10:00 +0000"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/code-switching-for-mixed-language-speech",
+    "title": "What is code-switching? Transcribing mixed-language speech",
+    "description": "Learn what code-switching is, its main types, and why it trips up speech recognition. See how Scribe transcribes mixed-language audio in batch and live.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-22T18:10:40.918Z",
+    "published": "Tue, 22 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/elevenlabs-engineers-oss-fund-cycle-2",
+    "title": "ElevenLabs Engineers OSS Fund: $52,200 for open source",
+    "description": "The second cycle of our Engineers OSS Fund sponsors 14 open-source projects our engineers nominated, from FFmpeg and Node.js to iced and Loro.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-22T18:10:40.918Z",
+    "published": "Tue, 22 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "title": "Bringing real-time security oversight to AI agents",
+    "description": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "source": "DeepMind Blog",
+    "category": "llm",
+    "discovered": "2026-12-22T18:10:46.854Z",
+    "published": "Tue, 22 Dec 2026 14:02:46 +0000"
+  },
+  {
+    "url": "https://towardsdatascience.com/5-spark-43-features-you-can-use-now-from-asof-join-to-zip-reads/",
+    "title": "5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads",
+    "description": "Each feature comes with runnable PySpark code on Windows, plus a timing test where single-task execution took a median 51.5 ms against 92.9 ms.\nThe post 5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-22T18:10:50.729Z",
+    "published": "Tue, 22 Dec 2026 14:00:00 GMT"
+  },
+  {
+    "url": "https://towardsdatascience.com/how-to-pause-a-langgraph-agent-for-human-approval-and-resume-it-after-a-shutdown/",
+    "title": "How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown",
+    "description": "With interrupt(), SqliteSaver, and a FastAPI review page, the gate catches a gpt-4.1-mini draft that promised an unapproved $49 shipping refund.\nThe post How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-22T18:10:50.729Z",
+    "published": "Tue, 22 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+    "title": "Anthropic filters out select training data that could turn Claude against the company",
+    "description": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are meant to catch only AI-generated attempts to manipulat",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-22T18:10:51.818Z",
+    "published": "Tue, 22 Dec 2026 14:47:18 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
+    "title": "Amazon opens its product catalog to AI assistant Instinct",
+    "description": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal details from past conversations, like your budget and preferences, and reportedly include ads. You'll still hav",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-22T18:10:51.818Z",
+    "published": "Tue, 22 Dec 2026 14:16:48 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+    "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+    "description": "Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just $0.30 per million input tokens, but Flash generates an average of 277,000 output tokens per task, eating into much of that cost advantage.\nThe article Moons",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-22T18:10:51.818Z",
+    "published": "Tue, 22 Dec 2026 14:12:59 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+    "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+    "description": "Anthropic has published a guide to Claude Opus 5.6, which runs more tests than its predecessor and ends up wasting time on small tasks. Rules in CLAUDE.md and time targets can help keep that behavior in check. For large teams of AI agents, Anthropic's most expensive model, Claude Fable 5.2,",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-22T18:10:51.818Z",
+    "published": "Tue, 22 Dec 2026 11:47:55 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+    "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+    "description": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as much work as 10 to 100 engineers did just a few years ago. The",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-22T18:10:51.818Z",
+    "published": "Tue, 22 Dec 2026 09:40:04 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+    "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+    "description": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-22T18:10:51.818Z",
+    "published": "Tue, 22 Dec 2026 08:32:23 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+    "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+    "description": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share. But the feature also significantly expands the attac",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-22T18:10:51.818Z",
+    "published": "Tue, 22 Dec 2026 08:25:09 +0000"
+  },
+  {
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+    "title": "What if your data analytics agent can learn in between requests?",
+    "description": "This is a first step toward a self-improving analytics agent.\nThe post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
+    "source": "GitHub Copilot Blog",
+    "category": "code",
+    "discovered": "2026-12-22T18:10:56.682Z",
+    "published": "Tue, 22 Dec 2026 16:00:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+    "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+    "description": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:10:58.000Z",
+    "published": "Tue, 22 Dec 2026 18:00:43 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/fortra-acquires-shinobi-security-to-expand-ai-penetration-testing/",
+    "title": "Fortra Acquires Shinobi Security to Expand AI Penetration Testing",
+    "description": "Fortra has acquired Shinobi Security, adding an AI penetration-testing platform that autonomously assesses web and mobile applications, APIs, AI agents and external infrastructure from an attacker’s perspective. Fortra’s December 22, 2026 announcement described the deal as an expansion of its AI-dri",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 17:42:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/cloudflare-reports-ai-attack-surge-targeting-non-production-systems/",
+    "title": "Cloudflare Reports AI Attack Surge Targeting Non-Production Systems",
+    "description": "Cloudflare says calls to its REACT Incident Response Unit have risen 3,000% since December 1, 2026, as threat actors use AI agents to accelerate campaigns against systems without production-grade defenses. Its December 22, 2026 threat-intelligence report describes campaigns that exploit staging site",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 17:37:01 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/cloudcover-targets-20m-series-a-ai-cyber-defense/",
+    "title": "CloudCover Targets $20M Series A to Bring AI Cyber Defense to Telecom Networks",
+    "description": "CloudCover is seeking $20 million in Series A financing to deploy its Counter AI Trust Control Platform (C3C) through telecommunications networks. The Minneapolis-based cybersecurity company announced the fundraising effort on December 22, positioning its technology as a way for carriers to offer cu",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 17:32:20 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/claude-helped-physicists-design-a-lower-cost-axion-detector/",
+    "title": "Claude Helped Physicists Design a Lower-Cost Axion Detector",
+    "description": "UC Berkeley physicist Ben Safdi and his collaborators used Anthropic’s Claude to build an open-source simulator and optimize a proposed axion dark-matter detector, producing a layout that Safdi estimates at roughly half the cost of the leading design in the literature. The work concerns detector eng",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 17:28:06 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/holiday-shopping-load-balancing-outages/",
+    "title": "This Holiday Shopping Season, Poor Load Balancing Could Lead to Outages Your IT Team Never Sees",
+    "description": "Every year, the holiday shopping rush exposes weaknesses that never trigger a “site down” alert for IT teams. In a typical scenario, a shopper follows a link to a promoted product and pays for their item. But they never receive confirmation, so they are left wondering, did their order go through? An",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 17:23:09 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/japan-plans-physical-ai-development-for-fukushima-decommissioning/",
+    "title": "Japan Plans Physical AI Development for Fukushima Decommissioning",
+    "description": "Japan plans to develop physical AI for decommissioning at the Fukushima Daiichi nuclear power plant, alongside a regional economic policy package and a planned revision of the site’s medium- and long-term roadmap. The package and revised roadmap are still being formulated: the Prime Minister’s Offic",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 17:13:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/white-house-super-intelligence-force-maps-ai-enforcement-powers/",
+    "title": "White House Super Intelligence Force Maps AI Enforcement Powers",
+    "description": "A White House Super Intelligence Force memorandum marked pre-decisional calls for coordinated federal enforcement of existing criminal, civil and regulatory laws against unlawful conduct involving AI, according to the document’s text disclosed on December 22, 2026. It uses the term super intelligenc",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 17:06:08 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/mistral-ai-launches-discovery-team-to-build-open-ai-for-science/",
+    "title": "Mistral AI Launches Discovery Team to Build Open AI for Science",
+    "description": "Mistral AI has unveiled Mistral Discovery, a 12-scientist research team that pairs domain experts with AI researchers and engineers on fundamental research, physical simulation and scientific reasoning. Announced December 22, 2026, the group is intended to turn difficult scientific problems into ope",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 16:53:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/figure-opens-400-robot-lab-for-real-world-reinforcement-learning/",
+    "title": "Figure Opens 400-Robot Lab for Real-World Reinforcement Learning",
+    "description": "Figure has opened The Loop, a research facility where 400 humanoid robots continuously practice washing dishes and loading dishwashers, using trial and error to study reinforcement learning across an entire fleet. The December 22, 2026 announcement describes a system built to pool every robot’s succ",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 16:30:08 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/google-details-embedding-free-topic-discovery-for-shopping-insights/",
+    "title": "Google Details Embedding-Free Topic Discovery for Shopping Insights",
+    "description": "Google is using an embedding-free, differentially private system to turn conversational shopping searches into aggregate intent trends for merchants. The framework, CALLIOPE, powers AI performance insights in Google Merchant Center across more than 100 product categories and millions of commercial q",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 16:19:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/gm-begins-phased-rollout-of-onstar-ai-assistant-in-2027-cadillac-lyriq/",
+    "title": "GM Begins Phased Rollout of OnStar AI Assistant in 2027 Cadillac LYRIQ",
+    "description": "General Motors has begun a phased over-the-air rollout of its OnStar AI Assistant to eligible 2027 Cadillac LYRIQ vehicles, giving drivers voice access to vehicle controls, status information and connected tasks. GM and Google Cloud announced the Gemini-enabled system on December 22, 2026, identifyi",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 16:17:09 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/the-ongoing-pirating-of-marvel-movies-vfx-via-new-ai-research/",
+    "title": "The Ongoing Pirating of Marvel Movies’ VFX via New AI Research",
+    "description": "Whenever I see a research paper using innocuous or &#039;generic&#039; imagery and scenarios to illustrate processes that are clearly going to be abused – such as cute or plush creatures in software practically destined to create deepfakes – I always think of the It&#039;s Always Sunny in Philadelph",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 16:04:47 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/anthropic-adds-cross-project-messaging-to-claude-apps-in-beta/",
+    "title": "Anthropic Adds Cross-Project Messaging to Claude Apps in Beta",
+    "description": "In the Claude apps, subscribers on Pro, Max, and Ultra plans can now have Claude in one project send a decision, question, or work item to Claude in another. Anthropic introduced the beta messaging feature on December 22, 2026, giving separate project conversations a direct handoff path while requir",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 15:20:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/harvey-to-bring-s-and-p-global-financial-data-into-legal-ai-workflows/",
+    "title": "Harvey to Bring S&P Global Financial Data Into Legal AI Workflows",
+    "description": "Harvey will bring S&amp;P Global financial and market data into its legal AI platform starting in January 2027, allowing licensed customers to research company financials, transactions, ownership and corporate relationships alongside their own deal documents. Announced on December 22, 2026, the inte",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 14:23:07 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/space-ai-in-2027-satellites-will-decide-which-data-is-worth-sending-home/",
+    "title": "Space AI in 2027: Satellites Will Decide Which Data Is Worth Sending Home",
+    "description": "A spacecraft cannot send home everything it sees. Bandwidth, power and distance force choices, and the most unusual observation may be the one an automated filter is least prepared to recognize. Selecting better data is therefore a scientific responsibility, not simply a compression exercise. In 202",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 14:00:00 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/burnham-chairs-first-ai-cabinet-committee-meeting-on-cyber-resilience/",
+    "title": "Burnham Chairs First AI Cabinet Committee Meeting on Cyber Resilience",
+    "description": "Prime Minister Andy Burnham used the first meeting of the UK’s Cabinet Committee on Artificial Intelligence to ask ministers to accelerate cyber-resilience work across government departments and critical national infrastructure. The December 21, 2026 meeting at Downing Street, disclosed by Number 10",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 13:56:06 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/aptiv-adds-jetson-linux-packages-and-channel-program-for-physical-ai/",
+    "title": "Aptiv Adds Jetson Linux Packages and Channel Program for Physical AI",
+    "description": "Aptiv is expanding its NVIDIA collaboration with new commercial Linux packages for Jetson systems and a global channel program for physical AI deployments. The December 22, 2026 announcement pairs hardware-specific software with long-term security and lifecycle support for machines that can remain i",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 13:31:07 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/autoinference-tokcan-canadian-ai-inference/",
+    "title": "AutoInference Launches Canadian AI Inference Service TokCAN",
+    "description": "AutoInference is launching a Canadian AI inference API. The Toronto company says prompts and model outputs are not retained after requests finish.",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 13:00:00 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/formation-bio-licenses-miv-711-for-ai-native-clinical-development/",
+    "title": "Formation Bio Licenses MIV-711 for AI-Native Clinical Development",
+    "description": "Formation Bio has licensed exclusive worldwide rights to Medivir’s MIV-711 and will advance the oral drug through Greenpoint Bio, a newly established subsidiary supported by Formation’s clinical-development organization and AI systems. Medivir announced the agreement on December 22, 2026, with Green",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 12:41:01 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/hcltech-launches-chennai-hub-to-test-amd-ai-deployments/",
+    "title": "HCLTech Launches Chennai Hub to Test AMD AI Deployments",
+    "description": "HCLTech has launched a facility in Chennai where enterprises can evaluate AMD-based AI systems before moving workloads into large-scale production. Announced on December 22, 2026, the AMD AI Factory Hub gives clients a practical environment for comparing deployment approaches and preparing for produ",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 11:57:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/anthropic-says-human-supervised-agents-lead-about-half-of-its-ai-r-and-d/",
+    "title": "Anthropic Says Human-Supervised Agents Lead About Half of Its AI R&D",
+    "description": "About half of Anthropic’s AI research and development work reached Automation Level 4 (AL4) by late November, up from under 1% in February, according to internal measurements the company published on December 21, 2026. At AL4, a person supplies a high-level objective and oversees the agent, interven",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:01.770Z",
+    "published": "Tue, 22 Dec 2026 11:33:02 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/the-ai-startups-that-made-it-to-the-billion-dollar-club-in-2026",
+    "title": "AI Startups That Made It to the Billion-Dollar Club in 2026",
+    "description": "The companies that entered the billion-dollar club in 2026 are pursuing very different ideas of what AI can become. Some are betting on the infrastructure",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-22T18:11:04.820Z",
+    "published": "Tue, 22 Dec 2026 14:06:46 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/hcltech-launches-amd-ai-factory-hub-in-chennai",
+    "title": "HCLTech Launches AMD AI Factory Hub in Chennai",
+    "description": "The new AI Factory Hub in Chennai allows enterprises to test AI infrastructure and optimize workloads using AMD's advanced technologies.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-22T18:11:04.820Z",
+    "published": "Tue, 22 Dec 2026 13:22:09 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/des-2026-data-stack-what-indian-data-teams-kept-and-dropped",
+    "title": "What Indian Data Teams Kept, Dropped and Added to the Stack in 2026",
+    "description": "What 49 DES 2026 sessions and four years of agendas show about the Indian data stack, from pipelines and streaming to agents, governance and data mesh.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-22T18:11:04.820Z",
+    "published": "Tue, 22 Dec 2026 11:50:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/gcc/indias-trade-deals-sorted-gcc-relief-not-so-much",
+    "title": "India's Trade Deals Sorted. GCC Relief? Not So Much",
+    "description": "While India's signed EU FTA locks in services and its unsigned US interim pact focuses on goods and GPUs, neither delivers free data flows, leaving AI agent",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-22T18:11:04.820Z",
+    "published": "Tue, 22 Dec 2026 11:25:00 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2347923/thin-laptop-drawbacks-to-consider-before-buying/",
+    "title": "Thin laptops are great, but there are a few drawbacks to consider before buying",
+    "description": "Ultralight laptops have fixed most of their old flaws, yet a few trade-offs remain that could matter depending on how you work and how long you keep one.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:07.038Z",
+    "published": "Tue, 22 Dec 2026 17:45:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2347910/spam-calls-use-your-area-code-why/",
+    "title": "Why spam calls keep using your own area code",
+    "description": "Pretending to call from a certain area code is a social engineering ploy to get you to answer spam calls.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:07.038Z",
+    "published": "Tue, 22 Dec 2026 17:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
+    "title": "Google admits that 'far fewer people click through to see the source' in search thanks to AI",
+    "description": "The company said this in a blog post that it quickly deleted.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:07.038Z",
+    "published": "Tue, 22 Dec 2026 16:51:21 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2353906/the-legend-of-zelda-first-movie-trailer/",
+    "title": "The Legend of Zelda movie trailer is a greatest hits of the series' key moments",
+    "description": "The live-action Legend of Zelda adaptation is coming to theaters on April 30.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-22T18:11:07.038Z",
+    "published": "Tue, 22 Dec 2026 14:28:16 +0000"
   }
 ]
