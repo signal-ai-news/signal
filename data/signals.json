@@ -134126,5 +134126,78 @@
     "category": "news",
     "discovered": "2026-12-21T22:55:20.915Z",
     "published": "Mon, 21 Dec 2026 16:45:00 +0000"
+  },
+  {
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "description": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-22T03:45:03.997Z",
+    "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-22T03:47:51.179Z"
+  },
+  {
+    "url": "https://www.unite.ai/moonshot-ai-launches-kimi-k3-2-flash-for-high-volume-workloads/",
+    "title": "Moonshot AI Launches Kimi K3.2 Flash for High-Volume Workloads",
+    "description": "Moonshot AI has launched Kimi K3.2 Flash, a smaller model focused on speed and cost efficiency, across Kimi.com, the Kimi app, Kimi Work and Kimi Code. It is aimed at high-volume work such as document processing and classification, and includes a one-million-token context window plus native image an",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T03:45:39.501Z",
+    "published": "Tue, 22 Dec 2026 02:23:01 +0000",
+    "processed": true,
+    "processedAt": "2026-12-22T03:47:51.179Z"
+  },
+  {
+    "url": "https://www.unite.ai/trane-technologies-agrees-to-buy-baltimore-aircoil-for-ai-cooling/",
+    "title": "Trane Technologies Agrees to Buy Baltimore Aircoil for AI Cooling",
+    "description": "Trane Technologies has agreed to buy Baltimore Aircoil Company (BAC) from Amsted Industries for $6.75 billion, in a transaction that would add heat-rejection equipment to its portfolio as AI data centers require more advanced thermal management. The proposed acquisition, announced on December 21, 20",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-22T03:45:39.501Z",
+    "published": "Mon, 21 Dec 2026 23:03:06 +0000",
+    "processed": true,
+    "processedAt": "2026-12-22T03:47:51.179Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-startups/meet-pratham-the-indian-armys-homegrown-10-billion-parameter-llm",
+    "title": "Meet PRATHAM, the Indian Army’s Homegrown 10-Billion-Parameter LLM",
+    "description": "Trained on over two trillion tokens of military data using 40 NVIDIA H200 GPUs, the model operates entirely within the Army’s air-gapped infrastructure.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-22T03:45:41.774Z",
+    "published": "Tue, 22 Dec 2026 03:43:31 GMT",
+    "processed": true,
+    "processedAt": "2026-12-22T03:47:51.179Z"
+  },
+  {
+    "url": "https://www.engadget.com/2353611/ftc-roblox-lawsuit/",
+    "title": "FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents",
+    "description": "The FTC has filed a lawsuit against Roblox, calling its safety measures &#39;empty promises.&#39;",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-22T03:45:43.937Z",
+    "published": "Tue, 22 Dec 2026 03:11:41 +0000",
+    "processed": true,
+    "processedAt": "2026-12-22T03:47:51.179Z"
+  },
+  {
+    "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+    "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+    "description": "For making plans via AI assistants, rather than actually talking to people you know.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-22T03:45:43.937Z",
+    "published": "Mon, 21 Dec 2026 23:50:55 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
+    "title": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
+    "description": "The issue &#34;may have been exploited in an extremely sophisticated attack against specific targeted individuals.&#34;",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-22T03:45:43.937Z",
+    "published": "Mon, 21 Dec 2026 23:14:35 +0000"
   }
 ]
