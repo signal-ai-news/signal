@@ -135464,5 +135464,258 @@
     "category": "news",
     "discovered": "2026-12-23T10:47:52.719Z",
     "published": "Wed, 23 Dec 2026 00:00:00 +0000"
+  },
+  {
+    "url": "https://openai.com/index/animating-worlds",
+    "title": "Animating worlds",
+    "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-23T17:48:12.431Z",
+    "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-23T17:50:51.920Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "description": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:15.602Z",
+    "published": "Wed, 23 Dec 2026 16:43:29 +0000",
+    "processed": true,
+    "processedAt": "2026-12-23T17:50:51.920Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+    "title": "The problem with crop-based jet fuel",
+    "description": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem ec",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:16.743Z",
+    "published": "Wed, 23 Dec 2026 17:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-23T17:50:51.920Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+    "description": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:16.743Z",
+    "published": "Wed, 23 Dec 2026 17:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-23T17:50:51.920Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+    "title": "The Download: Science’s existential AI crisis and the right to know",
+    "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its pr",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:16.743Z",
+    "published": "Wed, 23 Dec 2026 13:10:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-23T17:50:51.920Z"
+  },
+  {
+    "url": "https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/",
+    "title": "How to Share Claude Dashboards With Row-Level Security on Google Cloud",
+    "description": "A starter kit with three Claude skills, a permission table, and IAM conditions gives each viewer a private page containing only their own numbers.\nThe post How to Share Claude Dashboards With Row-Level Security on Google Cloud appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-23T17:48:26.875Z",
+    "published": "Wed, 23 Dec 2026 14:00:00 GMT"
+  },
+  {
+    "url": "https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/",
+    "title": "7 Steps to AI-Ready Production Tables, From Data Catalog to Evals",
+    "description": "Only 8.4% of survey respondents call their data production-ready—definitely not ready for AI. Here is how data teams add the context and guardrails required to prepare tables for AI agents.\nThe post 7 Steps to AI-Ready Production Tables, From Data Catalog to Evals appeared first on Towards Data Scie",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-23T17:48:26.875Z",
+    "published": "Wed, 23 Dec 2026 12:00:00 GMT"
+  },
+  {
+    "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+    "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+    "description": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to build apps like a digital music teacher or an interactive jazz trio. Gem",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:28.104Z",
+    "published": "Wed, 23 Dec 2026 15:45:06 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+    "title": "Coding agents can pause their own work to rewrite the software that runs them",
+    "description": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production.",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:28.104Z",
+    "published": "Wed, 23 Dec 2026 15:06:09 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+    "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+    "description": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agenci",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:28.104Z",
+    "published": "Wed, 23 Dec 2026 12:10:16 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+    "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+    "description": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessio",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:28.104Z",
+    "published": "Wed, 23 Dec 2026 11:25:58 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+    "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+    "description": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim throug",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:28.104Z",
+    "published": "Wed, 23 Dec 2026 08:35:56 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/china-weighs-rare-earth-retaliation-over-us-ai-chip-export-bill/",
+    "title": "China Weighs Rare-Earth Retaliation Over US AI Chip Export Bill",
+    "description": "Reuters reported on December 23, 2026 that China is considering broad new rare-earth export restrictions, including a possible outright ban, in retaliation for US legislation aimed at its access to advanced AI chips and chipmaking equipment, according to two people familiar with the matter. The meas",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:38.469Z",
+    "published": "Wed, 23 Dec 2026 17:40:02 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/asml-to-lobby-for-chip-tool-servicing-in-china-under-match-act/",
+    "title": "ASML to Lobby for Chip Tool Servicing in China Under MATCH Act",
+    "description": "ASML plans to lobby U.S. lawmakers to change implementation of the MATCH Act, seeking to preserve servicing of its chipmaking machines already in China and case-by-case consideration of export licenses, CNBC reported on December 23, 2026, citing a person familiar with the matter. The person spoke an",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:38.469Z",
+    "published": "Wed, 23 Dec 2026 17:08:01 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/fortytwo-launches-laser-blue-gpu-optimization-token-efficiency/",
+    "title": "Fortytwo Launches Laser Blue, Reporting Gains in GPU Optimization and Token Efficiency",
+    "description": "Fortytwo has launched Laser Blue, its first general-purpose AI model, reporting higher performance than competing models from Google, Anthropic and DeepSeek in its own tests of GPU kernel optimization. The model is built on DeepSeek V4.1 Flash and is designed to evaluate its reasoning as it works th",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:38.469Z",
+    "published": "Wed, 23 Dec 2026 16:29:25 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/eclypsium-december-infratrust-pulse-report-ai-agent-attacks/",
+    "title": "Eclypsium December InfraTrust Pulse Report Highlights AI-Agent Attacks on Infrastructure",
+    "description": "Eclypsium&#039;s December 2026 InfraTrust Pulse report, Exploited at the Edge, found that 15 of the 22 vulnerabilities added to the U.S. Cybersecurity and Infrastructure Security Agency (CISA) Known Exploited Vulnerabilities catalog on December 16 appeared in an earlier Italian incident-response bul",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:38.469Z",
+    "published": "Wed, 23 Dec 2026 16:20:06 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/google-researchs-ai-agents-infer-molecular-structures-from-nmr-data/",
+    "title": "Google Research’s AI Agents Infer Molecular Structures From NMR Data",
+    "description": "Google Research has developed a scientist-guided AI system that infers molecular connectivity and proposes three-dimensional structures from experimental nuclear magnetic resonance (NMR) data, returning ranked candidates with an evidence trail for chemists to inspect. Introduced on December 23, 2026",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:38.469Z",
+    "published": "Wed, 23 Dec 2026 15:59:01 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/palo-alto-networks-plans-terra-security-deal-for-ai-attack-testing/",
+    "title": "Palo Alto Networks Plans Terra Security Deal for AI Attack Testing",
+    "description": "Palo Alto Networks plans to acquire Terra Security to add technology that uses AI agents to continuously test which vulnerabilities attackers could actually exploit. The proposed transaction, announced on December 23, 2026, is subject to customary closing conditions and expected to close in Palo Alt",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:38.469Z",
+    "published": "Wed, 23 Dec 2026 14:24:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/rapidapi-gains-independence-and-plans-api-billing-for-ai-agents/",
+    "title": "RapidAPI Gains Independence and Plans API Billing for AI Agents",
+    "description": "Jumeau Capital LLC’s acquisition of Nokia’s Public API Marketplace business has made RapidAPI an independent company, and the marketplace now plans to support direct API calls, usage measurement and billing for AI agents. RapidAPI’s December 23, 2026 announcement said operations will continue under",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:38.469Z",
+    "published": "Wed, 23 Dec 2026 14:02:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/cftc-selects-filevines-lois-ai-to-centralize-legal-case-management/",
+    "title": "CFTC Selects Filevine’s LOIS AI to Centralize Legal Case Management",
+    "description": "The U.S. Commodity Futures Trading Commission has selected Filevine’s configurable platform and embedded LOIS artificial intelligence to replace its legacy legal case-management system and bring legal workflows, documents, deadlines and reporting into one hub. Filevine announced the selection on Dec",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:38.469Z",
+    "published": "Wed, 23 Dec 2026 13:26:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/bionit-labs-raises-6-7m-series-a-safe-to-develop-robotic-hands/",
+    "title": "BionIT Labs Raises €6.7M Series A SAFE to Develop Robotic Hands",
+    "description": "BionIT Labs has raised €6.7 million through a convertible SAFE as part of its Series A to adapt its bionic-hand technology for robots and expand commercially in Europe and the United States. CDP Venture Capital’s December 23, 2026 announcement ties the financing to a planned factory pilot, a hospita",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:38.469Z",
+    "published": "Wed, 23 Dec 2026 13:22:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/shanghai-outlines-monthly-ai-token-subsidies-for-microenterprises/",
+    "title": "Shanghai Outlines Monthly AI Token Subsidies for Microenterprises",
+    "description": "Shanghai has set out monthly token subsidies of up to 5,000 yuan for AI-driven startup microenterprises, with a total ceiling of 50,000 yuan per company. Eligible businesses would not need to submit a separate application: support is designed to be applied as they use tokens, reducing model-usage co",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:38.469Z",
+    "published": "Wed, 23 Dec 2026 12:30:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/qnity-signs-taiwan-campus-deal-to-expand-ai-chip-materials-capacity/",
+    "title": "Qnity Signs Taiwan Campus Deal to Expand AI Chip Materials Capacity",
+    "description": "Qnity Electronics has agreed to acquire a ready-built campus in Hsinchu Science Park, Taiwan, as part of a $38 million strategic investment announced on December 23, 2026, adding research and manufacturing space for materials used in advanced chips and chip packaging. Qnity expects the acquisition t",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:38.469Z",
+    "published": "Wed, 23 Dec 2026 12:04:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/hybrid-liquid-air-cooling-ai-data-centers/",
+    "title": "The State of Liquid Cooling in AI Data Centers 2026: Why the Answer Is Hybrid, Not All-In",
+    "description": "A single AI rack shipping this year can draw more power than a small data hall did a decade ago. Rack-scale accelerator systems in production today are specified at up to 142 kW per rack. Platforms shipping in the second half of 2026 are reported at 188 to 246 kW, and 2027 rack architectures are bei",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:38.469Z",
+    "published": "Wed, 23 Dec 2026 11:29:53 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/global-tech/the-10-biggest-ai-compute-deals-of-2026",
+    "title": "The 10 Biggest AI Compute Deals of 2026",
+    "description": "OpenAI, Anthropic, Meta, Google, Microsoft and Amazon signed some of the industry’s largest computing agreements, committing to long-term infrastructure",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-23T17:48:40.200Z",
+    "published": "Wed, 23 Dec 2026 11:30:00 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
+    "title": "That AI wearable you don't like just got worse (again)",
+    "description": "Friend's pendant will now cost you $999 per month but hey, you get \"free\" replacements and upgrades!",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:43.941Z",
+    "published": "Wed, 23 Dec 2026 16:14:04 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2354734/tech-biggest-winners-of-2026/",
+    "title": "Tech's biggest winners of 2026",
+    "description": "From a cheaper MacBook to weird little AI guys, here&#39;s what caught our eye this year.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-23T17:48:43.941Z",
+    "published": "Wed, 23 Dec 2026 13:00:00 +0000"
   }
 ]
