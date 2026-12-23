@@ -135121,5 +135121,348 @@
     "category": "ml",
     "discovered": "2026-12-23T03:33:43.386Z",
     "published": "Tue, 22 Dec 2026 23:30:00 GMT"
+  },
+  {
+    "url": "https://interactive.aljazeera.com/aje/2026/ai-spend-2026/",
+    "title": "How much was spent on the AI race in 2026?",
+    "description": "Article URL: https://interactive.aljazeera.com/aje/2026/ai-spend-2026/\nComments URL: https://news.ycombinator.com/item?id=51021053\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T10:47:22.017Z",
+    "published": "Wed, 23 Dec 2026 10:27:47 +0000",
+    "processed": true,
+    "processedAt": "2026-12-23T10:50:01.900Z"
+  },
+  {
+    "url": "https://plus.maths.org/sentence-false",
+    "title": "This Sentence is false – Looking at the limits of logic in the age of AI",
+    "description": "Article URL: https://plus.maths.org/sentence-false\nComments URL: https://news.ycombinator.com/item?id=51021031\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T10:47:22.017Z",
+    "published": "Wed, 23 Dec 2026 10:24:13 +0000",
+    "processed": true,
+    "processedAt": "2026-12-23T10:50:01.900Z"
+  },
+  {
+    "url": "https://www.rowsurf.com/",
+    "title": "Show HN: Local GTM environment with Claude Code built in",
+    "description": "I build most outbound lists within claude/codex these days but working directly in the terminal limited my ability to review the data or build workflows.RowSurf embeds claude code next to the working sheet so I can orchestrate GTM plays while seeing the data update in real time. Tables are local in",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T10:47:22.017Z",
+    "published": "Wed, 23 Dec 2026 10:16:18 +0000",
+    "processed": true,
+    "processedAt": "2026-12-23T10:50:01.900Z"
+  },
+  {
+    "url": "https://leerob.com/genealogy",
+    "title": "Using AI for Family Genealogy",
+    "description": "Article URL: https://leerob.com/genealogy\nComments URL: https://news.ycombinator.com/item?id=51020957\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T10:47:22.017Z",
+    "published": "Wed, 23 Dec 2026 10:14:54 +0000",
+    "processed": true,
+    "processedAt": "2026-12-23T10:50:01.900Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=ED86kALjmJM",
+    "title": "Is AI the End of Programming? IBM Promised It in 1954",
+    "description": "Article URL: https://www.youtube.com/watch?v=ED86kALjmJM\nComments URL: https://news.ycombinator.com/item?id=51020933\nPoints: 2\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T10:47:22.017Z",
+    "published": "Wed, 23 Dec 2026 10:11:45 +0000",
+    "processed": true,
+    "processedAt": "2026-12-23T10:50:01.900Z"
+  },
+  {
+    "url": "https://time.com/article/2026/12/21/ai-industry-backlash-future/",
+    "title": "The Paradox at the Heart of AI's Future",
+    "description": "Article URL: https://time.com/article/2026/12/21/ai-industry-backlash-future/\nComments URL: https://news.ycombinator.com/item?id=51020899\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T10:47:22.017Z",
+    "published": "Wed, 23 Dec 2026 10:06:30 +0000"
+  },
+  {
+    "url": "https://lethain.com/eval-eng-perf-2026/",
+    "title": "Evaluating engineering performance in the age of AI",
+    "description": "Article URL: https://lethain.com/eval-eng-perf-2026/\nComments URL: https://news.ycombinator.com/item?id=51020814\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T10:47:22.017Z",
+    "published": "Wed, 23 Dec 2026 09:58:15 +0000"
+  },
+  {
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "title": "Frontier AI perf arrives in laptop-sized open models approx 11 months later",
+    "description": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap\nComments URL: https://news.ycombinator.com/item?id=51020788\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T10:47:22.017Z",
+    "published": "Wed, 23 Dec 2026 09:54:26 +0000"
+  },
+  {
+    "url": "https://github.com/brstic/men",
+    "title": "Show HN: I gave Claude Code a long-term memory and a jawline",
+    "description": "Article URL: https://github.com/brstic/men\nComments URL: https://news.ycombinator.com/item?id=51020529\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T10:47:22.017Z",
+    "published": "Wed, 23 Dec 2026 09:20:57 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51020507",
+    "title": "Ideas are worth nothing? Is anything worth anything with AI?",
+    "description": "I have about 200 favourite songs. I wanted to know if I could mathematically create the 201st. I have a good taste, I promise.I used Codex to build the thing. It is, imho, a unique and non-obvious combo of technologies, a proper mix of quant finance, maths and music.And yes, there are synchronous d",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T10:47:22.017Z",
+    "published": "Wed, 23 Dec 2026 09:18:09 +0000"
+  },
+  {
+    "url": "https://github.com/Green-PT/honey-for-devs",
+    "title": "Honey (I Shrunk the AI)",
+    "description": "Article URL: https://github.com/Green-PT/honey-for-devs\nComments URL: https://news.ycombinator.com/item?id=51020493\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T10:47:22.017Z",
+    "published": "Wed, 23 Dec 2026 09:16:52 +0000"
+  },
+  {
+    "url": "https://nisemono-ai.pages.dev/en/",
+    "title": "Fake AI",
+    "description": "Article URL: https://nisemono-ai.pages.dev/en/\nComments URL: https://news.ycombinator.com/item?id=51020452\nPoints: 4\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T10:47:22.017Z",
+    "published": "Wed, 23 Dec 2026 09:12:21 +0000"
+  },
+  {
+    "url": "https://medium.com/@viktorlove/so-u-wanna-build-llm-based-feature-42b4e70a9321",
+    "title": "So u wanna build LLM-based feature",
+    "description": "Article URL: https://medium.com/@viktorlove/so-u-wanna-build-llm-based-feature-42b4e70a9321\nComments URL: https://news.ycombinator.com/item?id=51020402\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T10:47:22.017Z",
+    "published": "Wed, 23 Dec 2026 09:05:08 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51020354",
+    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "description": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.AI will become the OS, and the OS will become an AI model that speaks machin",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T10:47:22.017Z",
+    "published": "Wed, 23 Dec 2026 08:57:45 +0000"
+  },
+  {
+    "url": "https://learnnewwords.dev/",
+    "title": "Learn New Words – 109 words to make AI build what you want",
+    "description": "Article URL: https://learnnewwords.dev/\nComments URL: https://news.ycombinator.com/item?id=51020263\nPoints: 6\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T10:47:22.017Z",
+    "published": "Wed, 23 Dec 2026 08:47:39 +0000"
+  },
+  {
+    "url": "https://nanoclaw.dev/",
+    "title": "NanoClaw – Your personal AI agent",
+    "description": "Article URL: https://nanoclaw.dev/\nComments URL: https://news.ycombinator.com/item?id=51020192\nPoints: 5\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T10:47:22.017Z",
+    "published": "Wed, 23 Dec 2026 08:37:34 +0000"
+  },
+  {
+    "url": "https://chatgpt.com/plugins/plugin_asdk_app_6b0c11abe58c8191883d8e02ac96d51a",
+    "title": "PocketBase Cloud MCP on ChatGPT/Claude",
+    "description": "Article URL: https://chatgpt.com/plugins/plugin_asdk_app_6b0c11abe58c8191883d8e02ac96d51a\nComments URL: https://news.ycombinator.com/item?id=51020169\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T10:47:22.017Z",
+    "published": "Wed, 23 Dec 2026 08:34:44 +0000"
+  },
+  {
+    "url": "https://delphicalpha.substack.com/p/research-ai-models-dont-predict-markets",
+    "title": "AI models don't predict markets, they remember them",
+    "description": "Article URL: https://delphicalpha.substack.com/p/research-ai-models-dont-predict-markets\nComments URL: https://news.ycombinator.com/item?id=51020050\nPoints: 8\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T10:47:22.017Z",
+    "published": "Wed, 23 Dec 2026 08:20:56 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51019938",
+    "title": "Tell HN: Claude Is Stopping My Everything",
+    "description": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier.I have a protocol that I've developed. I have a board that I've developed. Claude will no long",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T10:47:22.017Z",
+    "published": "Wed, 23 Dec 2026 08:07:08 +0000"
+  },
+  {
+    "url": "https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/",
+    "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+    "description": "Article URL: https://www.reuters.com/world/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-2026-12-22/\nComments URL: https://news.ycombinator.com/item?id=51019751\nPoints: 7\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T10:47:22.017Z",
+    "published": "Wed, 23 Dec 2026 07:40:19 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+    "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+    "description": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-23T10:47:46.010Z",
+    "published": "Wed, 23 Dec 2026 10:30:00 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/frontia-secures-857-7-billion-in-japans-fiscal-2027-development-budget/",
+    "title": "FRONTia Secures ¥857.7 Billion in Japan’s Fiscal 2027 Development Budget",
+    "description": "Japan’s economy and finance ministers agreed on December 23, 2026, to provide ¥857.7 billion in the fiscal 2027 budget for AI foundation models needed for physical AI, Reuters reported. The funding is intended for manufacturing, nursing care, healthcare, disaster response and nuclear-decommissioning",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T10:47:48.864Z",
+    "published": "Wed, 23 Dec 2026 10:32:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/nvidia-invests-at-least-70b-in-2026-across-148-funding-rounds/",
+    "title": "Nvidia Invests at Least $70B in 2026 Across 148 Funding Rounds",
+    "description": "Nvidia invested at least $70 billion in 2026 and participated in 148 funding rounds, up from 97 in 2025, CNBC reported on December 23, 2026. The totals show the chipmaker extending its role from supplying AI hardware to financing model developers, cloud providers and companies building data-center i",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T10:47:48.864Z",
+    "published": "Wed, 23 Dec 2026 10:10:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/epoch-ai-estimates-average-11-month-frontier-lag-for-small-open-models/",
+    "title": "Epoch AI Estimates Average 11-Month Frontier Lag for Small Open Models",
+    "description": "An Epoch AI analysis by Avery Yen, published December 22, 2026, estimates that record-setting open-weight models small enough for a 48GB MacBook Pro reach frontier capability on the Epoch Capabilities Index (ECI) an average of 11.2 months later. The practical result is local coding and reasoning wor",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T10:47:48.864Z",
+    "published": "Wed, 23 Dec 2026 09:27:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/verne-plans-berlin-robotaxi-tests-with-pony-ai-and-uber/",
+    "title": "Verne Plans Berlin Robotaxi Tests with Pony.ai and Uber",
+    "description": "Verne and Pony.ai are entering Germany through a Berlin autonomous-ride project with Uber, with non-commercial testing expected in early 2027 rather than an immediate commercial launch. Their joint announcement on December 23, 2026 puts the immediate focus on road mapping and preparation for public-",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T10:47:48.864Z",
+    "published": "Wed, 23 Dec 2026 08:28:02 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/booster-robotics-opens-booster-1-presale-for-companionship-and-development/",
+    "title": "Booster Robotics Opens BOOSTER 1 Presale for Companionship and Development",
+    "description": "Booster Robotics opened presales for BOOSTER 1 on December 23, 2026, pitching the robot for companionship and application development. The presale video, published at 10:00 a.m. China Standard Time on the company’s official Bilibili account, follows reservations that opened on December 16, 2026, and",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T10:47:48.864Z",
+    "published": "Wed, 23 Dec 2026 07:49:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/mirrorme-bolt-humanoid-reaches-12-44-m-s-in-track-running-study/",
+    "title": "MirrorMe Bolt Humanoid Reaches 12.44 M/S in Track-Running Study",
+    "description": "A peer-reviewed study published December 23, 2026 reports that the MirrorMe Bolt humanoid reached a GPS-recorded peak of 12.44 m/s during an outdoor sprint and autonomously completed 100 m and 1,500 m track runs. The Frontiers in Neurorobotics paper draws on hardware demonstrations and simulation ev",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T10:47:48.864Z",
+    "published": "Wed, 23 Dec 2026 07:30:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/murata-finds-force-feedback-improves-dual-arm-robot-accuracy/",
+    "title": "Murata Finds Force Feedback Improves Dual-Arm Robot Accuracy",
+    "description": "Adding force feedback, meaning torque information from each robot joint, improved a dual-arm robot’s accuracy at erasing characters and patterns from a whiteboard when the board’s height or angle differed from its training setup, Murata Manufacturing reported on December 23, 2026. Alongside the tech",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T10:47:48.864Z",
+    "published": "Wed, 23 Dec 2026 06:52:02 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/lg-uplus-launches-ixi-driving-for-multi-step-in-car-voice-control/",
+    "title": "LG Uplus Launches Ixi Driving for Multi-Step In-Car Voice Control",
+    "description": "LG Uplus has launched ixi Driving, an in-vehicle AI agent that can turn one natural-language request into several vehicle and infotainment actions. The service is planned to reach drivers first in KG Mobility’s new Rexton PHEV, which is scheduled for release in January 2027, according to the Decembe",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T10:47:48.864Z",
+    "published": "Wed, 23 Dec 2026 03:38:03 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/scaler-leases-wipros-20-acre-bengaluru-campus-for-1700-crore",
+    "title": "Scaler Leases Wipro’s 20-Acre Bengaluru Campus for ₹1,700 Cr: Report",
+    "description": "The planned campus will offer undergraduate and postgraduate programmes alongside AI training facilities, research labs, and incubation infrastructure.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-23T10:47:50.609Z",
+    "published": "Wed, 23 Dec 2026 10:31:30 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/intel-finds-a-22-bn-opening-in-chinas-ai-chip-market-as-nvidia-falters",
+    "title": "Intel Finds a $22 Bn Opening in China's AI Chip Market as NVIDIA Falters",
+    "description": "ByteDance, Alibaba and Tencent have committed to over two million Intel chips, with mass production expected to begin in 2027.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-23T10:47:50.609Z",
+    "published": "Wed, 23 Dec 2026 10:18:55 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/ais-biggest-2026-problem-was-the-cost-of-using-it",
+    "title": "AI’s Biggest 2026 Problem Was the Cost of Using It",
+    "description": "As AI agents drove token consumption higher in 2026, companies began confronting rising inference bills. From employee token budgets and model routing to more",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-23T10:47:50.609Z",
+    "published": "Wed, 23 Dec 2026 08:56:38 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-highlights/ai-is-changing-the-rules-of-tech-careers-are-your-skills-keeping-up",
+    "title": "AI is Changing the Rules of Tech Careers. Are Your Skills Keeping Up?",
+    "description": "As the ability to exercise judgement and think across systems becomes increasingly important in an AI-led era, how can you build on your existing expertise for",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-23T10:47:50.609Z",
+    "published": "Wed, 23 Dec 2026 08:56:34 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/sap-looks-to-buy-french-startup-pigment-in-biggest-acquisition-since-2018",
+    "title": "SAP Eyes French Startup Pigment in Biggest Acquisition Since 2018",
+    "description": "SAP plans to use enterprise software startup Pigment's AI-powered planning platform across finance, supply chain, HR, and sales.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-23T10:47:50.609Z",
+    "published": "Wed, 23 Dec 2026 08:04:13 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/anthropics-ai-agents-get-more-than-45-of-their-instructions-from-each-other",
+    "title": "Over 45% of Anthropic AI Agents’ Instructions Now Come From Other Agents",
+    "description": "Anthropic uses large fleets of autonomous multi-agent systems, called agent ensembles, to handle internal research and engineering tasks.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-23T10:47:50.609Z",
+    "published": "Wed, 23 Dec 2026 05:44:07 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
+    "title": "Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool",
+    "description": "Grammarly and its parent company Superhuman are paying between $3 million and $3.5 million to settle the class-action lawsuit.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-23T10:47:52.719Z",
+    "published": "Wed, 23 Dec 2026 07:12:08 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/",
+    "title": "One UI 9's best privacy feature is buried where almost no one will find it",
+    "description": "AI Network Guard cuts apps off from the internet altogether.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-23T10:47:52.719Z",
+    "published": "Wed, 23 Dec 2026 00:00:00 +0000"
   }
 ]
