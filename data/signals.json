@@ -135717,5 +135717,276 @@
     "category": "news",
     "discovered": "2026-12-23T17:48:43.941Z",
     "published": "Wed, 23 Dec 2026 13:00:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-23T22:45:33.128Z",
+    "published": "Wed, 23 Dec 2026 22:19:38 +0000",
+    "processed": true,
+    "processedAt": "2026-12-23T22:48:14.215Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-23T22:45:33.128Z",
+    "published": "Wed, 23 Dec 2026 18:51:10 +0000",
+    "processed": true,
+    "processedAt": "2026-12-23T22:48:14.215Z"
+  },
+  {
+    "url": "https://arxiv.org/abs/2611.02779",
+    "title": "GenDB-V: AI-Generated and Formally Verified Database Systems",
+    "description": "Article URL: https://arxiv.org/abs/2611.02779\nComments URL: https://news.ycombinator.com/item?id=51029966\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T22:45:48.147Z",
+    "published": "Wed, 23 Dec 2026 22:32:13 +0000",
+    "processed": true,
+    "processedAt": "2026-12-23T22:48:14.215Z"
+  },
+  {
+    "url": "https://www.sciencedaily.com/releases/2026/07/260714225538.htm",
+    "title": "AI flags 250k cancer research papers as fake",
+    "description": "Article URL: https://www.sciencedaily.com/releases/2026/07/260714225538.htm\nComments URL: https://news.ycombinator.com/item?id=51029902\nPoints: 4\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T22:45:48.147Z",
+    "published": "Wed, 23 Dec 2026 22:27:27 +0000",
+    "processed": true,
+    "processedAt": "2026-12-23T22:48:14.215Z"
+  },
+  {
+    "url": "https://cleverhack.com/who-tests-the-frontier-ai-labs-evaluators",
+    "title": "Who Tests the Frontier AI Labs? What We Know",
+    "description": "Article URL: https://cleverhack.com/who-tests-the-frontier-ai-labs-evaluators\nComments URL: https://news.ycombinator.com/item?id=51029794\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T22:45:48.147Z",
+    "published": "Wed, 23 Dec 2026 22:19:44 +0000",
+    "processed": true,
+    "processedAt": "2026-12-23T22:48:14.215Z"
+  },
+  {
+    "url": "https://blog.enlyth.com/posts/can-you-ask-llm-to-fool-pangram/",
+    "title": "Can you ask an LLM to fool Pangram?",
+    "description": "Article URL: https://blog.enlyth.com/posts/can-you-ask-llm-to-fool-pangram/\nComments URL: https://news.ycombinator.com/item?id=51029776\nPoints: 3\n# Comments: 4",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T22:45:48.147Z",
+    "published": "Wed, 23 Dec 2026 22:18:44 +0000"
+  },
+  {
+    "url": "https://heavytechasia.com/chinese-pen-giant-uses-ai-to-oversee-workers-tasks/",
+    "title": "Chinese pen giant uses AI to oversee workers' tasks",
+    "description": "Article URL: https://heavytechasia.com/chinese-pen-giant-uses-ai-to-oversee-workers-tasks/\nComments URL: https://news.ycombinator.com/item?id=51029696\nPoints: 3\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T22:45:48.147Z",
+    "published": "Wed, 23 Dec 2026 22:13:28 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51029625",
+    "title": "Ask HN: Which US orgs defend open-source AI from regulatory capture?",
+    "description": "I want to donate to an organisation or initiative that genuinely cares about keeping open-source/open-weight AI accessible and pushes back against regulatory capture by big closed labs (OpenAI, Anthropic, etc.).I'm mostly looking at US-based orgs since US policy and lobbying are dictating the direc",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T22:45:48.147Z",
+    "published": "Wed, 23 Dec 2026 22:08:21 +0000"
+  },
+  {
+    "url": "https://github.com/Scalerize/InfiniteGpu",
+    "title": "Show HN: InfiniteGPU splits a single LLM across a local network of shared PCs",
+    "description": "Article URL: https://github.com/Scalerize/InfiniteGpu\nComments URL: https://news.ycombinator.com/item?id=51029558\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T22:45:48.147Z",
+    "published": "Wed, 23 Dec 2026 22:03:31 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51029465",
+    "title": "Ask HN: Open-source alternatives for Claude Code for 100+ subagent flows",
+    "description": "I currently use Claude Code, spawning hundreds of sub-agents each session. The killer feature that enables this is the dynamic workflows. It essentially writes a dynamic harness on the fly using JavaScript.This lets me accomplish ambitious projects that weren't possible before, especially when comb",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T22:45:48.147Z",
+    "published": "Wed, 23 Dec 2026 21:57:02 +0000"
+  },
+  {
+    "url": "https://bsky.app/profile/mindfaucet.bsky.social/post/3n57gd5o2ks23",
+    "title": "AI Developer Warnings [Comic]",
+    "description": "Article URL: https://bsky.app/profile/mindfaucet.bsky.social/post/3n57gd5o2ks23\nComments URL: https://news.ycombinator.com/item?id=51029376\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T22:45:48.147Z",
+    "published": "Wed, 23 Dec 2026 21:50:47 +0000"
+  },
+  {
+    "url": "https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/",
+    "title": "Ford used AI for its bronco safety testing. 2 people died",
+    "description": "Article URL: https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/\nComments URL: https://news.ycombinator.com/item?id=51029322\nPoints: 2\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T22:45:48.147Z",
+    "published": "Wed, 23 Dec 2026 21:46:26 +0000"
+  },
+  {
+    "url": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b",
+    "title": "The AI Job Destroyer Isn't Mass Layoffs, but a Silent Hiring Freeze",
+    "description": "Article URL: https://www.wsj.com/tech/ai/ai-job-market-3f8b974b\nComments URL: https://news.ycombinator.com/item?id=51029253\nPoints: 6\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T22:45:48.147Z",
+    "published": "Wed, 23 Dec 2026 21:39:35 +0000"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.37726",
+    "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence in ICLR Submissions",
+    "description": "Article URL: https://arxiv.org/abs/2612.37726\nComments URL: https://news.ycombinator.com/item?id=51029222\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T22:45:48.147Z",
+    "published": "Wed, 23 Dec 2026 21:37:04 +0000"
+  },
+  {
+    "url": "https://futurism.com/artificial-intelligence/gen-z-disgust-ai-slop",
+    "title": "Gen Z Is Reacting to AI Slop with Visceral and Overwhelming Disgust",
+    "description": "Article URL: https://futurism.com/artificial-intelligence/gen-z-disgust-ai-slop\nComments URL: https://news.ycombinator.com/item?id=51029041\nPoints: 4\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T22:45:48.147Z",
+    "published": "Wed, 23 Dec 2026 21:19:47 +0000"
+  },
+  {
+    "url": "https://vernolabs.ai/verno-index",
+    "title": "Vulnerabilities in AI agents, MCP servers and agent tooling exploitable today",
+    "description": "Article URL: https://vernolabs.ai/verno-index\nComments URL: https://news.ycombinator.com/item?id=51028992\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T22:45:48.147Z",
+    "published": "Wed, 23 Dec 2026 21:15:28 +0000"
+  },
+  {
+    "url": "https://www.euronews.com/2026/12/23/nvidia-to-keep-ownership-of-ai-chips-in-doubtful-deals-huang-says",
+    "title": "Nvidia to keep ownership of AI chips in doubtful deals, Huang says",
+    "description": "Article URL: https://www.euronews.com/2026/12/23/nvidia-to-keep-ownership-of-ai-chips-in-doubtful-deals-huang-says\nComments URL: https://news.ycombinator.com/item?id=51028936\nPoints: 5\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T22:45:48.147Z",
+    "published": "Wed, 23 Dec 2026 21:10:22 +0000"
+  },
+  {
+    "url": "https://twitter.com/sama/status/2135841878721589325",
+    "title": "Sam Altman Calls for Federal AI Agency as Models Surpass Human Intelligence",
+    "description": "Article URL: https://twitter.com/sama/status/2135841878721589325\nComments URL: https://news.ycombinator.com/item?id=51028863\nPoints: 14\n# Comments: 3",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T22:45:48.147Z",
+    "published": "Wed, 23 Dec 2026 21:03:47 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+    "title": "Anthropic's \"shadow company\" of AI agents",
+    "description": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/\nComments URL: https://news.ycombinator.com/item?id=51028795\nPoints: 58\n# Comments: 30",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T22:45:48.147Z",
+    "published": "Wed, 23 Dec 2026 20:58:30 +0000"
+  },
+  {
+    "url": "https://thecyberwire.com/2027-ai-predictions",
+    "title": "2027 AI Predictions",
+    "description": "Article URL: https://thecyberwire.com/2027-ai-predictions\nComments URL: https://news.ycombinator.com/item?id=51028692\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T22:45:48.147Z",
+    "published": "Wed, 23 Dec 2026 20:48:20 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51028572",
+    "title": "AI Benchmarking \"@Home\" ?",
+    "description": "Public AI benchmarks often don't reflect how models perform on real world tasks. Many are saturated soon after publication, because of how quickly they're included in model training. And are restricted to tasks with automated scoring. As a result, performance in the real world is often \"ragged\", mo",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T22:45:48.147Z",
+    "published": "Wed, 23 Dec 2026 20:37:15 +0000"
+  },
+  {
+    "url": "https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
+    "title": "AI assistant helps uncover GCC optimizations for old AMD Bulldozer CPUs",
+    "description": "Article URL: https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches\nComments URL: https://news.ycombinator.com/item?id=51028524\nPoints: 2\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-23T22:45:48.147Z",
+    "published": "Wed, 23 Dec 2026 20:33:27 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+    "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+    "description": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargo",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-23T22:45:54.452Z",
+    "published": "Wed, 23 Dec 2026 20:23:10 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/sam-altman-proposes-federal-ai-agency-with-capability-limits/",
+    "title": "Sam Altman Proposes Federal AI Agency With Capability Limits",
+    "description": "Sam Altman proposed principles for a US federal AI agency that would set common capability limits for the most powerful AI systems and require safety cases before developers advance beyond them. The principles, published December 23, 2026, would focus oversight exclusively on a handful of companies",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T22:46:03.126Z",
+    "published": "Wed, 23 Dec 2026 21:46:06 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/freedom-holding-plans-432-nvidia-b300-servers-for-kazakhstan-ai-hub/",
+    "title": "Freedom Holding Plans 432 NVIDIA B300 Servers for Kazakhstan AI Hub",
+    "description": "Freedom Holding Corp. is planning its first order of NVIDIA computing equipment for Kazakhstan, covering 432 servers powered by B300 accelerators. The December 23, 2026 update values the proposed purchase at approximately $400 million and says delivery remains subject to U.S. export approval. The se",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T22:46:03.126Z",
+    "published": "Wed, 23 Dec 2026 21:27:06 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/anthropic-releases-ai-built-quantum-topology-library-in-lean/",
+    "title": "Anthropic Releases AI-Built Quantum Topology Library in Lean",
+    "description": "Anthropic and quantum topologist David Jordan released a public Lean 4 library for quantum topology on December 23, 2026. Claude agents wrote the Lean code, producing formal definitions and machine-checked proofs that mathematicians can inspect and reuse; the project’s multi-agent process is designe",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T22:46:03.126Z",
+    "published": "Wed, 23 Dec 2026 21:09:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/hii-validates-ai-powered-robotic-blasting-at-ingalls-shipyard/",
+    "title": "HII Validates AI-Powered Robotic Blasting at Ingalls Shipyard",
+    "description": "HII and GrayMatter Robotics have deployed and validated an AI-powered robotic blasting system at Ingalls Shipbuilding, moving an autonomous surface-preparation pilot into a defense shipyard. The system passed site acceptance testing, which confirmed its integration into the production environment, a",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T22:46:03.126Z",
+    "published": "Wed, 23 Dec 2026 20:20:06 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2349483/google-search-tricks-to-improve-results/",
+    "title": "Ways you can improve your Google search results",
+    "description": "Finding what you&#39;re looking for on Google doesn&#39;t have to be a pain. Just implement a few of these tricks, and you&#39;ll get a more refined pull of search results.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-23T22:46:07.045Z",
+    "published": "Wed, 23 Dec 2026 21:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2355619/netflix-just-dropped-an-action-packed-trailer-for-season-two-of-3-body-problem/",
+    "title": "Netflix just dropped an action-packed trailer for season two of 3 Body Problem",
+    "description": "It premieres January 14.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-23T22:46:07.045Z",
+    "published": "Wed, 23 Dec 2026 18:20:02 +0000"
   }
 ]
