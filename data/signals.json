@@ -135030,5 +135030,96 @@
     "category": "news",
     "discovered": "2026-12-22T23:29:20.405Z",
     "published": "Tue, 22 Dec 2026 18:00:00 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+    "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+    "description": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training ru",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-23T03:33:33.447Z",
+    "published": "Tue, 22 Dec 2026 19:28:55 +0000",
+    "processed": true,
+    "processedAt": "2026-12-23T03:35:53.824Z"
+  },
+  {
+    "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+    "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+    "description": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select compa",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-23T03:33:33.447Z",
+    "published": "Tue, 22 Dec 2026 19:11:10 +0000",
+    "processed": true,
+    "processedAt": "2026-12-23T03:35:53.824Z"
+  },
+  {
+    "url": "https://www.unite.ai/kt-investment-forms-krw-80b-fund-to-back-venture-companies/",
+    "title": "KT Investment Forms KRW 80B Fund to Back Venture Companies",
+    "description": "KT Investment has formed a venture fund with KRW 80 billion in commitments, giving an investor with AI-chip and robotics experience additional capital to back promising venture companies. The tentatively named KT Science and Technology Innovation Investment Partnership was formed on December 23, 202",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T03:33:41.299Z",
+    "published": "Wed, 23 Dec 2026 03:10:04 +0000",
+    "processed": true,
+    "processedAt": "2026-12-23T03:35:53.824Z"
+  },
+  {
+    "url": "https://www.unite.ai/anthropic-releases-claudes-post-quantum-notes-on-bitcoin-and-zcash/",
+    "title": "Anthropic Releases Claude’s Post-Quantum Notes on Bitcoin and Zcash",
+    "description": "Anthropic has published a repository of working cryptography notes, pairing Claude’s review of a proposed Bitcoin output type with prototype-based experiments on post-quantum ledgers modeled on Zcash. Released on December 22, 2026, the material is research rather than a deployable upgrade: it examin",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-23T03:33:41.299Z",
+    "published": "Wed, 23 Dec 2026 01:02:05 +0000",
+    "processed": true,
+    "processedAt": "2026-12-23T03:35:53.824Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/gcc/ai-native-gccs-just-changed-the-economics-of-engineering",
+    "title": "AI-Native GCCs Just Changed the Economics of Engineering",
+    "description": "India’s capability centres are deploying agents fast, yet enterprise procurement and evaluation frameworks still lag the tech—a gap EPAM’s Elaina Shekhter sees",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-23T03:33:43.386Z",
+    "published": "Wed, 23 Dec 2026 03:30:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-23T03:35:53.824Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/gcc/gcc-summit-2026-what-gcc-heads-debated",
+    "title": "The Questions India's GCC Heads Took On at the 2026 GCC Summit in Goa",
+    "description": "Five of 19 sessions at the 2026 GCC Summit in Goa were about AI. A look at the agenda, the panels on ownership and talent, and what moves into 2027.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-23T03:33:43.386Z",
+    "published": "Wed, 23 Dec 2026 02:30:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/best-firm-2026-what-certified-firms-for-data-talent-had-in-common",
+    "title": "What India's Certified Best Firms for Data Talent Had in Common in 2026",
+    "description": "2,890 employee responses from Best Firm surveys in 2026 show what certified workplaces for data and AI talent shared, from pride to weak career paths.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-23T03:33:43.386Z",
+    "published": "Wed, 23 Dec 2026 01:30:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/cypher-2026-in-pictures",
+    "title": "Cypher 2026 in Pictures, From the Main Stage to the Chessboard",
+    "description": "Photos from Cypher 2026 at KTPO, Bengaluru, with the edition in numbers. 114 sessions, 148 speakers, three halls, two award nights and a chess final.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-23T03:33:43.386Z",
+    "published": "Wed, 23 Dec 2026 00:30:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/enterprise-ai/what-indian-enterprises-actually-deployed-in-2026",
+    "title": "What Indian Enterprises Actually Put Into Production in 2026",
+    "description": "IndiaMART, Meesho, Axis Bank, Mahindra Finance, Tata AutoComp and 15 more Indian AI deployments of 2026, with the scale and results each one reported.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-23T03:33:43.386Z",
+    "published": "Tue, 22 Dec 2026 23:30:00 GMT"
   }
 ]
