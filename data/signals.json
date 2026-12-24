@@ -136233,5 +136233,168 @@
     "category": "news",
     "discovered": "2026-12-24T10:51:04.783Z",
     "published": "Thu, 24 Dec 2026 07:53:55 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "title": "Why tech made us feel insane this year",
+    "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-24T17:37:03.556Z",
+    "published": "Thu, 24 Dec 2026 16:01:28 +0000",
+    "processed": true,
+    "processedAt": "2026-12-24T17:39:38.365Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-24T17:37:03.556Z",
+    "published": "Thu, 24 Dec 2026 15:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-24T17:39:38.365Z"
+  },
+  {
+    "url": "https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/",
+    "title": "I Spent 2026 Evaluating 39 OCR Engines on 6 Tasks",
+    "description": "How Gemini, Claude, Qwen, Mistral, Textract, and others compare on text, tables, schema, geometry, and price\nThe post I Spent 2026 Evaluating 39 OCR Engines on 6 Tasks appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-24T17:37:15.090Z",
+    "published": "Thu, 24 Dec 2026 14:18:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-24T17:39:38.365Z"
+  },
+  {
+    "url": "https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/",
+    "title": "I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.",
+    "description": "A seed bug, a MuJoCo friction rule, and 4,500 test tries on a laptop show why one RL run can bury a method that actually works.\nThe post I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%. appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-24T17:37:15.090Z",
+    "published": "Thu, 24 Dec 2026 12:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-24T17:39:38.365Z"
+  },
+  {
+    "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+    "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+    "description": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests.\nThe article How Claude",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-24T17:37:16.072Z",
+    "published": "Thu, 24 Dec 2026 15:01:33 +0000",
+    "processed": true,
+    "processedAt": "2026-12-24T17:39:38.365Z"
+  },
+  {
+    "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+    "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+    "description": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program.\nTh",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-24T17:37:16.072Z",
+    "published": "Thu, 24 Dec 2026 11:46:27 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+    "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+    "description": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trus",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-24T17:37:16.072Z",
+    "published": "Thu, 24 Dec 2026 11:23:16 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+    "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+    "description": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-24T17:37:21.939Z",
+    "published": "Thu, 24 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+    "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+    "description": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-24T17:37:21.939Z",
+    "published": "Thu, 24 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+    "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+    "description": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money.\nThe post Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-24T17:37:24.072Z",
+    "published": "Thu, 24 Dec 2026 13:59:18 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/human-as-mahogany-ai-as-particle-board/",
+    "title": "‘Human’ as Mahogany, ‘AI’ as Particle Board?",
+    "description": "My wife has had an old plush doll for nearly twenty years, and is still fond of it. Sometimes, to amuse her, I bring him to life through AI in little clips or loops, and send her the video: There&#039;s no other way I could realistically accomplish this. While I have some reasonable CGI skills, I&#0",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-24T17:37:24.927Z",
+    "published": "Thu, 24 Dec 2026 14:32:33 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/cloudflare-blocks-385-bn-malicious-requests-across-131-countries-this-year",
+    "title": "Cloudflare's Project Galileo Blocked 38.5 Bn Malicious Requests This Year",
+    "description": "Cloudflare's sixth annual Impact Report highlights its efforts to expand access to AI development tools and accelerate the transition to post-quantum",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-24T17:37:27.002Z",
+    "published": "Thu, 24 Dec 2026 16:43:52 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/india-clears-23-deep-tech-projects-for-1214-cr-under-second-rdi-cohort",
+    "title": "India Clears 23 Deep Tech Projects for ₹1,214 Cr Under Second RDI Cohort: Report",
+    "description": "The second cohort includes projects across artificial intelligence, robotics, aerospace, quantum technology and energy storage, with two projects securing the",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-24T17:37:27.002Z",
+    "published": "Thu, 24 Dec 2026 11:28:38 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/coforge-launches-lexicon-knowledge-layer-for-ai-systems-in-banking",
+    "title": "Coforge Rolls Out AI Context Layer Built Specifically for Banks",
+    "description": "Coforge's Lexicon uses a knowledge graph built on the Banking Industry Architecture Network and Financial Industry Business Ontology.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-24T17:37:27.002Z",
+    "published": "Thu, 24 Dec 2026 10:54:48 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
+    "title": "Singapore plans charges against Megaspeed",
+    "description": "Singaporean authorities have been investigating the company at the center of the NVIDIA scandal since 2025.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-24T17:37:30.342Z",
+    "published": "Thu, 24 Dec 2026 16:13:19 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/",
+    "title": "Samsung's new mobile chief says he will put existing Galaxy users first",
+    "description": "As he takes over from TM Roh, the newly appointed Won-Joon Choi says he wants to get people excited about upgrading their phones again.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-24T17:37:30.342Z",
+    "published": "Thu, 24 Dec 2026 15:45:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
+    "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+    "description": "A Dutch court has told Meta to stop selling its smart glasses in the Netherlands, claiming they lacked \"sufficiently effective safeguards to protect the privacy of others.\"",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-24T17:37:30.342Z",
+    "published": "Thu, 24 Dec 2026 12:44:45 +0000"
   }
 ]
