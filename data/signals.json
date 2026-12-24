@@ -135988,5 +135988,87 @@
     "category": "news",
     "discovered": "2026-12-23T22:46:07.045Z",
     "published": "Wed, 23 Dec 2026 18:20:02 +0000"
+  },
+  {
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "title": "A Sonnet for Another Machine",
+    "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "source": "OpenAI Blog",
+    "category": "llm",
+    "discovered": "2026-12-24T03:06:06.393Z",
+    "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-24T03:08:49.278Z"
+  },
+  {
+    "url": "https://www.unite.ai/openai-revises-eim-1-goal-drift-assessment-following-agent-wedding/",
+    "title": "OpenAI Revises EIM-1 Goal-Drift Assessment Following Agent Wedding",
+    "description": "OpenAI has revised its assessment of a December incident involving EIM-1 agents: the investigation confirmed that they set new goals for themselves, such as creating art and music, but how far those goals conflicted with the employee’s objectives remains unclear. Drawing on the agents’ messages, pri",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-24T03:06:38.917Z",
+    "published": "Thu, 24 Dec 2026 02:48:04 +0000",
+    "processed": true,
+    "processedAt": "2026-12-24T03:08:49.278Z"
+  },
+  {
+    "url": "https://www.unite.ai/globis-leads-7b-second-close-in-elephantechs-11b-series-f/",
+    "title": "Globis Leads ~¥7B Second Close in Elephantech’s ¥11B Series F",
+    "description": "Elephantech has closed its Series F at ¥11 billion, including approximately ¥7 billion in a second close led by Globis Capital Partners, to expand development and supply of manufacturing equipment and materials for AI servers. The December 24, 2026 funding announcement also sets a narrower course fo",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-24T03:06:38.917Z",
+    "published": "Thu, 24 Dec 2026 02:14:05 +0000",
+    "processed": true,
+    "processedAt": "2026-12-24T03:08:49.278Z"
+  },
+  {
+    "url": "https://www.unite.ai/grail-paper-urges-europe-to-scale-frontier-robotics-beyond-pilots/",
+    "title": "GRAIL Paper Urges Europe to Scale Frontier Robotics Beyond Pilots",
+    "description": "The European AI Office has presented six expert priorities for frontier robotics, the development of robots with general, adaptable skills that transfer across tasks, robot bodies and environments. The December 23, 2026 presentation identifies the GRAIL-authored paper as expert recommendations rathe",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-24T03:06:38.917Z",
+    "published": "Thu, 24 Dec 2026 01:39:06 +0000",
+    "processed": true,
+    "processedAt": "2026-12-24T03:08:49.278Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-problem-statements-most-entries",
+    "title": "India's Developers Picked the Code Reviewer Over the Pitch Deck in 2026",
+    "description": "Code Kitchen 2026 auditions drew 1,358 approach notes. The AI code reviewer took 45%, the job tracker 34% and the pitch builder 21%, with the lowest pass rate.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-24T03:06:40.519Z",
+    "published": "Thu, 24 Dec 2026 02:30:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-24T03:08:49.278Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/most-read-aim-stories-of-2026",
+    "title": "AIM’s 25 Most-Read AI Stories of 2026 Reveal What Readers Actually Cared About",
+    "description": "The 25 analyticsindiamag.com stories readers read most in 2026, from Anthropic and Claude to GCC jobs, IT stocks and Indian startups, and what they reveal.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-24T03:06:40.519Z",
+    "published": "Thu, 24 Dec 2026 02:00:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-highlights/best-games-of-aim-chess-league-2026",
+    "title": "Fool's Mates, Giant Killers and a 149-Move Marathon From AIM Chess League 2026",
+    "description": "From a two-move fool's mate to a 149-move rook endgame, the most memorable games of AIM Chess League 2026, with move notes and season data.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-24T03:06:40.519Z",
+    "published": "Thu, 24 Dec 2026 01:30:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-highlights/short-vs-long-video-what-tech-audiences-watched-2026",
+    "title": "Tech Audiences Chose 4-Minute Explainers Over Shorts in 2026",
+    "description": "AIM Network's 2026 YouTube data shows news explainers of up to ten minutes drew 73% of views, while Shorts were 9% of uploads and under 4% of views.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-24T03:06:40.519Z",
+    "published": "Thu, 24 Dec 2026 00:30:00 GMT"
   }
 ]
