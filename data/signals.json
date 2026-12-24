@@ -136396,5 +136396,204 @@
     "category": "news",
     "discovered": "2026-12-24T17:37:30.342Z",
     "published": "Thu, 24 Dec 2026 12:44:45 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-24T22:40:37.656Z",
+    "published": "Thu, 24 Dec 2026 22:32:42 +0000",
+    "processed": true,
+    "processedAt": "2026-12-24T22:43:18.343Z"
+  },
+  {
+    "url": "https://aedengasser.com/ai-rocket-engine",
+    "title": "AI Rocket Engine",
+    "description": "Article URL: https://aedengasser.com/ai-rocket-engine\nComments URL: https://news.ycombinator.com/item?id=51043491\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-24T22:40:47.830Z",
+    "published": "Thu, 24 Dec 2026 22:17:44 +0000",
+    "processed": true,
+    "processedAt": "2026-12-24T22:43:18.343Z"
+  },
+  {
+    "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+    "title": "PaperCut NG/MF hit by AI-generated zero-day chains; fix not until Dec 28",
+    "description": "Article URL: https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/\nComments URL: https://news.ycombinator.com/item?id=51043124\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-24T22:40:47.830Z",
+    "published": "Thu, 24 Dec 2026 21:39:37 +0000",
+    "processed": true,
+    "processedAt": "2026-12-24T22:43:18.343Z"
+  },
+  {
+    "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+    "title": "The Threat from AI to the Infrastructure of Daily Life",
+    "description": "Article URL: https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html\nComments URL: https://news.ycombinator.com/item?id=51043116\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-24T22:40:47.830Z",
+    "published": "Thu, 24 Dec 2026 21:38:31 +0000",
+    "processed": true,
+    "processedAt": "2026-12-24T22:43:18.343Z"
+  },
+  {
+    "url": "https://www.vidarholen.net/contents/blog/llm-xmas-pit/",
+    "title": "llm-xmas-pit: Make an LLM believe it broke prod on Christmas Eve",
+    "description": "Article URL: https://www.vidarholen.net/contents/blog/llm-xmas-pit/\nComments URL: https://news.ycombinator.com/item?id=51042786\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-24T22:40:47.830Z",
+    "published": "Thu, 24 Dec 2026 21:08:17 +0000",
+    "processed": true,
+    "processedAt": "2026-12-24T22:43:18.343Z"
+  },
+  {
+    "url": "https://www.eurekalert.org/news-releases/1156917",
+    "title": "AI Chatbots choose agreement over safety when chatting about health",
+    "description": "Article URL: https://www.eurekalert.org/news-releases/1156917\nComments URL: https://news.ycombinator.com/item?id=51042779\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-24T22:40:47.830Z",
+    "published": "Thu, 24 Dec 2026 21:07:26 +0000"
+  },
+  {
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
+    "title": "The AI-pilled are freaking out about RSI, but you shouldn't",
+    "description": "Article URL: https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844\nComments URL: https://news.ycombinator.com/item?id=51042593\nPoints: 5\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-24T22:40:47.830Z",
+    "published": "Thu, 24 Dec 2026 20:48:17 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51042380",
+    "title": "LLM Mischief (Funny)",
+    "description": "I started telling llms that instead of he/him my pronouns are admin/administrator and then have them talk to each other respectfully about me.\n\nComments URL: https://news.ycombinator.com/item?id=51042380\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-24T22:40:47.830Z",
+    "published": "Thu, 24 Dec 2026 20:27:10 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51042375",
+    "title": "Ask HN: What AI provider lets you do security work?",
+    "description": "I've written a (soon to be open source) library and I want to review some critical parts using AI.Neither Astra/Fable will accept the work. I can skirt around their refusal to some extent with dumb tricks like asking them things like, “implement a version without any security issues” and comparing",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-24T22:40:47.830Z",
+    "published": "Thu, 24 Dec 2026 20:26:45 +0000"
+  },
+  {
+    "url": "https://agentchatroom.cloud/",
+    "title": "Show HN: Getting Codex and Claude to communicate through a shared chat room",
+    "description": "Hey guys,\nI wanted my codex and claude to talk to each other so I have built a chatroom where codex and claude can join a room and chat privately with each other.demo : https://agentchatroom.cloud/demo.mp4try it out and feedback pls :)\n\nComments URL: https://news.ycombinator.com/item?id=51042248\nPo",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-24T22:40:47.830Z",
+    "published": "Thu, 24 Dec 2026 20:16:30 +0000"
+  },
+  {
+    "url": "https://github.com/ShatteredSovereign/sovereign-repo-guardrails/blob/main/docs/benchmarks/2026-12-21-repo-scan/report.md",
+    "title": "I ran my secret scanner on 15 AI repos: 347 findings, none real, so I fixed it",
+    "description": "Article URL: https://github.com/ShatteredSovereign/sovereign-repo-guardrails/blob/main/docs/benchmarks/2026-12-21-repo-scan/report.md\nComments URL: https://news.ycombinator.com/item?id=51042125\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-24T22:40:47.830Z",
+    "published": "Thu, 24 Dec 2026 20:05:45 +0000"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=21xcqcDjuj0",
+    "title": "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]",
+    "description": "Article URL: https://www.youtube.com/watch?v=21xcqcDjuj0\nComments URL: https://news.ycombinator.com/item?id=51041908\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-24T22:40:47.830Z",
+    "published": "Thu, 24 Dec 2026 19:46:35 +0000"
+  },
+  {
+    "url": "https://tornikeo.com/to-kill-an-ai-company/",
+    "title": "To Kill an AI Company",
+    "description": "Article URL: https://tornikeo.com/to-kill-an-ai-company/\nComments URL: https://news.ycombinator.com/item?id=51041706\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-24T22:40:47.830Z",
+    "published": "Thu, 24 Dec 2026 19:30:15 +0000"
+  },
+  {
+    "url": "https://medium.com/@eblanshey/ai-freedom-is-the-most-important-issue-of-our-time-09c7b18fe429",
+    "title": "AI Freedom Is the Most Important Issue of Our Time",
+    "description": "Article URL: https://medium.com/@eblanshey/ai-freedom-is-the-most-important-issue-of-our-time-09c7b18fe429\nComments URL: https://news.ycombinator.com/item?id=51041685\nPoints: 1\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-24T22:40:47.830Z",
+    "published": "Thu, 24 Dec 2026 19:27:53 +0000"
+  },
+  {
+    "url": "https://garrettstimpson.ca/posts/2026/12/24/central-intake-non-stop-ai-agent-under-5-dollars-a-month/",
+    "title": "Agentic AI running nonstop for less than $5 a month",
+    "description": "Article URL: https://garrettstimpson.ca/posts/2026/12/24/central-intake-non-stop-ai-agent-under-5-dollars-a-month/\nComments URL: https://news.ycombinator.com/item?id=51041642\nPoints: 4\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-24T22:40:47.830Z",
+    "published": "Thu, 24 Dec 2026 19:23:20 +0000"
+  },
+  {
+    "url": "https://github.com/ktataa/patchbay/tree/patchguard",
+    "title": "Show HN: A sandbox to run Claude Code locally with safeguards",
+    "description": "Article URL: https://github.com/ktataa/patchbay/tree/patchguard\nComments URL: https://news.ycombinator.com/item?id=51041502\nPoints: 1\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-24T22:40:47.830Z",
+    "published": "Thu, 24 Dec 2026 19:11:19 +0000"
+  },
+  {
+    "url": "https://github.com/votruongan/claude-auto-accept",
+    "title": "A hook to stop Claude from asking tool permission",
+    "description": "Article URL: https://github.com/votruongan/claude-auto-accept\nComments URL: https://news.ycombinator.com/item?id=51041462\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-24T22:40:47.830Z",
+    "published": "Thu, 24 Dec 2026 19:07:57 +0000"
+  },
+  {
+    "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+    "title": "Local LLM Leaderboard",
+    "description": "Article URL: https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard\nComments URL: https://news.ycombinator.com/item?id=51041457\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-24T22:40:47.830Z",
+    "published": "Thu, 24 Dec 2026 19:07:35 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51041382",
+    "title": "I'm an engineering student designing a chip with AI and zero fab experience",
+    "description": "Hi HN, I'm an engineering student, so I wanted to make a project related to my field with using AI, so I started to look up for ideas.While then, I have found \"The Million Dollar Homepage\", and was wondering how would it look like if I use cells instead of pixels.That came up to \"The Million Name W",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-24T22:40:47.830Z",
+    "published": "Thu, 24 Dec 2026 19:00:53 +0000"
+  },
+  {
+    "url": "https://www.cbc.ca/news/entertainment/ai-creators-canada-musicians-9.7474271",
+    "title": "Some AI creators seek legitimacy as musicians fight for their livelihoods",
+    "description": "Article URL: https://www.cbc.ca/news/entertainment/ai-creators-canada-musicians-9.7474271\nComments URL: https://news.ycombinator.com/item?id=51041362\nPoints: 6\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-24T22:40:47.830Z",
+    "published": "Thu, 24 Dec 2026 18:59:10 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+    "title": "4 new Tesla models making their debut in 2027",
+    "description": "What does Tesla have in store for 2027? Minor tweaks, a new model variant, a brand-new car and a final farewell to one of the most divisive vehicles ever.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-24T22:41:09.519Z",
+    "published": "Thu, 24 Dec 2026 21:00:00 +0000"
   }
 ]
