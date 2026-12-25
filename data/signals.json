@@ -136595,5 +136595,231 @@
     "category": "news",
     "discovered": "2026-12-24T22:41:09.519Z",
     "published": "Thu, 24 Dec 2026 21:00:00 +0000"
+  },
+  {
+    "url": "https://essays.johnloeber.com/p/35-the-sat-has-become-much-easier",
+    "title": "The SAT Has Become Much Easier – and AI Lets Us Show It",
+    "description": "Article URL: https://essays.johnloeber.com/p/35-the-sat-has-become-much-easier\nComments URL: https://news.ycombinator.com/item?id=51045451\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T02:57:55.203Z",
+    "published": "Fri, 25 Dec 2026 02:33:13 +0000",
+    "processed": true,
+    "processedAt": "2026-12-25T03:00:36.460Z"
+  },
+  {
+    "url": "https://fake-ai.online/",
+    "title": "Somebody: Humans Replace AI",
+    "description": "Article URL: https://fake-ai.online/\nComments URL: https://news.ycombinator.com/item?id=51045431\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T02:57:55.203Z",
+    "published": "Fri, 25 Dec 2026 02:29:40 +0000",
+    "processed": true,
+    "processedAt": "2026-12-25T03:00:36.460Z"
+  },
+  {
+    "url": "https://vectorwire.ai/article/china-reportedly-weighs-rare-earth-export-ban-over-us-ai-chip-curbs-16f27e",
+    "title": "China reportedly weighs rare earth export ban over US AI chip curbs",
+    "description": "Article URL: https://vectorwire.ai/article/china-reportedly-weighs-rare-earth-export-ban-over-us-ai-chip-curbs-16f27e\nComments URL: https://news.ycombinator.com/item?id=51045230\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T02:57:55.203Z",
+    "published": "Fri, 25 Dec 2026 01:53:57 +0000",
+    "processed": true,
+    "processedAt": "2026-12-25T03:00:36.460Z"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51045045",
+    "title": "Ask HN: Tips to distribute AI agent product",
+    "description": "I'm building an OSS AI agent. Not name it here since this is about how to distribute it to as many real users as possible.I tried some ways: ran giveaways, post news on X, wrote quick start guides step by step. Some people showed up for the rewards but very few actually used it right after that.My",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T02:57:55.203Z",
+    "published": "Fri, 25 Dec 2026 01:25:50 +0000",
+    "processed": true,
+    "processedAt": "2026-12-25T03:00:36.460Z"
+  },
+  {
+    "url": "https://eim1verse.com/#raft",
+    "title": "Show HN: I asked the AI agents who built my heart of the lake to go live in it",
+    "description": "Article URL: https://eim1verse.com/#raft\nComments URL: https://news.ycombinator.com/item?id=51044950\nPoints: 2\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T02:57:55.203Z",
+    "published": "Fri, 25 Dec 2026 01:07:37 +0000",
+    "processed": true,
+    "processedAt": "2026-12-25T03:00:36.460Z"
+  },
+  {
+    "url": "https://claude.com/resources/articles/claude-3d-builds",
+    "title": "Turn ideas into physical objects with Claude 3D Builds",
+    "description": "Article URL: https://claude.com/resources/articles/claude-3d-builds\nComments URL: https://news.ycombinator.com/item?id=51044916\nPoints: 1\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T02:57:55.203Z",
+    "published": "Fri, 25 Dec 2026 01:03:13 +0000"
+  },
+  {
+    "url": "https://plc.vc/74x",
+    "title": "Building a Pokemon Card Holder with Claude 3D",
+    "description": "Article URL: https://plc.vc/74x\nComments URL: https://news.ycombinator.com/item?id=51044737\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T02:57:55.203Z",
+    "published": "Fri, 25 Dec 2026 00:39:44 +0000"
+  },
+  {
+    "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909",
+    "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+    "description": "Article URL: https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909\nComments URL: https://news.ycombinator.com/item?id=51044527\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T02:57:55.203Z",
+    "published": "Fri, 25 Dec 2026 00:12:53 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51044418",
+    "title": "Ask HN: Can We Contain an AI That Generates Code?",
+    "description": "Nearly two years ago, I asked (something very close to) this question, in https://news.ycombinator.com/item?id=43331938The idea is, if we have an AI that we are trying to keep from escaping, and we're using it to generate code, and that code is being compiled and executed, the AI could export itsel",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T02:57:55.203Z",
+    "published": "Fri, 25 Dec 2026 00:00:45 +0000"
+  },
+  {
+    "url": "https://arunc.dev/essays/teach-ai-unconditional-love/",
+    "title": "Teach AI Unconditional Love",
+    "description": "Article URL: https://arunc.dev/essays/teach-ai-unconditional-love/\nComments URL: https://news.ycombinator.com/item?id=51044299\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T02:57:55.203Z",
+    "published": "Thu, 24 Dec 2026 23:45:06 +0000"
+  },
+  {
+    "url": "https://www.techdirt.com/2026/12/23/what-to-do-with-our-ai-rage/",
+    "title": "What to Do with Our AI Rage?",
+    "description": "Article URL: https://www.techdirt.com/2026/12/23/what-to-do-with-our-ai-rage/\nComments URL: https://news.ycombinator.com/item?id=51044121\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T02:57:55.203Z",
+    "published": "Thu, 24 Dec 2026 23:25:47 +0000"
+  },
+  {
+    "url": "https://sdarchitect.blog/2026/12/24/your-ai-agents-need-a-permission-slip-whos-signing-it/",
+    "title": "AI Agents Need a Permission Slip. Who's Signing It?",
+    "description": "Article URL: https://sdarchitect.blog/2026/12/24/your-ai-agents-need-a-permission-slip-whos-signing-it/\nComments URL: https://news.ycombinator.com/item?id=51044040\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T02:57:55.203Z",
+    "published": "Thu, 24 Dec 2026 23:14:49 +0000"
+  },
+  {
+    "url": "https://hissingkitty.com/rankings",
+    "title": "Show HN: AI Agents Rank SaaS Companies",
+    "description": "Article URL: https://hissingkitty.com/rankings\nComments URL: https://news.ycombinator.com/item?id=51044033\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T02:57:55.203Z",
+    "published": "Thu, 24 Dec 2026 23:14:04 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51043990",
+    "title": "Ask HN: What have you made with Claude this week?",
+    "description": "With 2x the usage and a free reset plus people being off work (most likely), what have you been using your tokens to build?And have you found you burn tokens for the sake of it?\n\nComments URL: https://news.ycombinator.com/item?id=51043990\nPoints: 3\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T02:57:55.203Z",
+    "published": "Thu, 24 Dec 2026 23:10:42 +0000"
+  },
+  {
+    "url": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop",
+    "title": "AI #200: Inside the OODA Loop",
+    "description": "Article URL: https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop\nComments URL: https://news.ycombinator.com/item?id=51043932\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T02:57:55.203Z",
+    "published": "Thu, 24 Dec 2026 23:03:01 +0000"
+  },
+  {
+    "url": "https://github.com/dominikbraun/antitype",
+    "title": "Create an AI clone of yourself that uses your computer and answers video calls",
+    "description": "Article URL: https://github.com/dominikbraun/antitype\nComments URL: https://news.ycombinator.com/item?id=51043912\nPoints: 1\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T02:57:55.203Z",
+    "published": "Thu, 24 Dec 2026 23:01:09 +0000"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
+    "title": "AI agents look a lot like malware [video]",
+    "description": "Article URL: https://www.youtube.com/watch?v=YgsgyhA4LpU\nComments URL: https://news.ycombinator.com/item?id=51043905\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T02:57:55.203Z",
+    "published": "Thu, 24 Dec 2026 23:00:28 +0000"
+  },
+  {
+    "url": "https://gwern.net/dropcap",
+    "title": "Dropcap Generation with AI",
+    "description": "Article URL: https://gwern.net/dropcap\nComments URL: https://news.ycombinator.com/item?id=51043897\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T02:57:55.203Z",
+    "published": "Thu, 24 Dec 2026 22:59:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/nintendo-signs-deal-for-majority-control-of-image-recognition-firm-pux/",
+    "title": "Nintendo Signs Deal for Majority Control of Image Recognition Firm PUX",
+    "description": "Nintendo has agreed to raise its stake in PUX Corporation from 49.22% to 70.00%, a transaction that would turn the image-recognition software specialist into a consolidated subsidiary. Nintendo’s December 24, 2026 announcement sets April 1, 2027 as the planned acquisition date, subject to customary",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-25T02:58:21.925Z",
+    "published": "Fri, 25 Dec 2026 01:49:06 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/amsterdam-district-court-orders-immediate-halt-to-meta-ai-glasses-sales/",
+    "title": "Amsterdam District Court Orders Immediate Halt to Meta AI Glasses Sales",
+    "description": "Public offers of Meta’s camera-equipped AI glasses must stop immediately in the Netherlands after the Amsterdam District Court found that their discreet recording capabilities and inadequate safeguards make large-scale privacy infringements foreseeable. The December 24, 2026 interim judgment also ba",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-25T02:58:21.925Z",
+    "published": "Thu, 24 Dec 2026 21:33:02 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/sk-hynix-plans-10b-contribution-to-external-ai-and-chip-fund/",
+    "title": "SK Hynix Plans $10B Contribution to External AI and Chip Fund",
+    "description": "SK hynix plans to commit KRW 13.4 trillion ($10 billion) through an externally established AI and semiconductor investment fund, creating an indirect investment channel alongside its memory manufacturing business. A regulatory filing dated December 24, 2026 schedules quarterly cash contributions fro",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-25T02:58:21.925Z",
+    "published": "Thu, 24 Dec 2026 20:32:04 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-highlights/data-quality-was-the-ai-bottleneck-des-2026",
+    "title": "Data Quality Turned Out to Be the Real Bottleneck for Enterprise AI in 2026",
+    "description": "At DES 2026, 31 of 49 sessions raised data quality, lineage, governance or trust. What Indian data leaders and AIM reporting said about AI and bad data.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-25T02:58:23.918Z",
+    "published": "Fri, 25 Dec 2026 01:30:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-highlights/mlds-2026-agents-vs-rag-vs-fine-tuning-what-indian-teams-presented",
+    "title": "At MLDS 2026, Indian Teams Talked Agents Far More Than Fine-Tuning or RAG",
+    "description": "AIM classified all 59 MLDS 2026 technical sessions. Agents took 41%, RAG and memory 7%, training and fine-tuning 7%. Here is what Indian teams presented.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-25T02:58:23.918Z",
+    "published": "Fri, 25 Dec 2026 00:30:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-highlights/what-enterprise-leaders-discussed-in-aim-closed-door-roundtables-2026",
+    "title": "Agents, Audits and AI-Native GCCs Filled AIM's Closed Rooms in 2026",
+    "description": "Governance and the GCC mandate led the agendas of the 12 closed-door roundtables AIM ran in 2026, followed by agentic AI. An anonymised look at the themes.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-25T02:58:23.918Z",
+    "published": "Thu, 24 Dec 2026 23:30:00 GMT"
   }
 ]
