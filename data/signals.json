@@ -136821,5 +136821,240 @@
     "category": "ml",
     "discovered": "2026-12-25T02:58:23.918Z",
     "published": "Thu, 24 Dec 2026 23:30:00 GMT"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+    "title": "Tiny trackers are unlocking the lives of insects",
+    "description": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-25T10:07:20.643Z",
+    "published": "Fri, 25 Dec 2026 10:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-25T10:10:01.584Z"
+  },
+  {
+    "url": "https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/",
+    "title": "South Korea says suspected AI hack exposes data of 860k travellers",
+    "description": "Article URL: https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/\nComments URL: https://news.ycombinator.com/item?id=51047881\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T10:07:32.809Z",
+    "published": "Fri, 25 Dec 2026 09:51:33 +0000",
+    "processed": true,
+    "processedAt": "2026-12-25T10:10:01.584Z"
+  },
+  {
+    "url": "https://fermi-paradox.space/blog/2026/12/25/larl-1.0/",
+    "title": "LARL-1.0: A Copyright License Requiring Reciprocity for AI Training",
+    "description": "Article URL: https://fermi-paradox.space/blog/2026/12/25/larl-1.0/\nComments URL: https://news.ycombinator.com/item?id=51047690\nPoints: 2\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T10:07:32.809Z",
+    "published": "Fri, 25 Dec 2026 09:19:03 +0000",
+    "processed": true,
+    "processedAt": "2026-12-25T10:10:01.584Z"
+  },
+  {
+    "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+    "title": "AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance",
+    "description": "Article URL: https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance\nComments URL: https://news.ycombinator.com/item?id=51047577\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T10:07:32.809Z",
+    "published": "Fri, 25 Dec 2026 08:58:27 +0000",
+    "processed": true,
+    "processedAt": "2026-12-25T10:10:01.584Z"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51047479",
+    "title": "Ask HN: How to Deal with AI Anxiety",
+    "description": "Merry Christmas. I am pretty young and I am scared of the futur with ai, whats the job market look like. Will ai take over. I am the only one and how are you guys dealing with it? Looking for advice.\n\nComments URL: https://news.ycombinator.com/item?id=51047479\nPoints: 3\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T10:07:32.809Z",
+    "published": "Fri, 25 Dec 2026 08:38:57 +0000",
+    "processed": true,
+    "processedAt": "2026-12-25T10:10:01.584Z"
+  },
+  {
+    "url": "https://ravens.run/",
+    "title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
+    "description": "I built ravens.run because I kept switching between Claude Code, Codex, Antigravity, and sometimes Muse. It makes it easy for an AI to send information about what you're working on to ravens.run, which can then be picked up by a different AI elsewhere (\"send a raven\", \"run raven 4\").You can also us",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T10:07:32.809Z",
+    "published": "Fri, 25 Dec 2026 08:06:54 +0000"
+  },
+  {
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+    "description": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes\nComments URL: https://news.ycombinator.com/item?id=51047225\nPoints: 8\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T10:07:32.809Z",
+    "published": "Fri, 25 Dec 2026 07:54:57 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51046999",
+    "title": "How do you run your AI agents?",
+    "description": "Just out of curiosity:- Are you running the agent as-is, or inside a microVM or a sandbox?\n- What kind of access control are you putting in place for your agent? Be it your local or a deployed one\n- And one final one, do you trust it with your credentials and session IDs?\n\nComments URL: https://new",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T10:07:32.809Z",
+    "published": "Fri, 25 Dec 2026 07:14:17 +0000"
+  },
+  {
+    "url": "https://fstoppers.com/historical/flash-1968-apollo-8-photo-appears-be-chinese-hydrogen-bomb-test-906175",
+    "title": "AI finds Chinese nuke test in space photo from 1968",
+    "description": "Article URL: https://fstoppers.com/historical/flash-1968-apollo-8-photo-appears-be-chinese-hydrogen-bomb-test-906175\nComments URL: https://news.ycombinator.com/item?id=51046810\nPoints: 5\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T10:07:32.809Z",
+    "published": "Fri, 25 Dec 2026 06:42:05 +0000"
+  },
+  {
+    "url": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
+    "title": "HelloFresh says some customer information accessed in AI cyberattack",
+    "description": "Article URL: https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/\nComments URL: https://news.ycombinator.com/item?id=51046649\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T10:07:32.809Z",
+    "published": "Fri, 25 Dec 2026 06:13:08 +0000"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=PgqcjTsyctI",
+    "title": "Skyebrows – Home Stallone III (AI music video)",
+    "description": "Article URL: https://www.youtube.com/watch?v=PgqcjTsyctI\nComments URL: https://news.ycombinator.com/item?id=51046494\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T10:07:32.809Z",
+    "published": "Fri, 25 Dec 2026 05:46:01 +0000"
+  },
+  {
+    "url": "https://www.csl.cornell.edu/~cbatten/pdfs/ou-optical-mem-llm-cal2025.pdf",
+    "title": "Optically Connected Multi-Stack HBM Modules for LLM Training and Inference (2025) [pdf]",
+    "description": "Article URL: https://www.csl.cornell.edu/~cbatten/pdfs/ou-optical-mem-llm-cal2025.pdf\nComments URL: https://news.ycombinator.com/item?id=51046338\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T10:07:32.809Z",
+    "published": "Fri, 25 Dec 2026 05:10:43 +0000"
+  },
+  {
+    "url": "https://eric.ed.gov/?id=ED295610",
+    "title": "AI in Reverse: Computer Tools That Become Cognitive (1988) [pdf]",
+    "description": "Article URL: https://eric.ed.gov/?id=ED295610\nComments URL: https://news.ycombinator.com/item?id=51046321\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T10:07:32.809Z",
+    "published": "Fri, 25 Dec 2026 05:06:44 +0000"
+  },
+  {
+    "url": "https://www.flyingpenguin.com/its-called-gen-ai-now-the-cruel-chartered-company-of-1766-is-back/",
+    "title": "It's Called Gen AI Now: The Cruel Chartered Company of 1766 Is Back",
+    "description": "Article URL: https://www.flyingpenguin.com/its-called-gen-ai-now-the-cruel-chartered-company-of-1766-is-back/\nComments URL: https://news.ycombinator.com/item?id=51046285\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T10:07:32.809Z",
+    "published": "Fri, 25 Dec 2026 05:00:12 +0000"
+  },
+  {
+    "url": "https://github.com/Dipendra-creator/quarry",
+    "title": "Show HN: Quarry – an open-source native database client with an AI helper",
+    "description": "Article URL: https://github.com/Dipendra-creator/quarry\nComments URL: https://news.ycombinator.com/item?id=51046113\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T10:07:32.809Z",
+    "published": "Fri, 25 Dec 2026 04:24:18 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51046028",
+    "title": "AITA – AI Tax Act",
+    "description": "As electric cars impacted tax flow from gasoline sales, AI productivity gains impact tax flow from wages and spending off those wages.Do you think we can expect to see taxes on AI usage in business? Today using AI instead of hiring a junior is beneficial from all angles including cost, but a suffic",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T10:07:32.809Z",
+    "published": "Fri, 25 Dec 2026 04:09:44 +0000"
+  },
+  {
+    "url": "https://github.com/2501224066/yolo-ai",
+    "title": "Show HN: YOLO-AI – One prefix for every AI CLI's skip-permissions flag",
+    "description": "Article URL: https://github.com/2501224066/yolo-ai\nComments URL: https://news.ycombinator.com/item?id=51045912\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T10:07:32.809Z",
+    "published": "Fri, 25 Dec 2026 03:47:46 +0000"
+  },
+  {
+    "url": "https://twitter.com/_mohansolo/status/2136233307503525904",
+    "title": "Santa is in town with gifts, resetting Gemini quota on Antigravity",
+    "description": "Article URL: https://twitter.com/_mohansolo/status/2136233307503525904\nComments URL: https://news.ycombinator.com/item?id=51045872\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T10:07:32.809Z",
+    "published": "Fri, 25 Dec 2026 03:39:54 +0000"
+  },
+  {
+    "url": "https://app.broadcastwell.com/named",
+    "title": "Show HN: Read what AI said about a company you know",
+    "description": "Article URL: https://app.broadcastwell.com/named\nComments URL: https://news.ycombinator.com/item?id=51045699\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T10:07:32.809Z",
+    "published": "Fri, 25 Dec 2026 03:11:25 +0000"
+  },
+  {
+    "url": "https://sielen.me/a-photo-transcription-benchmark-for-ai/",
+    "title": "A photo transcription benchmark for AI",
+    "description": "Article URL: https://sielen.me/a-photo-transcription-benchmark-for-ai/\nComments URL: https://news.ycombinator.com/item?id=51045687\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T10:07:32.809Z",
+    "published": "Fri, 25 Dec 2026 03:09:32 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51045614",
+    "title": "Show HN: Have your AI create a plan to",
+    "description": "Build a recommendation engine to discover HN users with similar favorites using vector embeddings.\n\nComments URL: https://news.ycombinator.com/item?id=51045614\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-25T10:07:32.809Z",
+    "published": "Fri, 25 Dec 2026 02:58:59 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+    "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+    "description": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently confirmed.",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-25T10:07:39.842Z",
+    "published": "Fri, 25 Dec 2026 09:20:41 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+    "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+    "description": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information.\nThe a",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-25T10:07:39.842Z",
+    "published": "Fri, 25 Dec 2026 08:00:10 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/japans-cabinet-approves-five-year-ai-and-chip-investment-plan/",
+    "title": "Japan’s Cabinet Approves Five-Year AI and Chip Investment Plan",
+    "description": "Japan’s Cabinet approved the Japan Growth Strategy Execution Plan on December 25, 2026, setting an estimated ¥160 trillion in combined public and private investment across AI, semiconductors, robotics and other strategic industries over roughly five years. That estimate is distinct from the roughly",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-25T10:07:48.924Z",
+    "published": "Fri, 25 Dec 2026 08:02:05 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/global-tech/out-back-gone-the-ai-leadership-shocks-of-2026",
+    "title": "Out, Back, Gone: The AI Leadership Shocks of 2026",
+    "description": "From Jensen Huang’s resignation and second coming to the xAI founding team being hollowed out, 2026 proved to be a year of incredible Big Tech shakeups.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-25T10:07:50.866Z",
+    "published": "Fri, 25 Dec 2026 05:30:00 GMT"
   }
 ]
