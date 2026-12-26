@@ -15296,7 +15296,9 @@
     "source": "Hacker News (AI)",
     "category": "community",
     "discovered": "2026-08-05T06:14:53.999Z",
-    "published": "Wed, 05 Aug 2026 05:48:42 +0000"
+    "published": "Wed, 05 Aug 2026 05:48:42 +0000",
+    "processed": true,
+    "processedAt": "2026-12-26T09:01:16.970Z"
   },
   {
     "url": "https://news.ycombinator.com/item?id=49178894",
@@ -137383,5 +137385,49 @@
     "published": "Fri, 25 Dec 2026 23:30:00 GMT",
     "processed": true,
     "processedAt": "2026-12-26T02:36:37.474Z"
+  },
+  {
+    "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+    "title": "Researchers test AI agents on cloning popular open-source software without source code",
+    "description": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the deta",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-26T08:58:57.367Z",
+    "published": "Sat, 26 Dec 2026 08:12:33 +0000",
+    "processed": true,
+    "processedAt": "2026-12-26T09:01:16.974Z"
+  },
+  {
+    "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+    "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+    "description": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factua",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-26T08:58:57.367Z",
+    "published": "Sat, 26 Dec 2026 08:00:06 +0000",
+    "processed": true,
+    "processedAt": "2026-12-26T09:01:16.974Z"
+  },
+  {
+    "url": "https://www.unite.ai/ant-group-releases-ling-3-3-flash-for-multimodal-agentic-workflows/",
+    "title": "Ant Group Releases Ling-3.3-Flash for Multimodal Agentic Workflows",
+    "description": "Developers can now download and self-host Ant Group’s Ling-3.3-flash under the MIT license for agentic workloads involving text, images and video. In its December 26, 2026 announcement, Ant Group reported stronger agentic results than Ling-3.2-flash at the same parameter scale and up to 2.75 times t",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-26T08:59:06.298Z",
+    "published": "Sat, 26 Dec 2026 08:19:03 +0000",
+    "processed": true,
+    "processedAt": "2026-12-26T09:01:16.974Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-trends/ai-slop-crying-fruit-and-nvidia-memes-trends-that-rule-our-feeds",
+    "title": "Crying Fruits and Jensen Huang Parodies: How 2026 Broke Our Feeds",
+    "description": "From crying fruit to Jensen Huang’s movie makeovers, AI slop rules our feeds. Here is a throwback to 2026 social media trends.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-26T08:59:07.868Z",
+    "published": "Sat, 26 Dec 2026 06:11:09 GMT",
+    "processed": true,
+    "processedAt": "2026-12-26T09:01:16.974Z"
   }
 ]
