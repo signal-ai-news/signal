@@ -15274,7 +15274,9 @@
     "source": "Hacker News (AI)",
     "category": "community",
     "discovered": "2026-08-05T06:14:53.999Z",
-    "published": "Wed, 05 Aug 2026 05:51:59 +0000"
+    "published": "Wed, 05 Aug 2026 05:51:59 +0000",
+    "processed": true,
+    "processedAt": "2026-12-26T02:36:37.471Z"
   },
   {
     "url": "https://www.economist.com/business/2026/08/04/hollywood-is-entering-its-ai-era",
@@ -15283,7 +15285,9 @@
     "source": "Hacker News (AI)",
     "category": "community",
     "discovered": "2026-08-05T06:14:53.999Z",
-    "published": "Wed, 05 Aug 2026 05:48:45 +0000"
+    "published": "Wed, 05 Aug 2026 05:48:45 +0000",
+    "processed": true,
+    "processedAt": "2026-12-26T02:36:37.471Z"
   },
   {
     "url": "https://github.com/nolabs-ai/nono",
@@ -137346,5 +137350,38 @@
     "published": "Fri, 25 Dec 2026 18:45:28 +0000",
     "processed": true,
     "processedAt": "2026-12-25T22:09:43.422Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-26T02:33:49.678Z",
+    "published": "Fri, 25 Dec 2026 23:25:29 +0000",
+    "processed": true,
+    "processedAt": "2026-12-26T02:36:37.474Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-highlights/cypher-2026-talks-people-still-quote",
+    "title": "The Cypher 2026 Talks People Still Quote, Two Months On",
+    "description": "The lines from Cypher 2026 that still get repeated, from Sarvam AI, Paytm, Moby and Tiger Analytics, with a chart of what the 93 recorded sessions covered.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-26T02:34:25.718Z",
+    "published": "Sat, 26 Dec 2026 01:30:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-26T02:36:37.474Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-highlights/aim-custom-developer-events-2026-what-builders-signed-up-for",
+    "title": "1,885 Sign-Ups Show What Developers Wanted From Brand-Run AI Workshops in 2026",
+    "description": "Four brand-run AI developer events AIM ran in 2026 drew 1,885 sign-ups from 1,778 people. Who signed up, how early, and what the rooms asked them to do.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-26T02:34:25.718Z",
+    "published": "Fri, 25 Dec 2026 23:30:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-26T02:36:37.474Z"
   }
 ]
