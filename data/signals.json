@@ -15318,7 +15318,9 @@
     "source": "Hacker News (AI)",
     "category": "community",
     "discovered": "2026-08-05T06:14:53.999Z",
-    "published": "Wed, 05 Aug 2026 05:11:13 +0000"
+    "published": "Wed, 05 Aug 2026 05:11:13 +0000",
+    "processed": true,
+    "processedAt": "2026-12-27T02:48:00.392Z"
   },
   {
     "url": "https://restofworld.org/2026/china-ai-bot-college-advice/",
@@ -137657,5 +137659,49 @@
     "published": "Sat, 26 Dec 2026 20:15:00 +0000",
     "processed": true,
     "processedAt": "2026-12-26T23:33:02.685Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-ai-apps-developers-built",
+    "title": "What 1,214 Approach Notes Reveal About How Indian Developers Build AI Apps",
+    "description": "Code Kitchen 2026 audition notes show Firestore as the default database, scheduled jobs in half of designs, retrieval in a quarter and agents in one in twenty.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-27T02:45:50.259Z",
+    "published": "Sun, 27 Dec 2026 01:30:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-27T02:48:00.396Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-highlights/company-rivalries-to-watch-aim-chess-league-2027",
+    "title": "IT Company Rivalries to Watch in AIM Chess League 2027",
+    "description": "TCS led sign-ups, Wipro played the most, and Oracle and Accenture scored best. The company rivalries the 2027 Company Cup will settle.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-27T02:45:50.259Z",
+    "published": "Sun, 27 Dec 2026 00:30:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-27T02:48:00.396Z"
+  },
+  {
+    "url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
+    "title": "Don't waste your money by making the wrong PC upgrades",
+    "description": "Certain PC hardware upgrades just aren&#39;t worth it because they don&#39;t necessarily deliver the meaningful benefits and enhancements you&#39;d expect.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-27T02:45:52.525Z",
+    "published": "Sun, 27 Dec 2026 01:30:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-27T02:48:00.396Z"
+  },
+  {
+    "url": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
+    "title": "10 devices that can be powered by an Ethernet cable",
+    "description": "If there&#39;s no power outlet available in a spot of your home, using a Power over Ethernet device can be an easier solution.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-27T02:45:52.525Z",
+    "published": "Sun, 27 Dec 2026 00:15:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-27T02:48:00.396Z"
   }
 ]
