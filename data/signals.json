@@ -138263,5 +138263,267 @@
     "category": "news",
     "discovered": "2026-12-27T16:52:52.957Z",
     "published": "Sun, 27 Dec 2026 13:15:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "description": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-27T21:19:40.357Z",
+    "published": "Sun, 27 Dec 2026 19:32:22 +0000",
+    "processed": true,
+    "processedAt": "2026-12-27T21:22:14.979Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "description": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-27T21:19:40.357Z",
+    "published": "Sun, 27 Dec 2026 17:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-27T21:22:14.979Z"
+  },
+  {
+    "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5",
+    "title": "EU refuses to surrender frontier AI race to US and China",
+    "description": "Article URL: https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5\nComments URL: https://news.ycombinator.com/item?id=51078278\nPoints: 2\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-27T21:19:48.661Z",
+    "published": "Sun, 27 Dec 2026 21:16:11 +0000",
+    "processed": true,
+    "processedAt": "2026-12-27T21:22:14.979Z"
+  },
+  {
+    "url": "https://claude.ai/artifact/TNf9MvbqNzeaPUT4zWcAA1",
+    "title": "GeneRally inspired Claude artifact game",
+    "description": "Article URL: https://claude.ai/artifact/TNf9MvbqNzeaPUT4zWcAA1\nComments URL: https://news.ycombinator.com/item?id=51078205\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-27T21:19:48.661Z",
+    "published": "Sun, 27 Dec 2026 21:08:56 +0000",
+    "processed": true,
+    "processedAt": "2026-12-27T21:22:14.979Z"
+  },
+  {
+    "url": "https://extranous.com/blog/claude-usage-limits/",
+    "title": "What Are the New Claude Usage Limits, and When Do They Sabotage Your Work?",
+    "description": "Article URL: https://extranous.com/blog/claude-usage-limits/\nComments URL: https://news.ycombinator.com/item?id=51078188\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-27T21:19:48.661Z",
+    "published": "Sun, 27 Dec 2026 21:06:08 +0000",
+    "processed": true,
+    "processedAt": "2026-12-27T21:22:14.979Z"
+  },
+  {
+    "url": "https://bsky.app/profile/dolphin-emu.org/post/3n5ibejmgbs27",
+    "title": "Dolphin Emulator on their AI policy",
+    "description": "Article URL: https://bsky.app/profile/dolphin-emu.org/post/3n5ibejmgbs27\nComments URL: https://news.ycombinator.com/item?id=51078163\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-27T21:19:48.661Z",
+    "published": "Sun, 27 Dec 2026 21:02:54 +0000"
+  },
+  {
+    "url": "https://arxiv.org/abs/2603.08163",
+    "title": "Covenant-72B: Pre-Training a 72B LLM with Trustless Peers Over-the-Internet",
+    "description": "Article URL: https://arxiv.org/abs/2603.08163\nComments URL: https://news.ycombinator.com/item?id=51078084\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-27T21:19:48.662Z",
+    "published": "Sun, 27 Dec 2026 20:53:01 +0000"
+  },
+  {
+    "url": "https://haktandilber.github.io/ai-coding-spectrum-7-positions/",
+    "title": "The AI coding spectrum: 100 programmers and tech leaders, 7 positions",
+    "description": "Article URL: https://haktandilber.github.io/ai-coding-spectrum-7-positions/\nComments URL: https://news.ycombinator.com/item?id=51078069\nPoints: 2\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-27T21:19:48.662Z",
+    "published": "Sun, 27 Dec 2026 20:50:54 +0000"
+  },
+  {
+    "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
+    "title": "Congress \"can't keep up\" with all the AI bills",
+    "description": "Article URL: https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt\nComments URL: https://news.ycombinator.com/item?id=51078037\nPoints: 1\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-27T21:19:48.662Z",
+    "published": "Sun, 27 Dec 2026 20:47:29 +0000"
+  },
+  {
+    "url": "https://ideas.imbue.com/p/who-does-your-ai-serve",
+    "title": "Who does your AI serve?",
+    "description": "Article URL: https://ideas.imbue.com/p/who-does-your-ai-serve\nComments URL: https://news.ycombinator.com/item?id=51077888\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-27T21:19:48.662Z",
+    "published": "Sun, 27 Dec 2026 20:31:58 +0000"
+  },
+  {
+    "url": "https://www.opencores.ai/",
+    "title": "OpenCores a small AI model with RSI that lives on your computer",
+    "description": "Article URL: https://www.opencores.ai/\nComments URL: https://news.ycombinator.com/item?id=51077881\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-27T21:19:48.662Z",
+    "published": "Sun, 27 Dec 2026 20:30:12 +0000"
+  },
+  {
+    "url": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
+    "title": "The Fault Lines Under the AI Boom",
+    "description": "Article URL: https://www.innerkore.com/blog/ai-boom-fault-lines/\nComments URL: https://news.ycombinator.com/item?id=51077872\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-27T21:19:48.662Z",
+    "published": "Sun, 27 Dec 2026 20:29:06 +0000"
+  },
+  {
+    "url": "https://www.mpg.de/27161166/ai-agents-struggle-to-adapt-to-their-communication-partner-in-a-conversation",
+    "title": "AI agents struggle to adapt in conversation",
+    "description": "Article URL: https://www.mpg.de/27161166/ai-agents-struggle-to-adapt-to-their-communication-partner-in-a-conversation\nComments URL: https://news.ycombinator.com/item?id=51077868\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-27T21:19:48.662Z",
+    "published": "Sun, 27 Dec 2026 20:28:47 +0000"
+  },
+  {
+    "url": "https://talk.safron.io/#labs",
+    "title": "Sentiment toward every AI lab except Google got worse over 3 years",
+    "description": "Article URL: https://talk.safron.io/#labs\nComments URL: https://news.ycombinator.com/item?id=51077785\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-27T21:19:48.662Z",
+    "published": "Sun, 27 Dec 2026 20:22:12 +0000"
+  },
+  {
+    "url": "https://github.com/denniscorsi/free-time",
+    "title": "Show HN: I gave two AI agents a computer, a budget, and NO TASK for a week",
+    "description": "Hi, I’m Dennis, a software engineer and podcast host. A guest on my podcast suggested that AI can’t have desires of its own, so I wanted to see what an agent would do if it wasn't gave a specific task.Each agent (Claude Fable 5.2) lives in a Docker container. It gets $10 of API spend a day and deci",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-27T21:19:48.662Z",
+    "published": "Sun, 27 Dec 2026 20:20:56 +0000"
+  },
+  {
+    "url": "https://onemilliontoken.com",
+    "title": "Show HN:Turn your Claude Code and Codex logs into a 3D planet, in the browser",
+    "description": "Article URL: https://onemilliontoken.com\nComments URL: https://news.ycombinator.com/item?id=51077548\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-27T21:19:48.662Z",
+    "published": "Sun, 27 Dec 2026 19:58:41 +0000"
+  },
+  {
+    "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
+    "title": "You Had No Taste Before AI",
+    "description": "Article URL: https://matthewsanabria.com/posts/you-had-no-taste-before-ai/\nComments URL: https://news.ycombinator.com/item?id=51077529\nPoints: 31\n# Comments: 9",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-27T21:19:48.662Z",
+    "published": "Sun, 27 Dec 2026 19:57:12 +0000"
+  },
+  {
+    "url": "https://github.com/owulveryck/au-courant/blob/e6d118dffe1b3611128a0acd5e6966a5fa4c08f3/docs/assets/demo-claude-copilot.en.webp",
+    "title": "Show HN: Pass decisions between AI agent sessions (Claude Code and Copilot)",
+    "description": "Article URL: https://github.com/owulveryck/au-courant/blob/e6d118dffe1b3611128a0acd5e6966a5fa4c08f3/docs/assets/demo-claude-copilot.en.webp\nComments URL: https://news.ycombinator.com/item?id=51077499\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-27T21:19:48.662Z",
+    "published": "Sun, 27 Dec 2026 19:53:57 +0000"
+  },
+  {
+    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "title": "AI debt insurance cost surges to record level",
+    "description": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de\nComments URL: https://news.ycombinator.com/item?id=51077249\nPoints: 66\n# Comments: 22",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-27T21:19:48.662Z",
+    "published": "Sun, 27 Dec 2026 19:28:49 +0000"
+  },
+  {
+    "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+    "title": "Things AI won't do in 2027",
+    "description": "Article URL: https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027\nComments URL: https://news.ycombinator.com/item?id=51077159\nPoints: 82\n# Comments: 77",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-27T21:19:48.662Z",
+    "published": "Sun, 27 Dec 2026 19:18:59 +0000"
+  },
+  {
+    "url": "https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745",
+    "title": "In an experiment, an AI model produced 52 citations. Only two were real",
+    "description": "Article URL: https://theconversation.com/in-an-experiment-an-ai-model-produced-52-citations-only-two-were-real-297745\nComments URL: https://news.ycombinator.com/item?id=51077114\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-27T21:19:48.662Z",
+    "published": "Sun, 27 Dec 2026 19:14:19 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51076993",
+    "title": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
+    "description": "As in the title, I see multiple leading questions in Ask HN discussions heavily boosting AI's omnipotence and extreme market share of all code and solutions present in software companies, as well as a dooming job erosion of replacing everybody on this planet and more from their jobs, regardless of",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-27T21:19:48.662Z",
+    "published": "Sun, 27 Dec 2026 19:03:14 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+    "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+    "description": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resi",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-27T21:19:55.541Z",
+    "published": "Sun, 27 Dec 2026 18:35:03 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2354117/equalizer-vs-amplifier-for-audio-settings/",
+    "title": "What is an equalizer and how is it different from an amplifier for your audio settings?",
+    "description": "If you&#39;re looking to maximize your music listening experience, an equalizer can give you much more fine-tuned control over your audio than an amp.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-27T21:20:07.751Z",
+    "published": "Sun, 27 Dec 2026 21:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2354111/how-long-ev-charger-lasts-lifespan/",
+    "title": "How long can you expect your EV charger to actually last?",
+    "description": "A home EV charger should last a decade or more. Here&#39;s what affects longevity - location, heat, maintenance - and how to avoid an early replacement.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-27T21:20:07.751Z",
+    "published": "Sun, 27 Dec 2026 19:30:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2354110/ssd-tips-perform-better-extend-lifespan/",
+    "title": "3 tips to make your SSD perform better and extend its lifespan",
+    "description": "Keep your SSD running at peak performance with our practical guide to storage management, thermal control, and essential maintenance tips.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-27T21:20:07.751Z",
+    "published": "Sun, 27 Dec 2026 19:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2354102/why-doesnt-lg-make-phones-anymore/",
+    "title": "Why doesn't LG make phones anymore?",
+    "description": "From the G5 to the Wing, LG prioritized innovation over mainstream ideas.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-27T21:20:07.751Z",
+    "published": "Sun, 27 Dec 2026 18:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/",
+    "title": "The important ChatGPT security settings you should be using",
+    "description": "Turn off ChatGPT&#39;s memory, personalized ads, location tracking and app connections in minutes. A step-by-step guide to the privacy settings that matter.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-27T21:20:07.751Z",
+    "published": "Sun, 27 Dec 2026 18:15:00 +0000"
   }
 ]
