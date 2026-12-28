@@ -138896,5 +138896,348 @@
     "category": "ml",
     "discovered": "2026-12-28T08:46:26.529Z",
     "published": "Mon, 28 Dec 2026 03:30:00 GMT"
+  },
+  {
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "description": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+    "source": "Google AI Blog",
+    "category": "llm",
+    "discovered": "2026-12-28T19:55:45.471Z",
+    "published": "Mon, 28 Dec 2026 16:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-28T19:58:19.765Z"
+  },
+  {
+    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+    "title": "2026 was the year that AI changed security forever",
+    "description": "The good, the bad, and the hype of AI's role in today's security regimens.",
+    "source": "Ars Technica AI",
+    "category": "news",
+    "discovered": "2026-12-28T19:55:47.815Z",
+    "published": "Mon, 28 Dec 2026 13:00:38 +0000",
+    "processed": true,
+    "processedAt": "2026-12-28T19:58:19.765Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+    "title": "This invisible light could make indoor air safer",
+    "description": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light co",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-28T19:55:48.380Z",
+    "published": "Mon, 28 Dec 2026 10:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-28T19:58:19.765Z"
+  },
+  {
+    "url": "https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/",
+    "title": "Extraction Models vs. Cheap LLMs: What You Get for the Lower Price",
+    "description": "I tested GPT-6 Luna, Claude Haiku 5.5, Mistral 5 Nano and ten other models on extracting structured data from documents.\nThe post Extraction Models vs. Cheap LLMs: What You Get for the Lower Price appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-28T19:55:58.660Z",
+    "published": "Mon, 28 Dec 2026 14:36:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-28T19:58:19.765Z"
+  },
+  {
+    "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/",
+    "title": "One \"Equals\" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117",
+    "description": "All 143 tied scores went to Document.md, so failing a 5.0 cuts its pass rate by 23.5 points while the ChatGPT-named file holds at 25%.\nThe post One &quot;Equals&quot; Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117 appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-28T19:55:58.660Z",
+    "published": "Mon, 28 Dec 2026 12:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-28T19:58:19.765Z"
+  },
+  {
+    "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+    "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+    "description": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of corre",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-28T19:55:59.686Z",
+    "published": "Mon, 28 Dec 2026 18:41:12 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+    "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+    "description": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the module was designed to detect account farms without r",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-28T19:55:59.686Z",
+    "published": "Mon, 28 Dec 2026 15:38:17 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+    "title": "Users could be liable for what AI agents do, even when they have little control over them",
+    "description": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-28T19:55:59.686Z",
+    "published": "Mon, 28 Dec 2026 15:14:57 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+    "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+    "description": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intellig",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-28T19:55:59.686Z",
+    "published": "Mon, 28 Dec 2026 11:11:06 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+    "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+    "description": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-28T19:55:59.686Z",
+    "published": "Mon, 28 Dec 2026 10:24:36 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+    "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+    "description": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry. Trump says he won't sign the Export Controls Modernization Act,",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-28T19:55:59.686Z",
+    "published": "Mon, 28 Dec 2026 09:00:37 +0000"
+  },
+  {
+    "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+    "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+    "description": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…\nThe post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on T",
+    "source": "GitHub Copilot Blog",
+    "category": "code",
+    "discovered": "2026-12-28T19:56:04.174Z",
+    "published": "Mon, 28 Dec 2026 16:00:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+    "title": "Math Drama Is Officially the Sexiest Drama",
+    "description": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-28T19:56:05.682Z",
+    "published": "Mon, 28 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+    "title": "The Most Dangerous People on the Internet in 2026",
+    "description": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-28T19:56:05.682Z",
+    "published": "Mon, 28 Dec 2026 10:00:00 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+    "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
+    "description": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it.\nThe post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost.",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-28T19:56:07.791Z",
+    "published": "Mon, 28 Dec 2026 16:51:35 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+    "title": "What Is a Decision Model? How It Works, Best Models and Limits",
+    "description": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail.\nThe post What Is a Decision Model? How It Works, Best Models and Limits appeared",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-28T19:56:07.791Z",
+    "published": "Mon, 28 Dec 2026 09:55:58 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/metas-muse-video-2-arrives-in-higgsfields-creator-workspace/",
+    "title": "Meta’s Muse Video 2 Arrives in Higgsfield’s Creator Workspace",
+    "description": "Higgsfield has added Meta Muse Video 2 to its AI video generator, giving creators and teams a way to turn text directions and existing media into clips with sound generated alongside the picture. Announced on December 28, 2026, the integration offers four- to 30-second generations with a five-second",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-28T19:56:08.491Z",
+    "published": "Mon, 28 Dec 2026 18:22:01 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/amazon-health-ai-assistant-rein-security-research/",
+    "title": "Rein Security Research Reveals Weaknesses in Amazon’s Health AI Assistant",
+    "description": "Rein Security disclosed weaknesses in Amazon’s Health AI assistant, while Amazon says safeguards prevented any customer-data breach.",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-28T19:56:08.491Z",
+    "published": "Mon, 28 Dec 2026 17:55:34 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/reflection-ai-details-beam-1-0-inference-gains-and-serving-trade-offs/",
+    "title": "Reflection AI Details Beam 1.0 Inference Gains and Serving Trade-Offs",
+    "description": "Reflection AI has published detailed serving results and deployment guidance for Beam 1.0, combining lower-precision checkpoints, engine-specific kernels and a speculative-decoding drafter to reduce the GPU footprint and accelerate generation. The December 28, 2026 post also documents the limits: th",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-28T19:56:08.491Z",
+    "published": "Mon, 28 Dec 2026 17:42:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/aws-previews-codex-powered-managed-agents-on-amazon-bedrock/",
+    "title": "AWS Previews Codex-Powered Managed Agents on Amazon Bedrock",
+    "description": "AWS customers in select AWS Regions can now use a preview of Amazon Bedrock Managed Agents for OpenAI to run agents powered by OpenAI models that retain context across long-running tasks without operating their own agent loop. AWS introduced the service on December 28, 2026, with no separate BMA fee",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-28T19:56:08.491Z",
+    "published": "Mon, 28 Dec 2026 17:27:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/munters-to-supply-air-and-liquid-cooling-systems-for-us-data-centers/",
+    "title": "Munters to Supply Air and Liquid Cooling Systems for US Data Centers",
+    "description": "Munters’ Data Center Technologies (DCT) business has received approximately SEK 4.7 billion in orders from a US colocation data center company for equipment covering both air and liquid cooling. The December 28, 2026 announcement places the orders in Munters’ fourth-quarter 2026 order intake, with d",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-28T19:56:08.491Z",
+    "published": "Mon, 28 Dec 2026 17:25:02 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/indramind-agrees-to-acquire-graphexts-ai-analytics-assets/",
+    "title": "IndraMind Agrees to Acquire Graphext’s AI Analytics Assets",
+    "description": "Indra Group’s IndraMind subsidiary has agreed to acquire Graphext’s artificial intelligence analytics assets in a deal intended to add visual analysis tools to its intelligence platform. Indra Group’s December 28, 2026 announcement describes an asset transaction covering four software products and t",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-28T19:56:08.491Z",
+    "published": "Mon, 28 Dec 2026 17:15:02 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/pluto-security-details-exploited-command-execution-flaw-in-ui-tars/",
+    "title": "Pluto Security Details Exploited Command-Execution Flaw in UI-TARS",
+    "description": "Attackers are exploiting a critical vulnerability in tool servers shipped with ByteDance’s UI-TARS-desktop AI agent project, and npm still installs the vulnerable code, Pluto Security reported on December 28, 2026. The flaw lets any network client that can reach an affected HTTP server run shell com",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-28T19:56:08.491Z",
+    "published": "Mon, 28 Dec 2026 16:36:01 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/made-in-china-com-brings-chat-based-product-discovery-to-b2b-buyers/",
+    "title": "Made-In-China.com Brings Chat-Based Product Discovery to B2B Buyers",
+    "description": "Global buyers can now search Made-in-China.com for products and Chinese manufacturers using conversational requests, reference images and technical drawings. The business-to-business marketplace launched AI Mode on December 28, 2026, placing the feature in its homepage search bar and letting buyers",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-28T19:56:08.491Z",
+    "published": "Mon, 28 Dec 2026 14:25:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/desilo-researchers-help-shape-new-iso-iec-standard-for-fhe/",
+    "title": "DESILO Researchers Help Shape New ISO/IEC Standard for FHE",
+    "description": "Two DESILO cryptography researchers, Ilaria Chillotti and Damien Ligier, helped develop the first published standard in the ISO/IEC 28033 series for fully homomorphic encryption (FHE), the company said in a December 28, 2026 announcement. The specification provides a shared technical reference for c",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-28T19:56:08.491Z",
+    "published": "Mon, 28 Dec 2026 14:22:02 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/liteloadercc-verifies-umber-finch-removal-from-claude-desktop/",
+    "title": "LiteLoaderCC Verifies Umber Finch Removal From Claude Desktop",
+    "description": "The stable Claude Desktop 20.3155.2 release no longer ships the Umber Finch device-check module in its official macOS arm64 and Windows x64 packages, according to a December 28, 2026 update to LiteLoaderCC’s investigation. The finding leaves open whether Anthropic substituted another device-check me",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-28T19:56:08.491Z",
+    "published": "Mon, 28 Dec 2026 13:36:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/nanotrix-raises-several-hundred-million-rmb-in-pre-a-and-pre-a-plus-rounds/",
+    "title": "NanoTrix Raises Several Hundred Million RMB in Pre-A and Pre-A+ Rounds",
+    "description": "NanoTrix has raised several hundred million renminbi in aggregate across Pre-A and Pre-A+ financing rounds, and plans to use the funding to advance mass-production preparations for two series of cloud AI inference chips. China Renaissance Holdings said on December 28, 2026 that its controlled subsid",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-28T19:56:08.491Z",
+    "published": "Mon, 28 Dec 2026 12:24:02 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/chinas-draft-ai-law-proposes-lifecycle-oversight-and-safety-liability/",
+    "title": "China’s Draft AI Law Proposes Lifecycle Oversight and Safety Liability",
+    "description": "China’s draft Artificial Intelligence Law received its first reading before the Standing Committee of the 14th National People’s Congress on December 28, 2026. The 81-article proposal would combine support for AI development with lifecycle safety oversight and legal responsibility for failures to me",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-28T19:56:08.491Z",
+    "published": "Mon, 28 Dec 2026 11:35:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/major-chinese-state-banks-plan-higher-cybersecurity-budgets-for-ai-threats/",
+    "title": "Major Chinese State Banks Plan Higher Cybersecurity Budgets for AI Threats",
+    "description": "Major Chinese state-owned banks are planning larger cybersecurity budgets for 2027 as they prepare for AI-assisted hacking and a costly encryption overhaul, Reuters reported on December 28, 2026, citing three industry insiders. The plans reflect concern that AI advances could make software flaws eas",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-28T19:56:08.491Z",
+    "published": "Mon, 28 Dec 2026 11:05:02 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/the-great-workforce-reset-of-2026",
+    "title": "2026 in Pink Slips: Big Tech, Indian Startups, and the AI Restructuring Wave",
+    "description": "In 2026, mass layoffs swept across Big Tech and India's startup ecosystem as companies restructured, cut costs, and embraced AI.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-28T19:56:09.954Z",
+    "published": "Mon, 28 Dec 2026 11:05:18 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/anthropic-engineer-admits-company-put-claudes-pc-detective-to-work",
+    "title": "Anthropic Engineer Admits Company Put Claude's PC Detective to Work",
+    "description": "The discovery followed an investigation by developers associated with LiteLoaderCC, an open-source project that reverse-engineers and modifies Claude's desktop",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-28T19:56:09.954Z",
+    "published": "Mon, 28 Dec 2026 10:47:11 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/cyient-dlms-guidance-cut-puts-parent-cyients-earnings-in-focus",
+    "title": "Cyient’s AI Ambitions Face Earnings Test After DLM Unit Cuts Guidance",
+    "description": "Cyient is expanding AI across its engineering and manufacturing businesses as supply-chain disruptions force DLM to lower its FY27 outlook.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-28T19:56:09.954Z",
+    "published": "Mon, 28 Dec 2026 09:48:26 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models",
+    "title": "Telegram Just Open-Sourced a Family of Tiny Speech Models",
+    "description": "The models support 75 languages and run directly on smartphones, desktops, and web browsers without relying on cloud infrastructure.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-28T19:56:09.954Z",
+    "published": "Mon, 28 Dec 2026 08:57:23 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/indian-banks-face-cyber-threat-wave-axis-bank-latest-to-report-security-incident",
+    "title": "Axis Bank Becomes Latest Target as AI-Driven Cyberattacks Hit Indian Lenders",
+    "description": "At least eight other banks, including public- and private-sector lenders, have disclosed cyberattacks, attempted breaches, or security-related disruptions.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-28T19:56:09.954Z",
+    "published": "Mon, 28 Dec 2026 08:51:28 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2354293/costco-tv-models-different-than-anywhere-else/",
+    "title": "The clever trick Costco and other retailers use to sell TVs",
+    "description": "Costco&#39;s TVs look just like the ones at Walmart or Best Buy, but one small detail changes how you shop. Here&#39;s what to check before you buy.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-28T19:56:12.019Z",
+    "published": "Mon, 28 Dec 2026 17:45:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2354286/facetime-common-problems-and-fixes/",
+    "title": "Common problems with FaceTime and how to fix them",
+    "description": "FaceTime is a delight until it isn&#39;t. Here are the most common problems Apple users run into and a few easy ways to get your calls working again.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-28T19:56:12.019Z",
+    "published": "Mon, 28 Dec 2026 14:45:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2354281/amazon-ebooks-without-kindle/",
+    "title": "You don't need a Kindle to read Amazon ebooks",
+    "description": "A new Kindle ereader starts at $150, while a top model costs more than $600. Thankfully, you don&#39;t absolutely need one at all to read Amazon ebooks.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-28T19:56:12.019Z",
+    "published": "Mon, 28 Dec 2026 13:45:00 +0000"
   }
 ]
