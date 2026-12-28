@@ -138805,5 +138805,96 @@
     "category": "news",
     "discovered": "2026-12-28T01:33:06.585Z",
     "published": "Sun, 27 Dec 2026 22:00:00 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/prm-technology-postpones-hong-kong-ipo-and-sets-refund-terms/",
+    "title": "PRM Technology Postpones Hong Kong IPO and Sets Refund Terms",
+    "description": "PRM Technology has postponed its global offering and proposed Hong Kong Main Board listing, and no H shares will be allotted to applicants. The December 28, 2026 announcement cited several factors, including prevailing market conditions, and said the company remained committed to completing the offe",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-28T08:46:24.996Z",
+    "published": "Mon, 28 Dec 2026 08:36:01 +0000",
+    "processed": true,
+    "processedAt": "2026-12-28T08:48:37.269Z"
+  },
+  {
+    "url": "https://www.unite.ai/singapore-police-charge-megaspeed-in-alleged-nvidia-server-transfer/",
+    "title": "Singapore Police Charge Megaspeed in Alleged Nvidia Server Transfer",
+    "description": "Singapore police charged Megaspeed International in court on December 28, 2026, alleging that the company conspired with Aperia International to illegally transfer 576 servers containing Nvidia chips to Superphi. Police valued the hardware at approximately US$161.84 million; the two charges bring th",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-28T08:46:24.996Z",
+    "published": "Mon, 28 Dec 2026 04:49:04 +0000",
+    "processed": true,
+    "processedAt": "2026-12-28T08:48:37.269Z"
+  },
+  {
+    "url": "https://www.unite.ai/xpeng-chip-unit-signs-heavy-duty-physical-ai-partnership/",
+    "title": "XPENG Chip Unit Signs Heavy-Duty Physical AI Partnership",
+    "description": "XPENG’s chip commercialization unit, 极睿智芯, has signed a three-way framework agreement with Senior Intelligent Driving (斯年智驾) and JOYNEXT (均联智行) to develop high-compute domain controllers and heavy-duty Physical AI systems for L4 autonomous operation. XPENG announced the agreement on December 28, 202",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-28T08:46:24.996Z",
+    "published": "Mon, 28 Dec 2026 03:59:03 +0000",
+    "processed": true,
+    "processedAt": "2026-12-28T08:48:37.269Z"
+  },
+  {
+    "url": "https://www.unite.ai/south-koreas-pipc-issues-privacy-guidance-for-agentic-ai/",
+    "title": "South Korea’s PIPC Issues Privacy Guidance for Agentic AI",
+    "description": "South Korea’s privacy regulator has told businesses that they remain responsible for personal information when AI agents act on their behalf, even when those systems choose tools, share data and execute tasks autonomously. The Personal Information Protection Commission (PIPC) set out that position i",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-28T08:46:24.996Z",
+    "published": "Mon, 28 Dec 2026 02:43:03 +0000",
+    "processed": true,
+    "processedAt": "2026-12-28T08:48:37.269Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/sk-hynix-begins-mass-production-of-next-generation-hbm4e-memory",
+    "title": "SK hynix Starts Mass-Producing 8-Layer HBM4E to Beat Samsung in AI Memory",
+    "description": "The South Korean chipmaker says its latest HBM technology offers over 16Gbps per pin and more than 20% better power efficiency.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-28T08:46:26.529Z",
+    "published": "Mon, 28 Dec 2026 06:59:26 GMT",
+    "processed": true,
+    "processedAt": "2026-12-28T08:48:37.269Z"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/lts-ltn-compute-plans-gigawatt-scale-ai-factory-in-india-backed-by-nvidia",
+    "title": "NVIDIA Backs L&T’s Plan to Build Gigawatt-Scale AI Factory in India",
+    "description": "The announcement follows NVIDIA's ₹218.6 crore investment in LTN, through which the US-based chipmaker acquired a 14.04% stake in the company.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-28T08:46:26.529Z",
+    "published": "Mon, 28 Dec 2026 06:46:59 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/thanks-to-c-musk-says-spacexai-can-train-36t-ai-model-in-20-days",
+    "title": "Thanks to C++, SpaceXAI Can Train 3.6T AI Model in 20 Days",
+    "description": "Elon Musk said SpaceXAI's first-principles C/C++ software stack significantly improved training efficiency, allowing the workload to scale across 220,000 NVIDIA",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-28T08:46:26.529Z",
+    "published": "Mon, 28 Dec 2026 06:34:12 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/meesho-sees-171-engineering-productivity-jump-65-of-engineering-pods-shift-to-ai-agents",
+    "title": "Two-Thirds of Meesho’s Engineering Pods Now Run on AI Agents",
+    "description": "Meesho said the time taken to approve code changes fell by 41%, despite a 3x increase in the volume of changes requiring review.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-28T08:46:26.529Z",
+    "published": "Mon, 28 Dec 2026 05:18:18 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/three-markets-three-playbooks-how-us-chinese-and-indian-ai-ipos-fared-in-2026",
+    "title": "Three Markets, Three Playbooks: How US, China, India AI IPOs Fared in 2026",
+    "description": "From Fractal Analytics to Anthropic, a wave of AI-focused IPOs has reached every geography that matters in the race to superintelligence.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-28T08:46:26.529Z",
+    "published": "Mon, 28 Dec 2026 03:30:00 GMT"
   }
 ]
