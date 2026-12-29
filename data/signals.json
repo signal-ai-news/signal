@@ -139339,5 +139339,411 @@
     "category": "news",
     "discovered": "2026-12-29T02:52:25.123Z",
     "published": "Mon, 28 Dec 2026 20:26:05 +0000"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+    "title": "How will we know when we’ve found life beyond Earth?",
+    "description": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extende",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-29T10:41:33.811Z",
+    "published": "Tue, 29 Dec 2026 10:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-29T10:44:15.385Z"
+  },
+  {
+    "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+    "title": "Four predictions for cybersecurity in 2027",
+    "description": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-disco",
+    "source": "MIT Tech Review AI",
+    "category": "news",
+    "discovered": "2026-12-29T10:41:33.811Z",
+    "published": "Tue, 29 Dec 2026 10:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-29T10:44:15.385Z"
+  },
+  {
+    "url": "https://elevenlabs.io/blog/ai-human-handoff",
+    "title": "How AI agent handoff to human works in ElevenAgents",
+    "description": "Make every AI agent handoff to human simple. Set clear transfer rules, brief your team with warm transfers, and track escalations with ElevenAgents.",
+    "source": "ElevenLabs Blog",
+    "category": "audio",
+    "discovered": "2026-12-29T10:41:36.111Z",
+    "published": "Mon, 28 Dec 2026 12:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-29T10:44:15.385Z"
+  },
+  {
+    "url": "https://librefang.ai/",
+    "title": "LibreFang is a production-grade runtime for autonomous AI agents",
+    "description": "Article URL: https://librefang.ai/\nComments URL: https://news.ycombinator.com/item?id=51101602\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-29T10:41:42.876Z",
+    "published": "Tue, 29 Dec 2026 10:22:03 +0000",
+    "processed": true,
+    "processedAt": "2026-12-29T10:44:15.385Z"
+  },
+  {
+    "url": "https://notes.capabletech.net/",
+    "title": "Capable Notes with Offline AI",
+    "description": "Article URL: https://notes.capabletech.net/\nComments URL: https://news.ycombinator.com/item?id=51101518\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-29T10:41:42.876Z",
+    "published": "Tue, 29 Dec 2026 10:11:26 +0000",
+    "processed": true,
+    "processedAt": "2026-12-29T10:44:15.385Z"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51101377",
+    "title": "Ask HN: Help Me Switch from Claude",
+    "description": "I'm worried I've grown over-reliant on Claude Code for my work load and, in the spirit of not putting all my eggs in the same basket, I'd like to explore alternatives and start with new setup in 2027.What would you folks recommend in terms of harness + model(s) for coding projects ? I'm mostly work",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-29T10:41:42.876Z",
+    "published": "Tue, 29 Dec 2026 09:49:57 +0000"
+  },
+  {
+    "url": "https://delivrie.io/docs/mcp",
+    "title": "Show HN: Delivrie – email API with spending limits and approvals for AI agents",
+    "description": "Article URL: https://delivrie.io/docs/mcp\nComments URL: https://news.ycombinator.com/item?id=51101346\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-29T10:41:42.876Z",
+    "published": "Tue, 29 Dec 2026 09:46:30 +0000"
+  },
+  {
+    "url": "https://reinsec.io/blog/amazon-health-ai-agent-research/",
+    "title": "How We Took Control of Amazon’s Health AI Agent",
+    "description": "Article URL: https://reinsec.io/blog/amazon-health-ai-agent-research/\nComments URL: https://news.ycombinator.com/item?id=51101068\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-29T10:41:42.876Z",
+    "published": "Tue, 29 Dec 2026 09:11:34 +0000"
+  },
+  {
+    "url": "https://pawelmiech.com/ai/claude-code/2026/12/29/claude-code-device-id.html",
+    "title": "Claude Code sends the same device ID across different API keys",
+    "description": "Article URL: https://pawelmiech.com/ai/claude-code/2026/12/29/claude-code-device-id.html\nComments URL: https://news.ycombinator.com/item?id=51101065\nPoints: 2\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-29T10:41:42.876Z",
+    "published": "Tue, 29 Dec 2026 09:11:23 +0000"
+  },
+  {
+    "url": "https://chromewebstore.google.com/detail/semantic-cache-ai/mppdhejkhfhejcbejcmdgpmigbhcdmif",
+    "title": "Private memory for ChatGPT, Claude and Gemini running in the browser",
+    "description": "Article URL: https://chromewebstore.google.com/detail/semantic-cache-ai/mppdhejkhfhejcbejcmdgpmigbhcdmif\nComments URL: https://news.ycombinator.com/item?id=51101027\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-29T10:41:42.876Z",
+    "published": "Tue, 29 Dec 2026 09:06:25 +0000"
+  },
+  {
+    "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+    "title": "Bakers bemoan impossible cake designs inspired by AI",
+    "description": "Article URL: https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai\nComments URL: https://news.ycombinator.com/item?id=51100948\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-29T10:41:42.876Z",
+    "published": "Tue, 29 Dec 2026 08:55:59 +0000"
+  },
+  {
+    "url": "https://aai.unitedfor.help/",
+    "title": "What if the problem with generative AI isnt Model Size",
+    "description": "Article URL: https://aai.unitedfor.help/\nComments URL: https://news.ycombinator.com/item?id=51100876\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-29T10:41:42.876Z",
+    "published": "Tue, 29 Dec 2026 08:43:04 +0000"
+  },
+  {
+    "url": "https://www.sixthtone.com/news/1019419",
+    "title": "Reality TV in China Has a New Cast. AI Plays Everyone",
+    "description": "Article URL: https://www.sixthtone.com/news/1019419\nComments URL: https://news.ycombinator.com/item?id=51100819\nPoints: 4\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-29T10:41:42.876Z",
+    "published": "Tue, 29 Dec 2026 08:34:28 +0000"
+  },
+  {
+    "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/",
+    "title": "Ant Group-founded AI firm Robbyant raises $840M in funding round",
+    "description": "Article URL: https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/\nComments URL: https://news.ycombinator.com/item?id=51100792\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-29T10:41:42.876Z",
+    "published": "Tue, 29 Dec 2026 08:30:33 +0000"
+  },
+  {
+    "url": "https://www.cloudanix.com/learn/ai-agents-are-using-your-cloud-credentials",
+    "title": "AI Agent Security in the Cloud Layer: Credentials, Audit",
+    "description": "Article URL: https://www.cloudanix.com/learn/ai-agents-are-using-your-cloud-credentials\nComments URL: https://news.ycombinator.com/item?id=51100615\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-29T10:41:42.876Z",
+    "published": "Tue, 29 Dec 2026 08:06:35 +0000"
+  },
+  {
+    "url": "https://www.anthropic.com/constitution",
+    "title": "Claude's constitution Our vision for Claude's character",
+    "description": "Article URL: https://www.anthropic.com/constitution\nComments URL: https://news.ycombinator.com/item?id=51100554\nPoints: 2\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-29T10:41:42.876Z",
+    "published": "Tue, 29 Dec 2026 07:59:40 +0000"
+  },
+  {
+    "url": "https://idmsa.apple.com:443/IDMSWebAuth/signin?appIdKey=20379f32034f8867d352666ff2904d2152d5ff6843ee2db5ab5df863c14b1aef&path=%2F__logged_in%2Freportaproblem.apple.com&authResult=FAILED",
+    "title": "Report a Scam or Fraud (Claude iOS)",
+    "description": "Article URL: https://idmsa.apple.com:443/IDMSWebAuth/signin?appIdKey=20379f32034f8867d352666ff2904d2152d5ff6843ee2db5ab5df863c14b1aef&path=%2F__logged_in%2Freportaproblem.apple.com&authResult=FAILED\nComments URL: https://news.ycombinator.com/item?id=51100515\nPoints: 2\n# Comments: 2",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-29T10:41:42.876Z",
+    "published": "Tue, 29 Dec 2026 07:55:39 +0000"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.38354",
+    "title": "The Big Sleep Theory: When to Sleep in the Era of AI?",
+    "description": "Article URL: https://arxiv.org/abs/2612.38354\nComments URL: https://news.ycombinator.com/item?id=51100320\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-29T10:41:42.876Z",
+    "published": "Tue, 29 Dec 2026 07:29:22 +0000"
+  },
+  {
+    "url": "https://ip123.us/products/ai-proxy/",
+    "title": "IP123 AI Proxy",
+    "description": "Article URL: https://ip123.us/products/ai-proxy/\nComments URL: https://news.ycombinator.com/item?id=51100318\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-29T10:41:42.876Z",
+    "published": "Tue, 29 Dec 2026 07:29:20 +0000"
+  },
+  {
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
+    "title": "AI traffic light system called NoTraffic brings traffic to a standstill",
+    "description": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program\nComments URL: https://news.ycombinator.com/item?id",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-29T10:41:42.876Z",
+    "published": "Tue, 29 Dec 2026 07:20:48 +0000"
+  },
+  {
+    "url": "https://trynavix.com/",
+    "title": "Show HN: Relay - Route each AI agent task to the right model",
+    "description": "Article URL: https://trynavix.com/\nComments URL: https://news.ycombinator.com/item?id=51100203\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-29T10:41:42.876Z",
+    "published": "Tue, 29 Dec 2026 07:15:39 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51100038",
+    "title": "What changes in AI do you expect for 2027?",
+    "description": "Comments URL: https://news.ycombinator.com/item?id=51100038\nPoints: 1\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-29T10:41:42.876Z",
+    "published": "Tue, 29 Dec 2026 06:55:16 +0000"
+  },
+  {
+    "url": "https://laibrary.ca/",
+    "title": "LAIbrary – AI-driven science, checked against the papers, with evidence badges",
+    "description": "Article URL: https://laibrary.ca/\nComments URL: https://news.ycombinator.com/item?id=51099987\nPoints: 2\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-29T10:41:42.876Z",
+    "published": "Tue, 29 Dec 2026 06:48:30 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+    "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+    "description": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-29T10:41:50.159Z",
+    "published": "Tue, 29 Dec 2026 10:16:13 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+    "title": "Amazon's Health AI points out potential security flaws in its own code",
+    "description": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger.\nThe article Amazon&#039;s Health AI points out potential security flaws in its own code appeared first",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-29T10:41:50.159Z",
+    "published": "Tue, 29 Dec 2026 10:01:39 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+    "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+    "description": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to in",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-29T10:41:50.159Z",
+    "published": "Tue, 29 Dec 2026 09:35:14 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+    "title": "The Worst Hacks of 2026",
+    "description": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-29T10:41:56.642Z",
+    "published": "Tue, 29 Dec 2026 10:00:00 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+    "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+    "description": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published.\nThe post Google DeepMind Adds Cryptanalysis Safeguards to",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-29T10:41:59.421Z",
+    "published": "Tue, 29 Dec 2026 03:48:13 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/south-korea-plans-early-rollout-of-security-specialized-ai/",
+    "title": "South Korea Plans Early Rollout of Security-Specialized AI",
+    "description": "South Korea plans to deploy a domestically developed security-specialized AI model early in January 2027, ahead of its existing schedule, with the aim of responding to cyberattack patterns in real time. The model is not yet operating; it forms part of a special year-end response that Song Ki-ho, thi",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T10:42:00.172Z",
+    "published": "Tue, 29 Dec 2026 10:34:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/agibot-unveils-nora-humanoid-concept-for-entertainment-and-retail/",
+    "title": "AgiBot Unveils NORA Humanoid Concept for Entertainment and Retail",
+    "description": "AgiBot has unveiled NORA, a humanoid concept robot designed for expressive performances and visitor interaction in entertainment and retail venues. The robot presented on December 29, 2026 is a demonstration model rather than a commercial product; AgiBot expects to launch a commercial version in 202",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T10:42:00.172Z",
+    "published": "Tue, 29 Dec 2026 08:41:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/south-korean-ministries-issue-voluntary-humanoid-safety-guide/",
+    "title": "South Korean Ministries Issue Voluntary Humanoid Safety Guide",
+    "description": "South Korea’s Ministry of Trade, Industry and Resources and Ministry of Employment and Labor have issued a voluntary Humanoid Robot Safety Guide that sets conditions for the machines to work alongside people without safety fences. Published on December 29, 2026, it covers bipedal and wheeled humanoi",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T10:42:00.172Z",
+    "published": "Tue, 29 Dec 2026 04:13:02 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/kakao-begins-closed-beta-for-hearts-ai-agent-in-kakaotalk/",
+    "title": "Kakao Begins Closed Beta for Hearts AI Agent in KakaoTalk",
+    "description": "Kakao’s Hearts personal AI agent entered closed-beta testing on December 29, 2026, giving selected KakaoTalk users voice and text control over tasks such as sending messages, managing schedules and transferring money. The rollout is sequential and limited to chosen testers before the official openin",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T10:42:00.172Z",
+    "published": "Tue, 29 Dec 2026 03:42:10 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/coforge-launches-agentic-ai-solution-to-speed-up-insurance-product-rollouts",
+    "title": "Coforge Combines NEXA and Nuuron to Bring AI Agents to Insurance Rollouts",
+    "description": "Coforge's new offering uses an insurance knowledge graph and enterprise AI suite to help insurers launch products across new markets faster.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-29T10:42:02.165Z",
+    "published": "Tue, 29 Dec 2026 10:28:11 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/cerebras-sued-over-alleged-misrepresentation-of-ai-chip-durability-ipo-under-scrutiny",
+    "title": "Cerebras Sued as Investors Allege AI Chips Wear Out Faster Than Disclosed in IPO",
+    "description": "An investor lawsuit alleges that Cerebras overstated the useful life of its wafer-scale processors, potentially inflating reported margins and misleading",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-29T10:42:02.165Z",
+    "published": "Tue, 29 Dec 2026 10:10:57 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-highlights/aim-roundtable-city-map-2026",
+    "title": "AIM's 2026 Roundtables: 6 Rooms in Bengaluru and 1 in Chicago",
+    "description": "Where AIM held its 12 closed-door roundtables in 2026, when they ran and who was in the room, by city, month and seniority, with no names attached.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-29T10:42:02.165Z",
+    "published": "Tue, 29 Dec 2026 09:30:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/ai-infrastructure-boom-pushes-us-trade-deficit-to-an-all-time-high",
+    "title": "AI Infrastructure Boom Pushes US Trade Deficit to All-Time High",
+    "description": "The US goods trade deficit widened 8.7% to a record $162.7 billion in November, data from the Census Bureau showed on Monday.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-29T10:42:02.165Z",
+    "published": "Tue, 29 Dec 2026 09:07:32 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/tripura-partners-with-google-and-iit-madras-to-bring-ai-into-schools",
+    "title": "Tripura Partners With Google and IIT Madras to Bring AI Into Schools",
+    "description": "Tripura is bringing AI into government schools through partnerships with Google and IIT Madras, combining teacher training with technology-enabled supplementary",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-29T10:42:02.165Z",
+    "published": "Tue, 29 Dec 2026 08:48:10 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/former-researchers-allege-openai-anthropic-weakened-ai-safety-checks",
+    "title": "Former Researchers Allege OpenAI, Anthropic Weakened AI Safety Checks",
+    "description": "Sworn statements from seven current and former researchers allege that the companies eased safeguards and rushed safety reviews ahead of the release of models.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-29T10:42:02.165Z",
+    "published": "Tue, 29 Dec 2026 07:24:01 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/tencents-enflame-chip-orders-surge-to-322-mn-as-china-turns-to-self-reliance",
+    "title": "Tencent Spent $322 Mn on Its Own Backed Chipmaker Enflame in Just 11 Months",
+    "description": "The Chinese AI chipmaker Enflame reported 2.16 billion yuan in sales to a Tencent affiliate over 11 months, representing 86.17% of its comparable sales.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-29T10:42:02.165Z",
+    "published": "Tue, 29 Dec 2026 07:13:39 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/bandhan-bank-flags-cybersecurity-incident-days-after-a-string-of-similar-alerts-across-sector",
+    "title": "Bandhan Bank Becomes Latest Lender to Flag Cyber Incident",
+    "description": "Bandhan Bank reported a cybersecurity concern a day after Axis Bank's disclosure. The private lender said its digital banking and payment services are",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-29T10:42:02.165Z",
+    "published": "Tue, 29 Dec 2026 07:02:24 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/young-workers-were-losing-ground-in-ai-exposed-jobs-before-chatgpt",
+    "title": "Fewer Young Workers Are Getting Hired, but Don’t Blame AI Alone: Study",
+    "description": "A study of 294 occupations found that younger workers were losing ground in AI-exposed jobs even before ChatGPT's launch, raising concerns about entry-level",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-29T10:42:02.165Z",
+    "published": "Tue, 29 Dec 2026 06:23:23 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/ant-backed-robbyant-raises-nearly-895-mn-to-build-the-ai-brains-behind-humanoids",
+    "title": "China's Humanoid Race Heats Up as Ant-Backed Robbyant Lands Nearly $900 Mn",
+    "description": "The Shanghai-based embodied AI company is developing a shared intelligence system for robots that covers spatial perception, environmental interaction, and",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-29T10:42:02.165Z",
+    "published": "Tue, 29 Dec 2026 05:58:02 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/tsmcs-advanced-chip-prices-could-rise-by-up-to-10-in-2027-reports",
+    "title": "TSMC’s Advanced Chip Prices Could Rise By 10% in 2027: Reports",
+    "description": "Reports point to higher wafer prices in 2027 as AI chip demand strains TSMC’s production capacity and limits room for additional orders.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-29T10:42:02.165Z",
+    "published": "Tue, 29 Dec 2026 05:13:25 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
+    "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
+    "description": "Google is responding to the government's warnings around AI and cybersecurity.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-29T10:42:06.874Z",
+    "published": "Tue, 29 Dec 2026 10:06:37 +0000"
   }
 ]
