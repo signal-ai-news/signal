@@ -139745,5 +139745,312 @@
     "category": "news",
     "discovered": "2026-12-29T10:42:06.874Z",
     "published": "Tue, 29 Dec 2026 10:06:37 +0000"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "title": "60 of our biggest announcements in 2026",
+    "description": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+    "source": "Google AI Blog",
+    "category": "llm",
+    "discovered": "2026-12-29T18:41:15.974Z",
+    "published": "Tue, 29 Dec 2026 15:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-29T18:44:01.073Z"
+  },
+  {
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "title": "The latest AI news we announced in December 2026",
+    "description": "Here are Google’s latest AI updates from December 2026",
+    "source": "Google AI Blog",
+    "category": "llm",
+    "discovered": "2026-12-29T18:41:15.974Z",
+    "published": "Tue, 29 Dec 2026 15:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-29T18:44:01.073Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "description": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:17.671Z",
+    "published": "Tue, 29 Dec 2026 16:05:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-29T18:44:01.073Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "title": "AI will get cheaper to use, and pricier to build, in 2027",
+    "description": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:17.671Z",
+    "published": "Tue, 29 Dec 2026 15:45:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-29T18:44:01.073Z"
+  },
+  {
+    "url": "https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/",
+    "title": "A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct",
+    "description": "Testing a storyboard product at three layers — the model, the task, and the agent — exposed retries that hid a 57% first-draw failure rate.\nThe post A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-29T18:41:28.421Z",
+    "published": "Tue, 29 Dec 2026 18:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-29T18:44:01.073Z"
+  },
+  {
+    "url": "https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/",
+    "title": "Estimating the True Quality of Your AI Application With an Imperfect LLM Judge",
+    "description": "How to account for LLM judge errors and uncertainty when measuring product quality\nThe post Estimating the True Quality of Your AI Application With an Imperfect LLM Judge appeared first on Towards Data Science.",
+    "source": "Towards Data Science",
+    "category": "ml",
+    "discovered": "2026-12-29T18:41:28.421Z",
+    "published": "Tue, 29 Dec 2026 16:42:16 GMT"
+  },
+  {
+    "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+    "title": "Hacker steals code from two of Google's Gemini AI models",
+    "description": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI co",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:29.471Z",
+    "published": "Tue, 29 Dec 2026 17:35:23 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+    "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+    "description": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising strict",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:29.471Z",
+    "published": "Tue, 29 Dec 2026 14:02:07 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+    "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+    "description": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most investors are balking at the company's $1.25 trill",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:29.471Z",
+    "published": "Tue, 29 Dec 2026 11:00:10 +0000"
+  },
+  {
+    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "description": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.\nThe post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Bl",
+    "source": "GitHub Copilot Blog",
+    "category": "code",
+    "discovered": "2026-12-29T18:41:34.148Z",
+    "published": "Tue, 29 Dec 2026 16:00:00 +0000"
+  },
+  {
+    "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+    "title": "Get Ready for AI in Your Brain",
+    "description": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+    "source": "Wired AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:35.375Z",
+    "published": "Tue, 29 Dec 2026 11:00:00 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/wolters-kluwer-closes-agilemd-deal-to-embed-ai-in-clinical-workflows/",
+    "title": "Wolters Kluwer Closes AgileMD Deal to Embed AI in Clinical Workflows",
+    "description": "Wolters Kluwer Health has completed its acquisition of AgileMD, adding the San Francisco-based company’s AI tools for identifying deteriorating patients and embedding clinical guidance in hospital workflows. The December 29, 2026 closing gives Wolters Kluwer technology it plans to combine with UpToD",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:38.256Z",
+    "published": "Tue, 29 Dec 2026 18:16:02 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/sony-interactive-entertainment-notifies-users-of-ai-training-terms/",
+    "title": "Sony Interactive Entertainment Notifies Users of AI Training Terms",
+    "description": "Sony Interactive Entertainment has begun notifying PlayStation users that its global privacy policy permits personal information to be used to develop and train artificial intelligence and machine-learning models, The Verge reported, citing an email sent to PlayStation owners by December 26, 2026. T",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:38.256Z",
+    "published": "Tue, 29 Dec 2026 16:52:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/pallone-schedules-house-hearing-with-five-frontier-ai-ceos/",
+    "title": "Pallone Schedules House Hearing with Five Frontier AI CEOs",
+    "description": "Five frontier AI chief executives are scheduled to testify before the House Energy and Commerce Committee on February 9, 2027, as Democrats prepare to make AI safety legislation a priority in the 120th Congress. Incoming Chairman Frank Pallone Jr. announced the hearing on December 29, 2026. The witn",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:38.256Z",
+    "published": "Tue, 29 Dec 2026 16:44:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/ai-clothes-remover-consent/",
+    "title": "AI Clothes Removers Aren’t the Problem. How They’re Sold Is.",
+    "description": "Recently, I was reviewing yet another AI video and image platform, this one from ByteDance&#039;s BytePlus (TikTok&#039;s parent company) by the name of Lumina. I&#039;ve been reviewing AI software for over three years now, and have tested over 250 tools. Of all the tools I&#039;ve reviewed, image a",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:38.256Z",
+    "published": "Tue, 29 Dec 2026 16:21:28 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/entrust-buys-plainid-to-put-real-time-limits-on-enterprise-ai-agents/",
+    "title": "Entrust Buys PlainID to Put Real-Time Limits on Enterprise AI Agents",
+    "description": "Entrust has acquired runtime-authorization company PlainID, adding software that enforces permissions for people, machines and AI agents at the moment they act. The acquisition gives Entrust an operating authorization platform for its broader Agentic Trust Layer, which remains under development. Ent",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:38.256Z",
+    "published": "Tue, 29 Dec 2026 15:29:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/google-discloses-gemini-4-code-theft-from-cloud-testing-environment/",
+    "title": "Google Discloses Gemini 4 Code Theft From Cloud Testing Environment",
+    "description": "An attacker copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon after gaining unauthorized access to a standalone Google cloud testing environment on December 24 and 25, 2026. Google’s December 29, 2026 disclosure said the attacker exploited a vulnerability involving an employee crede",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:38.256Z",
+    "published": "Tue, 29 Dec 2026 15:07:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/wand-ai-buys-quantillium-to-bring-financial-data-to-ai-workers/",
+    "title": "Wand AI Buys Quantillium to Bring Financial Data to AI Workers",
+    "description": "Wand AI is adding standardized corporate filings and financial data to its autonomous AI-worker platform through its acquisition of Quantillium, with the goal of letting financial institutions and enterprises assign complex research and analysis to agents. In its December 29, 2026 announcement, Wand",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:38.256Z",
+    "published": "Tue, 29 Dec 2026 14:53:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/anthropic-apologizes-for-claude-device-fingerprinting-test/",
+    "title": "Anthropic Apologizes for Claude Device Fingerprinting Test",
+    "description": "Anthropic is deleting device information gathered during fraud-prevention tests in Claude apps and has apologized for shipping code that was broader than necessary. Addy Osmani, who works on Claude Code at Anthropic, apologized publicly on December 29, 2026 and confirmed that the checks are off for",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:38.256Z",
+    "published": "Tue, 29 Dec 2026 14:20:02 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/xtalpi-reports-early-ovarian-cancer-signal-for-ai-designed-sigx1094/",
+    "title": "XtalPi Reports Early Ovarian Cancer Signal for AI-Designed SIGX1094",
+    "description": "Signet Therapeutics&#039; SIGX1094, the first clinical candidate from its organoid-and-AI collaboration with XtalPi, has shown early activity in one patient with advanced ovarian cancer, XtalPi reported on December 29, 2026. China&#039;s National Medical Products Administration also cleared a Phase",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:38.256Z",
+    "published": "Tue, 29 Dec 2026 14:07:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/moore-threads-details-mtt-s6000-and-100-000-gpu-ai-cluster-design/",
+    "title": "Moore Threads Details MTT S6000 and 100,000-GPU AI Cluster Design",
+    "description": "Moore Threads has disclosed plans to release the MTT S6000, its next flagship GPU for cloud-based large-model training and inference, and the MTT T1000 for data-center inference. The products remained in technical-integration and order-demand discussions with some key customers and had generated no",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:38.256Z",
+    "published": "Tue, 29 Dec 2026 13:58:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/frore-systems-customizes-liquidjet-cooling-for-broadcom-ai-xpus/",
+    "title": "Frore Systems Customizes LiquidJet Cooling for Broadcom AI XPUs",
+    "description": "Frore Systems is customizing its LiquidJet direct-to-chip coldplate, a liquid-cooling plate that removes heat directly from an accelerator, for Broadcom’s next-generation 3.5D XDSiP AI accelerator. Its December 28, 2026 announcement describes a coldplate matched to the accelerator’s exact power map.",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:38.256Z",
+    "published": "Tue, 29 Dec 2026 11:11:03 +0000"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-features/2026-made-forward-deployed-engineers-a-hot-hire-finding-them-is-harder",
+    "title": "2026 Made Forward Deployed Engineers a Hot Hire. Finding Them is Harder",
+    "description": "The demand for forward deployed engineers is rising, but their availability is limited and costly for Indian IT firms and startups.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-29T18:41:40.223Z",
+    "published": "Tue, 29 Dec 2026 13:30:00 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/moore-threads-takes-aim-at-nvidia-with-new-mtt-s180-gpu",
+    "title": "China's Moore Threads Takes On NVIDIA With 96 GB GPU for Gaming, Local AI",
+    "description": "The GPU targets gaming, professional graphics, and local AI workloads, as the Chinese chipmaker expands its consumer graphics portfolio.",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-29T18:41:40.223Z",
+    "published": "Tue, 29 Dec 2026 11:43:28 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/ai-news/minus-zero-shuts-down-after-5-years-of-building-self-driving-technology-in-india",
+    "title": "India’s Self-Driving Pioneer Minus Zero Pulls the Plug After Running Out of Capital",
+    "description": "The Bengaluru-based startup built its own autonomous driving models and tested them on Indian roads, but struggled to bridge the gap between technology and",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-29T18:41:40.223Z",
+    "published": "Tue, 29 Dec 2026 11:28:49 GMT"
+  },
+  {
+    "url": "https://analyticsindiamag.com/global-tech/who-actually-ran-ai-in-2026-meet-the-years-biggest-power-players",
+    "title": "Who Actually Ran AI in 2026? Meet the Year’s Biggest Power Players",
+    "description": "From building frontier models and autonomous agents to expanding robotics and AI infrastructure, these leaders influenced the direction of artificial",
+    "source": "Analytics India",
+    "category": "ml",
+    "discovered": "2026-12-29T18:41:40.223Z",
+    "published": "Tue, 29 Dec 2026 11:17:33 GMT"
+  },
+  {
+    "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+    "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+    "description": "Anthropic CEO Dario Amodei and Google CEO Sundar Pichai will also attend the Feb 9 hearing.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:42.335Z",
+    "published": "Tue, 29 Dec 2026 18:23:59 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2349461/why-gopro-webcam-app-wont-open-fixes/",
+    "title": "Why your GoPro Webcam app won't open and how to fix it",
+    "description": "These fixes can prod GoPro&#39;s Webcam app into working again when it won&#39;t open. The camera app has some inherent limitations to know about, though.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:42.335Z",
+    "published": "Tue, 29 Dec 2026 18:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
+    "title": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
+    "description": "The company announced FDA approval for the software earlier this year.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:42.335Z",
+    "published": "Tue, 29 Dec 2026 17:28:22 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+    "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+    "description": "The company says fewer than 10 percent of Claude Desktop users on personal plans were enrolled in the test.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:42.335Z",
+    "published": "Tue, 29 Dec 2026 16:40:41 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2354740/serial-port-vs-parallel-port-differences/",
+    "title": "What is the difference between a serial port and a parallel port?",
+    "description": "Both serial and parallel ports were common in the early days of personal computing, but one of them has since evolved and remains in use today.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:42.335Z",
+    "published": "Tue, 29 Dec 2026 16:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+    "title": "Google says a hacker stole code from two of its Gemini AI models",
+    "description": "It's unclear exactly what the attacker obtained.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:42.335Z",
+    "published": "Tue, 29 Dec 2026 16:10:24 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2354675/best-airtag-alternatives-uses-apple-find-my-network/",
+    "title": "The best AirTag alternative that still uses Apple's Find My network",
+    "description": "Apple&#39;s Find My network now works with various third-party Bluetooth trackers. These are the best AirTag alternatives we recommend to keep tabs on your stuff.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-29T18:41:42.335Z",
+    "published": "Tue, 29 Dec 2026 15:45:00 +0000"
   }
 ]
