@@ -139239,5 +139239,105 @@
     "category": "news",
     "discovered": "2026-12-28T19:56:12.019Z",
     "published": "Mon, 28 Dec 2026 13:45:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-29T02:52:01.713Z",
+    "published": "Mon, 28 Dec 2026 22:30:28 +0000",
+    "processed": true,
+    "processedAt": "2026-12-29T02:54:37.158Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "title": "Can a word-guessing game keep AI under control?",
+    "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-29T02:52:01.713Z",
+    "published": "Mon, 28 Dec 2026 21:27:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-29T02:54:37.158Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "description": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-29T02:52:01.713Z",
+    "published": "Mon, 28 Dec 2026 20:33:01 +0000",
+    "processed": true,
+    "processedAt": "2026-12-29T02:54:37.158Z"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
+    "title": "What Is a Token Factory? How It Works, Costs and Limits",
+    "description": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider.\nThe post What Is a Token Facto",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-29T02:52:24.351Z",
+    "published": "Mon, 28 Dec 2026 21:47:17 +0000",
+    "processed": true,
+    "processedAt": "2026-12-29T02:54:37.158Z"
+  },
+  {
+    "url": "https://www.unite.ai/robbyant-raises-rmb-6b-series-a-to-advance-embodied-ai-models/",
+    "title": "Robbyant Raises RMB 6B Series A to Advance Embodied AI Models",
+    "description": "Robbyant has raised RMB 6 billion in a Series A round to develop embodied-AI models, the software behind robot perception and action, and accelerate commercial deployment. More than 20 strategic and financial investors participated in the December 2026 financing, the company said in its official fun",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T02:52:25.123Z",
+    "published": "Tue, 29 Dec 2026 02:28:07 +0000",
+    "processed": true,
+    "processedAt": "2026-12-29T02:54:37.158Z"
+  },
+  {
+    "url": "https://www.unite.ai/anthropics-addy-osmani-calls-claude-desktop-data-test-overzealous/",
+    "title": "Anthropic’s Addy Osmani Calls Claude Desktop Data Test Overzealous",
+    "description": "Addy Osmani, a Claude Code employee at Anthropic, said on December 28, 2026 that he pushed for a Claude Desktop data-collection test to be removed as soon as he learned what had happened. He had no involvement in shipping the change, considered what was collected overzealous and asked Anthropic to h",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T02:52:25.123Z",
+    "published": "Tue, 29 Dec 2026 01:02:08 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/axe-compute-commits-to-pay-down-deferred-gpuaas-purchase-price/",
+    "title": "Axe Compute Commits to Pay Down Deferred GPUaaS Purchase Price",
+    "description": "Axe Compute has agreed to pay Duos Technologies Group $40 million toward the deferred purchase price for the business that owns its Georgia AI cluster, a payment that would leave approximately $755,000 outstanding under the original agreement. The December 21, 2026 service order with Duos Edge AI, a",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T02:52:25.123Z",
+    "published": "Mon, 28 Dec 2026 22:49:11 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/emotiv-plans-brain-controlled-humanoid-demonstration-at-ces/",
+    "title": "Emotiv Plans Brain-Controlled Humanoid Demonstration at CES",
+    "description": "Emotiv and Donut Robotics plan to demonstrate a cinnamon 2 humanoid directed by an operator wearing an Emotiv EEG headset at CES 2027, without voice commands, a joystick or a touchscreen. Announced December 28, 2026, the partnership is focused first on industrial, construction and infrastructure wor",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T02:52:25.123Z",
+    "published": "Mon, 28 Dec 2026 22:12:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/best-ai-document-analysis-tools/",
+    "title": "10 Best AI Document Analysis Tools (2026)",
+    "description": "Compare AI document analysis tools for source-grounded questions, extracting structured data, comparing documents, and private local workflows.",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T02:52:25.123Z",
+    "published": "Mon, 28 Dec 2026 20:30:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/german-consumer-group-warns-meta-over-muse-ai-agents-terms/",
+    "title": "German Consumer Group Warns Meta Over Muse AI Agent’s Terms",
+    "description": "Verbraucherzentrale Niedersachsen, the consumer advice centre for Lower Saxony, has formally warned Meta Platforms Ireland Limited over the terms governing its Muse AI agent, saying that numerous clauses unfairly disadvantage users. Its December 28, 2026 announcement focuses on data protection and t",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-29T02:52:25.123Z",
+    "published": "Mon, 28 Dec 2026 20:26:05 +0000"
   }
 ]
