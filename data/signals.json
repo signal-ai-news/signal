@@ -140559,5 +140559,159 @@
     "category": "news",
     "discovered": "2026-12-30T15:00:02.351Z",
     "published": "Wed, 30 Dec 2026 10:49:52 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "description": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-30T23:33:28.071Z",
+    "published": "Wed, 30 Dec 2026 15:27:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-30T23:36:01.441Z"
+  },
+  {
+    "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+    "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+    "description": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions. Under the new policy, AI tools may f",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-30T23:33:41.575Z",
+    "published": "Wed, 30 Dec 2026 18:17:47 +0000",
+    "processed": true,
+    "processedAt": "2026-12-30T23:36:01.441Z"
+  },
+  {
+    "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+    "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+    "description": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained, SpaceX eventually shut down training projects invo",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-30T23:33:41.575Z",
+    "published": "Wed, 30 Dec 2026 17:35:15 +0000",
+    "processed": true,
+    "processedAt": "2026-12-30T23:36:01.441Z"
+  },
+  {
+    "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+    "title": "When AI agents call, South Korea says it's OK to hang up",
+    "description": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million.\nThe article When AI agents call, South Korea says it&#039;s",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2026-12-30T23:33:41.575Z",
+    "published": "Wed, 30 Dec 2026 16:38:56 +0000",
+    "processed": true,
+    "processedAt": "2026-12-30T23:36:01.441Z"
+  },
+  {
+    "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+    "description": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nThe post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog.",
+    "source": "GitHub Copilot Blog",
+    "category": "code",
+    "discovered": "2026-12-30T23:33:46.269Z",
+    "published": "Wed, 30 Dec 2026 16:00:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-30T23:36:01.441Z"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+    "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+    "description": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed.\nThe post Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents appeared first on MarkTechPost.",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-30T23:33:49.840Z",
+    "published": "Wed, 30 Dec 2026 18:15:29 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/synthesys-review/",
+    "title": "Synthesys Review: Its Free Pulse App Stole the Show",
+    "description": "Turning a blog post or an idea into a video sounds simple until you&#039;re juggling five tools to do it. You need one for the script, one for the voiceover, one for the visuals, and an editor to hold it all together. Then someone asks for one small change, and you&#039;re back at the start. Synthes",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-30T23:33:50.642Z",
+    "published": "Wed, 30 Dec 2026 22:08:38 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/bamboocloud-raises-nearly-rmb-300m-series-d-for-ai-agent-governance/",
+    "title": "Bamboocloud Raises Nearly RMB 300M Series D for AI Agent Governance",
+    "description": "Bamboocloud has completed a Series D financing it characterized as nearly RMB 300 million, directing new capital toward AI agent identity and entitlement controls. The funding is intended to help enterprises verify which agent is acting, limit its authority during a task and preserve an audit trail",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-30T23:33:50.642Z",
+    "published": "Wed, 30 Dec 2026 21:45:03 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/fireworks-ai-opens-serverless-access-to-kimi-k3-2-flash/",
+    "title": "Fireworks AI Opens Serverless Access to Kimi K3.2 Flash",
+    "description": "Developers can now run Moonshot AI’s Kimi K3.2 Flash on Fireworks AI’s serverless inference platform, using text and screenshots together in a 1M-token context window and calling tools. In its December 30, 2026 announcement, Fireworks AI said the deployment reached the score-cost frontier, meaning n",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-30T23:33:50.642Z",
+    "published": "Wed, 30 Dec 2026 20:36:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/musk-discloses-teslas-long-term-anthropic-deal-after-data-clash/",
+    "title": "Musk Discloses Tesla’s Long-Term Anthropic Deal After Data Clash",
+    "description": "Tesla has signed a long-term usage agreement with Anthropic, Elon Musk said in a December 30, 2026 post, after he briefly suspended Anthropic use at Tesla and SpaceX during a data-rights dispute. At issue was whether an AI provider could gain rights in a customer’s data merely because its tools touc",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-30T23:33:50.642Z",
+    "published": "Wed, 30 Dec 2026 19:21:01 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/translated-acquires-taus-language-data-lara-ai/",
+    "title": "Translated Acquires 7.4 Billion Words of TAUS Language Data to Train Lara AI",
+    "description": "Translated acquired TAUS&#039;s multilingual data assets to strengthen its Lara translation AI, bringing 7.4 billion words across more than 480 language pairs into its training resources.",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-30T23:33:50.642Z",
+    "published": "Wed, 30 Dec 2026 17:26:29 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/guardia-civil-arrests-suspect-in-dgt-attack-with-alleged-ai-use/",
+    "title": "Guardia Civil Arrests Suspect in DGT Attack With Alleged AI Use",
+    "description": "Spain’s Guardia Civil has arrested a man in Barcelona on suspicion of involvement in a cyberattack against the Dirección General de Tráfico (DGT) that forced restrictions on digital services and administrative procedures. In a December 30, 2026 announcement, the force said investigators had found in",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-30T23:33:50.642Z",
+    "published": "Wed, 30 Dec 2026 16:46:03 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/",
+    "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
+    "description": "For ultrawide fans, the company also has a new 57-inch model.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-30T23:33:54.434Z",
+    "published": "Wed, 30 Dec 2026 20:13:55 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+    "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+    "description": "Anthropic has yet to publicly comment on the allegations.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-30T23:33:54.434Z",
+    "published": "Wed, 30 Dec 2026 18:56:55 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
+    "title": "Snap has agreed to pay $350 million to settle suit involving underage social media addiction",
+    "description": "It's also making some changes to the platform, like a default seven-day chat retention period for teens.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-30T23:33:54.434Z",
+    "published": "Wed, 30 Dec 2026 17:24:54 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2350226/why-sent-emails-go-to-spam/",
+    "title": "Why some of your sent emails keep going to spam",
+    "description": "There are a few reasons why emails you send may end up in your recipients' spam folders.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-30T23:33:54.434Z",
+    "published": "Wed, 30 Dec 2026 15:45:00 +0000"
   }
 ]
