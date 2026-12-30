@@ -140052,5 +140052,60 @@
     "category": "news",
     "discovered": "2026-12-29T18:41:42.335Z",
     "published": "Tue, 29 Dec 2026 15:45:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "description": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-30T00:19:16.606Z",
+    "published": "Wed, 30 Dec 2026 00:02:26 +0000",
+    "processed": true,
+    "processedAt": "2026-12-30T00:22:02.773Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "description": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-30T00:19:16.606Z",
+    "published": "Tue, 29 Dec 2026 23:23:56 +0000",
+    "processed": true,
+    "processedAt": "2026-12-30T00:22:02.773Z"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+    "title": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
+    "description": "Telegram has moved TinyASR, its on-device speech recognition library, from GPL-3.0 to Apache 2.0. It covers 75 languages in 30 to 38 MiB packs, but Apple Speech still leads in English.\nThe post Telegram Releases TinyASR, a 34 MB Speech Recognition Model appeared first on MarkTechPost.",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-30T00:19:49.637Z",
+    "published": "Tue, 29 Dec 2026 22:26:25 +0000",
+    "processed": true,
+    "processedAt": "2026-12-30T00:22:02.773Z"
+  },
+  {
+    "url": "https://www.unite.ai/telegram-relicenses-tinyasr-and-its-models-under-apache-2-0/",
+    "title": "Telegram Relicenses TinyASR and Its Models Under Apache 2.0",
+    "description": "Telegram’s TinyASR project has replaced GPL-3.0-or-later with Apache 2.0 for its on-device speech-recognition library and model files, giving developers broader rights to redistribute and adapt the stack. The change was committed on December 29, 2026, and also removed LICENSE-EXCEPTION.md. The offic",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-30T00:19:50.352Z",
+    "published": "Tue, 29 Dec 2026 22:52:03 +0000",
+    "processed": true,
+    "processedAt": "2026-12-30T00:22:02.773Z"
+  },
+  {
+    "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+    "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
+    "description": "He also described the company's previous AI work as a \"s**t show.\"",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-30T00:19:54.654Z",
+    "published": "Tue, 29 Dec 2026 22:49:58 +0000",
+    "processed": true,
+    "processedAt": "2026-12-30T00:22:02.773Z"
   }
 ]
