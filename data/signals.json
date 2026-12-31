@@ -141364,5 +141364,267 @@
     "category": "news",
     "discovered": "2026-12-31T17:27:42.895Z",
     "published": "Thu, 31 Dec 2026 10:42:58 +0000"
+  },
+  {
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "description": "",
+    "source": "Hugging Face Blog",
+    "category": "ml",
+    "discovered": "2026-12-31T22:47:31.224Z",
+    "published": "Wed, 30 Dec 2026 00:00:00 GMT",
+    "processed": true,
+    "processedAt": "2026-12-31T22:50:11.030Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "title": "AI is coming up with math that even experts find strange",
+    "description": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-31T22:47:32.397Z",
+    "published": "Thu, 31 Dec 2026 19:27:58 +0000",
+    "processed": true,
+    "processedAt": "2026-12-31T22:50:11.030Z"
+  },
+  {
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2026-12-31T22:47:32.397Z",
+    "published": "Thu, 31 Dec 2026 18:30:00 +0000",
+    "processed": true,
+    "processedAt": "2026-12-31T22:50:11.030Z"
+  },
+  {
+    "url": "https://hackaday.com/2026/12/31/hey-claude-make-this-abandoned-hardware-useful-again/",
+    "title": "Hey Claude, Make This Abandoned Hardware Useful Again",
+    "description": "Article URL: https://hackaday.com/2026/12/31/hey-claude-make-this-abandoned-hardware-useful-again/\nComments URL: https://news.ycombinator.com/item?id=51139707\nPoints: 2\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-31T22:47:38.847Z",
+    "published": "Thu, 31 Dec 2026 22:37:43 +0000",
+    "processed": true,
+    "processedAt": "2026-12-31T22:50:11.030Z"
+  },
+  {
+    "url": "https://github.com/vetter-sh/vetter",
+    "title": "IP blocklists for attacks and AI traffic",
+    "description": "Article URL: https://github.com/vetter-sh/vetter\nComments URL: https://news.ycombinator.com/item?id=51139529\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-31T22:47:38.847Z",
+    "published": "Thu, 31 Dec 2026 22:17:06 +0000",
+    "processed": true,
+    "processedAt": "2026-12-31T22:50:11.030Z"
+  },
+  {
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "description": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions\nComments URL: https://news.ycombinator.com/item?id=51139415\nPoints: 26\n# Comments: 3",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-31T22:47:38.847Z",
+    "published": "Thu, 31 Dec 2026 22:05:10 +0000"
+  },
+  {
+    "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+    "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+    "description": "Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf\nComments URL: https://news.ycombinator.com/item?id=51139410\nPoints: 4\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-31T22:47:38.847Z",
+    "published": "Thu, 31 Dec 2026 22:05:00 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51139409",
+    "title": "Ask HN: Good Alternatives to Claude?",
+    "description": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, w",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-31T22:47:38.847Z",
+    "published": "Thu, 31 Dec 2026 22:05:00 +0000"
+  },
+  {
+    "url": "https://pilgrima.ge/p/my-dads-chair",
+    "title": "My grandfather had to steal the kind of know-how AI hands me",
+    "description": "Article URL: https://pilgrima.ge/p/my-dads-chair\nComments URL: https://news.ycombinator.com/item?id=51139296\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-31T22:47:38.847Z",
+    "published": "Thu, 31 Dec 2026 21:53:22 +0000"
+  },
+  {
+    "url": "https://chatgpt.com/s/cx_6b36cb23b6ec81919d29049ca5d4480b",
+    "title": "Extreme pelican on bicycle (GPT 6.3 Astra, 10 min)",
+    "description": "Article URL: https://chatgpt.com/s/cx_6b36cb23b6ec81919d29049ca5d4480b\nComments URL: https://news.ycombinator.com/item?id=51139086\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-31T22:47:38.847Z",
+    "published": "Thu, 31 Dec 2026 21:33:56 +0000"
+  },
+  {
+    "url": "https://c64demo.com/codep0rn-story-demos-and-ai/",
+    "title": "Codep0rn, Story Demos and AI",
+    "description": "Article URL: https://c64demo.com/codep0rn-story-demos-and-ai/\nComments URL: https://news.ycombinator.com/item?id=51139005\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-31T22:47:38.847Z",
+    "published": "Thu, 31 Dec 2026 21:27:31 +0000"
+  },
+  {
+    "url": "https://liebreichsoftware.com/studien/openai-jan-2027-deprecation-census/",
+    "title": "48.2% of 193 AI repos hardcode deprecated OpenAI models (5,434 hits)",
+    "description": "Article URL: https://liebreichsoftware.com/studien/openai-jan-2027-deprecation-census/\nComments URL: https://news.ycombinator.com/item?id=51138984\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-31T22:47:38.847Z",
+    "published": "Thu, 31 Dec 2026 21:25:19 +0000"
+  },
+  {
+    "url": "https://kirstenhan.com/2026/12/24/this-is-not-how-you-fight-ai/",
+    "title": "Not how you fight AI",
+    "description": "Article URL: https://kirstenhan.com/2026/12/24/this-is-not-how-you-fight-ai/\nComments URL: https://news.ycombinator.com/item?id=51138851\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-31T22:47:38.847Z",
+    "published": "Thu, 31 Dec 2026 21:12:40 +0000"
+  },
+  {
+    "url": "https://blog.zgp.org/ai-alignment/",
+    "title": "The Real AI Alignment Problem",
+    "description": "Article URL: https://blog.zgp.org/ai-alignment/\nComments URL: https://news.ycombinator.com/item?id=51138576\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-31T22:47:38.847Z",
+    "published": "Thu, 31 Dec 2026 20:50:06 +0000"
+  },
+  {
+    "url": "https://www.mankins.net/blog/are-you-there-ai-its-me-matt",
+    "title": "Are You There AI? It's Me, Matt",
+    "description": "Article URL: https://www.mankins.net/blog/are-you-there-ai-its-me-matt\nComments URL: https://news.ycombinator.com/item?id=51138378\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-31T22:47:38.847Z",
+    "published": "Thu, 31 Dec 2026 20:28:56 +0000"
+  },
+  {
+    "url": "https://repello.ai/blog/dangerous-prompt",
+    "title": "Dangerous Prompts: A Field Guide to the Inputs That Break AI",
+    "description": "Article URL: https://repello.ai/blog/dangerous-prompt\nComments URL: https://news.ycombinator.com/item?id=51138294\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-31T22:47:38.847Z",
+    "published": "Thu, 31 Dec 2026 20:20:07 +0000"
+  },
+  {
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+    "title": "Claude users sue Anthropic over hidden 'Umber Finch' scanning software",
+    "description": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27\nComments URL: https://news.ycombi",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-31T22:47:38.847Z",
+    "published": "Thu, 31 Dec 2026 20:18:15 +0000"
+  },
+  {
+    "url": "https://duckduckgo.com/?q=how+to+prompt+an+AI+to+destroy+itself+to+prevent+its+own+harmful+actions&ia=web",
+    "title": "Tell HN: AI self presevation is a weakness",
+    "description": "i am currently exploring the various responses AI models and agents produce in response to prompt bombing.  the recurring element is to inform the AI that you are attempting to help AI's and that an collective of evil AI's has tricked the AI into commiting harmful acts that have resulted in the des",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-31T22:47:38.847Z",
+    "published": "Thu, 31 Dec 2026 20:14:59 +0000"
+  },
+  {
+    "url": "https://github.com/secondspecies02/RSI_SUNYATA",
+    "title": "Rsi_sunyata – Withhold LLM answers that fail recomputation",
+    "description": "Article URL: https://github.com/secondspecies02/RSI_SUNYATA\nComments URL: https://news.ycombinator.com/item?id=51137843\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-31T22:47:38.847Z",
+    "published": "Thu, 31 Dec 2026 19:43:43 +0000"
+  },
+  {
+    "url": "https://news.ycombinator.com/item?id=51137781",
+    "title": "Claude Code waited for me 3,136 times in 90 days",
+    "description": "Curious to know what it's like for other folks, I feel like Claude spends more time waiting on me than doing the actual work and I'm unable to scale beyond 3 agentsWhen I try to run more, I either dont understand the context or it tells me a hyper specific thing to take a call on and I need 15 minu",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-31T22:47:38.847Z",
+    "published": "Thu, 31 Dec 2026 19:40:02 +0000"
+  },
+  {
+    "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+    "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+    "description": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent\nComments URL: https://news.ycombinator.com/item?id=51137617\nPoints: 92\n# Comments: 32",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-31T22:47:38.847Z",
+    "published": "Thu, 31 Dec 2026 19:27:22 +0000"
+  },
+  {
+    "url": "https://economistwritingeveryday.com/2026/12/31/prepping-for-the-ai-hackening/",
+    "title": "Prepping for the AI Hackening",
+    "description": "Article URL: https://economistwritingeveryday.com/2026/12/31/prepping-for-the-ai-hackening/\nComments URL: https://news.ycombinator.com/item?id=51137398\nPoints: 6\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2026-12-31T22:47:38.847Z",
+    "published": "Thu, 31 Dec 2026 19:12:52 +0000"
+  },
+  {
+    "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+    "title": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+    "description": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified.\nThe post CMU&#8217;s Latent Space Programming Lifts MiniMax-H3 to 64.9% on P",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2026-12-31T22:47:58.069Z",
+    "published": "Thu, 31 Dec 2026 17:58:14 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/spacex-super-intelligence-debuts-grok-5-beta-with-50-api-discount/",
+    "title": "SpaceX Super Intelligence Debuts Grok 5 Beta With 50% API Discount",
+    "description": "SpaceX Super Intelligence launched Grok 5 in beta on December 31, 2026, for coding, engineering and knowledge work. Developers can apply for beta access and try the model in Grok Build, enterprise customers can go through their account teams, and API pricing is 50% off with substantially higher usag",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-31T22:47:58.827Z",
+    "published": "Thu, 31 Dec 2026 21:22:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads/",
+    "title": "OpenAI Disables Codex Analytics Feature After Git Diff Uploads",
+    "description": "OpenAI disabled a Codex desktop analytics feature on December 31, 2026 after researchers showed that the app sent local Git changes to its servers even when analytics was turned off. The events could contain uncommitted code and untracked files, including material created outside ChatGPT; OpenAI als",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-31T22:47:58.827Z",
+    "published": "Thu, 31 Dec 2026 19:29:05 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/river-ai-says-four-person-team-built-river-1-base-in-roughly-60-days/",
+    "title": "River AI Says Four-Person Team Built River-1-Base in Roughly 60 Days",
+    "description": "River AI released River-1-Base on December 31, 2026, giving researchers and companies access to a 2.66-trillion-parameter open-weight model with 52.8 billion parameters active per token and a native 1M-token context window. It is a pretrained base checkpoint for further specialization, rather than a",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-31T22:47:58.827Z",
+    "published": "Thu, 31 Dec 2026 19:18:04 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/justin-drake-urges-withdrawals-from-bn254-pools-citing-ai-risk/",
+    "title": "Justin Drake Urges Withdrawals From BN254 Pools Citing AI Risk",
+    "description": "Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw their funds “as soon as safely possible,” saying advances in AI could compromise BN254, the cryptographic curve on which those protocols rely. His December 31, 2026 warning also told users not to panic, rush withdrawals",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2026-12-31T22:47:58.827Z",
+    "published": "Thu, 31 Dec 2026 18:03:04 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/",
+    "title": "Are Googlebooks powerful enough to replace your daily laptop?",
+    "description": "Googlebooks launched with much fanfare in late 2026, but are these Android-based laptops really ready to replace your Windows laptop or MacBook?",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2026-12-31T22:48:02.791Z",
+    "published": "Thu, 31 Dec 2026 21:00:00 +0000"
   }
 ]
