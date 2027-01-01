@@ -15362,7 +15362,9 @@
     "source": "Hacker News (AI)",
     "category": "community",
     "discovered": "2026-08-05T06:14:53.999Z",
-    "published": "Wed, 05 Aug 2026 04:36:44 +0000"
+    "published": "Wed, 05 Aug 2026 04:36:44 +0000",
+    "processed": true,
+    "processedAt": "2027-01-01T03:43:12.595Z"
   },
   {
     "url": "https://zenodo.org/records/21799525",
@@ -15371,7 +15373,9 @@
     "source": "Hacker News (AI)",
     "category": "community",
     "discovered": "2026-08-05T06:14:53.999Z",
-    "published": "Wed, 05 Aug 2026 04:20:36 +0000"
+    "published": "Wed, 05 Aug 2026 04:20:36 +0000",
+    "processed": true,
+    "processedAt": "2027-01-01T03:43:12.595Z"
   },
   {
     "url": "https://www.wsj.com/tech/ai/white-houses-ai-guidelines-exempt-u-s-open-models-from-government-review-74924eb8",
@@ -141626,5 +141630,38 @@
     "category": "news",
     "discovered": "2026-12-31T22:48:02.791Z",
     "published": "Thu, 31 Dec 2026 21:00:00 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/anthropic-discloses-erroneous-sharing-of-claude-data-with-sift/",
+    "title": "Anthropic Discloses Erroneous Sharing of Claude Data With Sift",
+    "description": "Anthropic has disclosed that it unintentionally sent Claude chat, project, and artifact titles to Sift, a vendor it uses to detect fake accounts and fraud, along with page addresses and, in limited cases, mobile device location. Full conversations were not shared, but titles can quote prompts word f",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2027-01-01T03:41:00.594Z",
+    "published": "Fri, 01 Jan 2027 03:13:01 +0000",
+    "processed": true,
+    "processedAt": "2027-01-01T03:43:12.598Z"
+  },
+  {
+    "url": "https://www.unite.ai/faa-secures-cashless-warrant-from-air-space-intelligence/",
+    "title": "FAA Secures Cashless Warrant From Air Space Intelligence",
+    "description": "The Federal Aviation Administration has secured a cashless warrant from Air Space Intelligence (ASI), an option the agency says will allow taxpayers to share in the future value created by its air traffic technology investment. Under the agreement, signed on December 31, 2026, the warrant came at no",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2027-01-01T03:41:00.594Z",
+    "published": "Fri, 01 Jan 2027 00:42:01 +0000",
+    "processed": true,
+    "processedAt": "2027-01-01T03:43:12.598Z"
+  },
+  {
+    "url": "https://www.unite.ai/tesla-reveals-optimus-gen-3-with-autonomous-soccer-and-object-handling/",
+    "title": "Tesla Reveals Optimus Gen 3 With Autonomous Soccer and Object Handling",
+    "description": "Tesla’s Optimus Gen 3 humanoid is shown playing soccer, dribbling and recovering from a failed grasp in a demonstration that the company says runs entirely on the robot’s cameras and onboard AI computing hardware, with no teleoperation. The December 31, 2026 reveal extends beyond athletics to shelf-",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2027-01-01T03:41:00.594Z",
+    "published": "Thu, 31 Dec 2026 23:03:06 +0000",
+    "processed": true,
+    "processedAt": "2027-01-01T03:43:12.598Z"
   }
 ]
