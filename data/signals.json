@@ -141925,5 +141925,78 @@
     "category": "news",
     "discovered": "2027-01-01T12:28:46.749Z",
     "published": "Fri, 01 Jan 2027 03:39:33 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "title": "How to regain control of your feed if you’re sticking with social media",
+    "description": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2027-01-01T20:19:13.717Z",
+    "published": "Fri, 01 Jan 2027 18:00:00 +0000",
+    "processed": true,
+    "processedAt": "2027-01-01T20:21:49.066Z"
+  },
+  {
+    "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+    "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+    "description": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as litt",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2027-01-01T20:19:26.945Z",
+    "published": "Fri, 01 Jan 2027 17:12:50 +0000",
+    "processed": true,
+    "processedAt": "2027-01-01T20:21:49.066Z"
+  },
+  {
+    "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+    "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+    "description": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead.\nThe article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2027-01-01T20:19:26.945Z",
+    "published": "Fri, 01 Jan 2027 16:01:51 +0000",
+    "processed": true,
+    "processedAt": "2027-01-01T20:21:49.066Z"
+  },
+  {
+    "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+    "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+    "description": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed.\nThe article Four people, a few weeks, and under $8 million in har",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2027-01-01T20:19:26.945Z",
+    "published": "Fri, 01 Jan 2027 14:58:32 +0000",
+    "processed": true,
+    "processedAt": "2027-01-01T20:21:49.066Z"
+  },
+  {
+    "url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+    "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+    "description": "Sabi has detailed Nimbus-1, a non-contact EEG chip that reads brain signals through hair without gel. Its 0.5 pF input capacitance is 40x lower than TI's ADS1299, but the company has not published human recordings.\nThe post Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input appeared fir",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2027-01-01T20:19:35.856Z",
+    "published": "Fri, 01 Jan 2027 13:30:39 +0000",
+    "processed": true,
+    "processedAt": "2027-01-01T20:21:49.066Z"
+  },
+  {
+    "url": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
+    "title": "What Is a Distillation Attack? How It Works and Defenses",
+    "description": "A distillation attack copies an AI model's abilities without permission. Someone sends the model huge numbers of prompts, saves the answers and trains a rival model on them. This guide explains how it works, how big the reported campaigns are and where defenses fail.\nThe post What Is a Distillation",
+    "source": "MarkTechPost",
+    "category": "ml",
+    "discovered": "2027-01-01T20:19:35.856Z",
+    "published": "Fri, 01 Jan 2027 12:28:34 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+    "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+    "description": "The breach was discovered on December 15.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2027-01-01T20:19:40.679Z",
+    "published": "Fri, 01 Jan 2027 16:50:29 +0000"
   }
 ]
