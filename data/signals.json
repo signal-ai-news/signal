@@ -15384,7 +15384,9 @@
     "source": "Hacker News (AI)",
     "category": "community",
     "discovered": "2026-08-05T06:14:53.999Z",
-    "published": "Wed, 05 Aug 2026 04:16:20 +0000"
+    "published": "Wed, 05 Aug 2026 04:16:20 +0000",
+    "processed": true,
+    "processedAt": "2027-01-02T01:31:52.996Z"
   },
   {
     "url": "https://karankurani.com/writing/post/w_20260721140414_b0e102/the-body-remembers-but-the-doctor-cannot-experiments-with-ai-in-personal-health/",
@@ -15393,7 +15395,9 @@
     "source": "Hacker News (AI)",
     "category": "community",
     "discovered": "2026-08-05T06:14:53.999Z",
-    "published": "Wed, 05 Aug 2026 04:01:19 +0000"
+    "published": "Wed, 05 Aug 2026 04:01:19 +0000",
+    "processed": true,
+    "processedAt": "2027-01-02T01:31:52.996Z"
   },
   {
     "url": "https://news.ycombinator.com/item?id=49178328",
@@ -141998,5 +142002,38 @@
     "category": "news",
     "discovered": "2027-01-01T20:19:40.679Z",
     "published": "Fri, 01 Jan 2027 16:50:29 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/noah-labs-offline-ai-coding-agents/",
+    "title": "Noah Labs Brings Offline AI Coding Agents to Legacy Software Modernization",
+    "description": "Noah Labs&#039; Sentinel 2.0 Cypher combines locally hosted AI coding agents, legacy migrations and software verification for regulated enterprise environments.",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2027-01-02T01:29:41.952Z",
+    "published": "Sat, 02 Jan 2027 00:10:00 +0000",
+    "processed": true,
+    "processedAt": "2027-01-02T01:31:53.000Z"
+  },
+  {
+    "url": "https://www.unite.ai/arcee-ai-makes-two-neo-base-models-available-for-fine-tuning/",
+    "title": "Arcee AI Makes Two Neo Base Models Available For Fine-Tuning",
+    "description": "Developers can now download and fine-tune Arcee AI’s Neo-Flash-Base and Neo-Lite-Base, two open-weight language models available under the OpenMDW License, version 1.1. Arcee AI’s January 1, 2027 announcement introduces them as the first releases in its second-generation Neo family, with 524,288-tok",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2027-01-02T01:29:41.952Z",
+    "published": "Fri, 01 Jan 2027 21:01:04 +0000",
+    "processed": true,
+    "processedAt": "2027-01-02T01:31:53.000Z"
+  },
+  {
+    "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+    "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+    "description": "Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2027-01-02T01:29:46.009Z",
+    "published": "Fri, 01 Jan 2027 22:36:00 +0000",
+    "processed": true,
+    "processedAt": "2027-01-02T01:31:53.000Z"
   }
 ]
