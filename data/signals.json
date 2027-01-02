@@ -15406,7 +15406,9 @@
     "source": "Hacker News (AI)",
     "category": "community",
     "discovered": "2026-08-05T06:14:53.999Z",
-    "published": "Wed, 05 Aug 2026 03:37:36 +0000"
+    "published": "Wed, 05 Aug 2026 03:37:36 +0000",
+    "processed": true,
+    "processedAt": "2027-01-02T08:20:36.540Z"
   },
   {
     "url": "https://www.youtube.com/watch?v=eWCf5HGQYMQ",
@@ -15415,7 +15417,9 @@
     "source": "Hacker News (AI)",
     "category": "community",
     "discovered": "2026-08-05T06:14:53.999Z",
-    "published": "Wed, 05 Aug 2026 03:24:43 +0000"
+    "published": "Wed, 05 Aug 2026 03:24:43 +0000",
+    "processed": true,
+    "processedAt": "2027-01-02T08:20:36.540Z"
   },
   {
     "url": "https://foreignpolicy.com/2026/08/04/united-states-artificial-intelligence-race-china-openai-anthropic-donald-trump-elon-musk/",
@@ -15424,7 +15428,9 @@
     "source": "Hacker News (AI)",
     "category": "community",
     "discovered": "2026-08-05T06:14:53.999Z",
-    "published": "Wed, 05 Aug 2026 03:24:25 +0000"
+    "published": "Wed, 05 Aug 2026 03:24:25 +0000",
+    "processed": true,
+    "processedAt": "2027-01-02T08:20:36.540Z"
   },
   {
     "url": "https://www.wired.com/story/ok-well-there-are-even-more-ai-agent-hacking-incidents/",
@@ -15433,7 +15439,9 @@
     "source": "Wired AI",
     "category": "news",
     "discovered": "2026-08-05T06:15:07.394Z",
-    "published": "Tue, 04 Aug 2026 23:11:31 +0000"
+    "published": "Tue, 04 Aug 2026 23:11:31 +0000",
+    "processed": true,
+    "processedAt": "2027-01-02T08:20:36.540Z"
   },
   {
     "url": "https://www.wired.com/story/the-white-house-is-keeping-its-ai-cybersecurity-framework-secret/",
@@ -15442,7 +15450,9 @@
     "source": "Wired AI",
     "category": "news",
     "discovered": "2026-08-05T06:15:07.394Z",
-    "published": "Tue, 04 Aug 2026 22:06:07 +0000"
+    "published": "Tue, 04 Aug 2026 22:06:07 +0000",
+    "processed": true,
+    "processedAt": "2027-01-02T08:20:36.540Z"
   },
   {
     "url": "https://www.engadget.com/2230492/the-saudi-led-55-billion-takeover-of-ea-has-closed/",
