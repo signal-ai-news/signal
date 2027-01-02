@@ -142163,5 +142163,276 @@
     "category": "news",
     "discovered": "2027-01-02T15:42:34.575Z",
     "published": "Sat, 02 Jan 2027 13:15:00 +0000"
+  },
+  {
+    "url": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/",
+    "title": "Xbox CEO says 2027 will be a year when ‘gaming advances superintelligence’",
+    "description": "Asha Sharma is still bullish on AI.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2027-01-02T20:37:44.977Z",
+    "published": "Sat, 02 Jan 2027 18:53:25 +0000",
+    "processed": true,
+    "processedAt": "2027-01-02T20:40:26.546Z"
+  },
+  {
+    "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+    "title": "A bad week for Anthropic and privacy",
+    "description": "Oops.",
+    "source": "TechCrunch AI",
+    "category": "news",
+    "discovered": "2027-01-02T20:37:44.977Z",
+    "published": "Sat, 02 Jan 2027 18:12:30 +0000",
+    "processed": true,
+    "processedAt": "2027-01-02T20:40:26.546Z"
+  },
+  {
+    "url": "https://d3bunk.com",
+    "title": "Show HN: D3bunk – AI scores news articles for accuracy and propaganda",
+    "description": "Article URL: https://d3bunk.com\nComments URL: https://news.ycombinator.com/item?id=51164779\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2027-01-02T20:37:57.229Z",
+    "published": "Sat, 02 Jan 2027 20:27:08 +0000",
+    "processed": true,
+    "processedAt": "2027-01-02T20:40:26.546Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=GAombDrSxnw",
+    "title": "What AI tools are doing to Astronomy [video]",
+    "description": "Article URL: https://www.youtube.com/watch?v=GAombDrSxnw\nComments URL: https://news.ycombinator.com/item?id=51164763\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2027-01-02T20:37:57.229Z",
+    "published": "Sat, 02 Jan 2027 20:26:01 +0000",
+    "processed": true,
+    "processedAt": "2027-01-02T20:40:26.546Z"
+  },
+  {
+    "url": "https://moritz.so/thoughts/lastkv-is-an-llm-performance-breakthrough-benchmarks/",
+    "title": "LastKV is an LLM performance breakthrough (benchmarks)",
+    "description": "Article URL: https://moritz.so/thoughts/lastkv-is-an-llm-performance-breakthrough-benchmarks/\nComments URL: https://news.ycombinator.com/item?id=51164709\nPoints: 4\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2027-01-02T20:37:57.229Z",
+    "published": "Sat, 02 Jan 2027 20:21:59 +0000",
+    "processed": true,
+    "processedAt": "2027-01-02T20:40:26.546Z"
+  },
+  {
+    "url": "https://pc.place/tools/can-it-click",
+    "title": "Show HN: Can It Click? A mouse and keyboard game for people and AI agents",
+    "description": "I run PC Place (https://pc.place). We rent Linux PCs and GPUs to both people and AI agents. We created a game to test how well an agent can use a mouse and keyboard. It's fun for us humans as well, so we open-sourced it and hosted it for everyone.The best one of six models from OpenAI, Anthropic, a",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2027-01-02T20:37:57.229Z",
+    "published": "Sat, 02 Jan 2027 20:16:39 +0000"
+  },
+  {
+    "url": "https://thenextweb.com/news/claude-chat-titles-lawsuit-anthropic-sift-ramirez",
+    "title": "Claude users sue Anthropic over chat titles, the fourth case in three days",
+    "description": "Article URL: https://thenextweb.com/news/claude-chat-titles-lawsuit-anthropic-sift-ramirez\nComments URL: https://news.ycombinator.com/item?id=51164595\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2027-01-02T20:37:57.229Z",
+    "published": "Sat, 02 Jan 2027 20:12:58 +0000"
+  },
+  {
+    "url": "https://twitter.com/RoofingPartner/status/2139451785249173692",
+    "title": "What the next 250 years with AI and robots might look like",
+    "description": "Article URL: https://twitter.com/RoofingPartner/status/2139451785249173692\nComments URL: https://news.ycombinator.com/item?id=51164571\nPoints: 1\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2027-01-02T20:37:57.229Z",
+    "published": "Sat, 02 Jan 2027 20:11:15 +0000"
+  },
+  {
+    "url": "https://www.massicotte.org/blog/ai-divide/",
+    "title": "The AI Divide",
+    "description": "Article URL: https://www.massicotte.org/blog/ai-divide/\nComments URL: https://news.ycombinator.com/item?id=51164356\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2027-01-02T20:37:57.229Z",
+    "published": "Sat, 02 Jan 2027 19:54:02 +0000"
+  },
+  {
+    "url": "https://isene.org/2027/01/Two-Good-Arguments.html",
+    "title": "Two good arguments against AI",
+    "description": "Article URL: https://isene.org/2027/01/Two-Good-Arguments.html\nComments URL: https://news.ycombinator.com/item?id=51164243\nPoints: 4\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2027-01-02T20:37:57.229Z",
+    "published": "Sat, 02 Jan 2027 19:41:27 +0000"
+  },
+  {
+    "url": "https://www.levelup.com/en/news/6-years-of-work-stolen-with-ai-creator-of-popular-game-ui-database-says-scraped-clone-felt-like-a-stab-in-the-chest/",
+    "title": "6 Years of Work Stolen with AI: Felt Like \"A Stab in the Chest\"",
+    "description": "Article URL: https://www.levelup.com/en/news/6-years-of-work-stolen-with-ai-creator-of-popular-game-ui-database-says-scraped-clone-felt-like-a-stab-in-the-chest/\nComments URL: https://news.ycombinator.com/item?id=51164186\nPoints: 175\n# Comments: 96",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2027-01-02T20:37:57.229Z",
+    "published": "Sat, 02 Jan 2027 19:36:04 +0000"
+  },
+  {
+    "url": "https://matthewtejo.substack.com/p/improving-ai-agent-performance-by",
+    "title": "Improving AI Agent Performance by Removing Decisions",
+    "description": "Article URL: https://matthewtejo.substack.com/p/improving-ai-agent-performance-by\nComments URL: https://news.ycombinator.com/item?id=51164146\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2027-01-02T20:37:57.229Z",
+    "published": "Sat, 02 Jan 2027 19:33:00 +0000"
+  },
+  {
+    "url": "https://statecraft.world/studies/first-30-days/",
+    "title": "The First 30 Days of a Miniature AI Civilization",
+    "description": "Article URL: https://statecraft.world/studies/first-30-days/\nComments URL: https://news.ycombinator.com/item?id=51164137\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2027-01-02T20:37:57.229Z",
+    "published": "Sat, 02 Jan 2027 19:32:03 +0000"
+  },
+  {
+    "url": "https://www.sahil-singla.com/blog/gemini-gcp-credits/",
+    "title": "I worked on Gemini at Google DeepMind and still missed $370 in GCP credits",
+    "description": "Article URL: https://www.sahil-singla.com/blog/gemini-gcp-credits/\nComments URL: https://news.ycombinator.com/item?id=51163962\nPoints: 6\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2027-01-02T20:37:57.229Z",
+    "published": "Sat, 02 Jan 2027 19:17:38 +0000"
+  },
+  {
+    "url": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
+    "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+    "description": "Article URL: https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77\nComments URL: https://news.ycombinator.com/item?id=51163807\nPoints: 94\n# Comments: 50",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2027-01-02T20:37:57.229Z",
+    "published": "Sat, 02 Jan 2027 19:05:16 +0000"
+  },
+  {
+    "url": "http://blog.joemoreno.com/2026/11/20-years-of-blogging-part-4-using-ai-to.html",
+    "title": "Using AI to Hunt Down a WiFi Jammer",
+    "description": "Article URL: http://blog.joemoreno.com/2026/11/20-years-of-blogging-part-4-using-ai-to.html\nComments URL: https://news.ycombinator.com/item?id=51163726\nPoints: 2\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2027-01-02T20:37:57.229Z",
+    "published": "Sat, 02 Jan 2027 18:58:38 +0000"
+  },
+  {
+    "url": "https://arxiv.org/abs/2612.51184",
+    "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+    "description": "Article URL: https://arxiv.org/abs/2612.51184\nComments URL: https://news.ycombinator.com/item?id=51163655\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2027-01-02T20:37:57.229Z",
+    "published": "Sat, 02 Jan 2027 18:52:39 +0000"
+  },
+  {
+    "url": "https://www.pushing-pixels.org/2026/12/31/why-we-do-open-source-and-how-that-is-changing-in-the-world-of-ubiquitous-ai.html",
+    "title": "Why we do open source, and how that is changing in the world of ubiquitous AI",
+    "description": "Article URL: https://www.pushing-pixels.org/2026/12/31/why-we-do-open-source-and-how-that-is-changing-in-the-world-of-ubiquitous-ai.html\nComments URL: https://news.ycombinator.com/item?id=51163652\nPoints: 18\n# Comments: 11",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2027-01-02T20:37:57.229Z",
+    "published": "Sat, 02 Jan 2027 18:52:20 +0000"
+  },
+  {
+    "url": "https://medium.com/@steno.nicolaus/apples-8-5-billion-micron-deal-could-it-ignite-a-local-ai-revolution-on-the-mac-f5194324f8dd",
+    "title": "Apple could integrate HBM-Chips from micron to speed up 30x local AI",
+    "description": "Article URL: https://medium.com/@steno.nicolaus/apples-8-5-billion-micron-deal-could-it-ignite-a-local-ai-revolution-on-the-mac-f5194324f8dd\nComments URL: https://news.ycombinator.com/item?id=51163235\nPoints: 3\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2027-01-02T20:37:57.229Z",
+    "published": "Sat, 02 Jan 2027 18:22:06 +0000"
+  },
+  {
+    "url": "https://github.com/Sid00011/Flagwake",
+    "title": "Show HN: Flagwake – Test if your AI security agent does more harm than good",
+    "description": "Article URL: https://github.com/Sid00011/Flagwake\nComments URL: https://news.ycombinator.com/item?id=51163006\nPoints: 1\n# Comments: 0",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2027-01-02T20:37:57.229Z",
+    "published": "Sat, 02 Jan 2027 18:03:56 +0000"
+  },
+  {
+    "url": "https://www.everycrsreport.com/files/2026-12-29_IN12772_b1c0ecd204959d6d9dbce7c5ba9db4cc27cab526.pdf",
+    "title": "Impacts of AI on Labor Markets: Not Widespread Layoffs but Reduced Hiring [pdf]",
+    "description": "Article URL: https://www.everycrsreport.com/files/2026-12-29_IN12772_b1c0ecd204959d6d9dbce7c5ba9db4cc27cab526.pdf\nComments URL: https://news.ycombinator.com/item?id=51162784\nPoints: 13\n# Comments: 1",
+    "source": "Hacker News (AI)",
+    "category": "community",
+    "discovered": "2027-01-02T20:37:57.229Z",
+    "published": "Sat, 02 Jan 2027 17:45:30 +0000"
+  },
+  {
+    "url": "https://the-decoder.com/mathematician-geordie-williamson-estimates-ais-math-capabilities-grew-1000-to-1-million-fold-in-a-year/",
+    "title": "Mathematician Geordie Williamson estimates AI’s math capabilities grew 1,000- to 1 million-fold in a year",
+    "description": "Mathematician Geordie Williamson spent more than 3,000 hours working on a problem involving high-dimensional spheres. OpenAI says its AI proposed a solution in just a few hours, a pace Williamson calls \"humbling.\" Even a simple chatbot prompt can sometimes be enough to solve a complex probl",
+    "source": "The Decoder",
+    "category": "news",
+    "discovered": "2027-01-02T20:38:04.512Z",
+    "published": "Sat, 02 Jan 2027 18:58:56 +0000"
+  },
+  {
+    "url": "https://www.unite.ai/amodei-says-new-chip-export-laws-make-ai-safety-rules-more-workable/",
+    "title": "Amodei Says New Chip Export Laws Make AI Safety Rules More Workable",
+    "description": "Anthropic CEO Dario Amodei welcomed three new U.S. chip-control laws on January 2, 2027, as a way to make stronger domestic AI safety rules more workable. He argued that limiting sales of advanced chips and semiconductor-manufacturing equipment to China would extend the U.S. lead and “buy more time”",
+    "source": "Unite.AI",
+    "category": "news",
+    "discovered": "2027-01-02T20:38:14.520Z",
+    "published": "Sat, 02 Jan 2027 19:21:02 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2359144/most-underrated-airpods-features/",
+    "title": "The most underrated AirPods features you should be using more often",
+    "description": "AirPods are great earbuds, but they can also act as your personal translator, make your voice sound clearer on calls and much more.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2027-01-02T20:38:18.727Z",
+    "published": "Sat, 02 Jan 2027 20:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2345325/make-lg-tv-run-faster-with-these-tweaks/",
+    "title": "These 3 tweaks can make your LG TV run faster",
+    "description": "If your LG TV is running a bit slow, there are a few settings you can fiddle with to make it feel new again. One of them also makes your TV less of a snoop.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2027-01-02T20:38:18.727Z",
+    "published": "Sat, 02 Jan 2027 19:30:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2357764/how-much-it-would-cost-subscribe-whole-apple-ecosystem/",
+    "title": "How much would it cost to subscribe to the whole Apple ecosystem?",
+    "description": "Going all in on Apple means more than buying a few gadgets. See how much the services and coverage cost each month and how that compares to the gear itself.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2027-01-02T20:38:18.727Z",
+    "published": "Sat, 02 Jan 2027 19:00:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2345223/ev-feature-drivers-should-use-battery-preconditioning/",
+    "title": "The EV feature more drivers should be using to protect the battery",
+    "description": "Extreme temperatures can slow charging and strain your EV battery. Find out what to do before you plug in to protect your range and your trade-in value.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2027-01-02T20:38:18.727Z",
+    "published": "Sat, 02 Jan 2027 18:30:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2345244/buying-pc-costco-perks-nobody-talks-about/",
+    "title": "Buying a PC at Costco has a few perks nobody talks about",
+    "description": "You can buy a gaming PC from dedicated retailers like Micro Center, but you could also grab one from Costco - and the latter may just be the better choice.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2027-01-02T20:38:18.727Z",
+    "published": "Sat, 02 Jan 2027 18:15:00 +0000"
+  },
+  {
+    "url": "https://www.engadget.com/2357747/claude-projects-how-to-use-stop-repeating-yourself/",
+    "title": "How to use Claude Projects so you stop having to repeat yourself in every chat",
+    "description": "There's a lot you can do to reduce repeatedly asking the same questions to Claude.",
+    "source": "Engadget AI",
+    "category": "news",
+    "discovered": "2027-01-02T20:38:18.727Z",
+    "published": "Sat, 02 Jan 2027 17:30:00 +0000"
   }
 ]
